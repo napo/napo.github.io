@@ -19,7 +19,7 @@ tags:
 <!-- /wp:paragraph -->
 
 <!-- wp:image {"id":108515,"sizeSlug":"large","linkDestination":"none"} -->
-<figure class="wp-block-image size-large"><img src="https://de.straba.us/wp-content/uploads/2021/04/immagine-1.png" alt="" class="wp-image-108515"/></figure>
+<figure class="wp-block-image size-large"><img src="/assets/images/medium/cd26a2217f5ff474.png" alt="" class="wp-image-108515"/></figure>
 <!-- /wp:image -->
 
 <!-- wp:paragraph -->
@@ -27,7 +27,7 @@ tags:
 <!-- /wp:paragraph -->
 
 <!-- wp:image {"align":"center","id":108516,"sizeSlug":"large","linkDestination":"none"} -->
-<div class="wp-block-image"><figure class="aligncenter size-large"><img src="https://de.straba.us/wp-content/uploads/2021/04/immagine-2.png" alt="" class="wp-image-108516"/><figcaption>i prodotti basati sui CAP di Poste Italiane</figcaption></figure></div>
+<div class="wp-block-image"><figure class="aligncenter size-large"><img src="/assets/images/medium/14b55c5b53e6b760.png" alt="" class="wp-image-108516"/><figcaption>i prodotti basati sui CAP di Poste Italiane</figcaption></figure></div>
 <!-- /wp:image -->
 
 <!-- wp:paragraph -->
@@ -66,6 +66,8 @@ tags:
 <p>Non è quindi un caso che, come pesce d'aprile del 2021, sia apparsa una gif animata che mostra la presenza dei Codici di Avviamento Postale in open data su dati.gov.it </p>
 <!-- /wp:paragraph -->
 
+<figure><img src="/assets/images/medium/5973d8d89a65a5b5.gif" alt="" /></figure>
+
 <!-- wp:image {"sizeSlug":"large"} -->
 <figure class="wp-block-image size-large"><img src="http://de.straba.us/download/datigovit_cap.gif" alt=""/></figure>
 <!-- /wp:image -->
@@ -75,7 +77,7 @@ tags:
 <!-- /wp:paragraph -->
 
 <!-- wp:image {"id":108518,"sizeSlug":"large","linkDestination":"none"} -->
-<figure class="wp-block-image size-large"><img src="https://de.straba.us/wp-content/uploads/2021/04/immagine-3.png" alt="" class="wp-image-108518"/></figure>
+<figure class="wp-block-image size-large"><img src="/assets/images/medium/8bdb1f15ec7533c3.png" alt="" class="wp-image-108518"/></figure>
 <!-- /wp:image -->
 
 <!-- wp:paragraph -->
@@ -86,8 +88,4 @@ tags:
 <p>Alcune curiosità:<br>- i codici di avviamento postale italiani comprendono anche la suddivisione di Città del Vaticano e San Marino.<br>- Campione d'Italia ha un codice svizzero e Domodossola sia uno italiano che uno svizzero<br>- da wikidata/wikipedia è possibile estrarre i cap, ma privi di entità geografiche degli stradari<br>- in openstreetmap le geometrie dei cap non sono presenti, è possibile fare una ricostruzione con dei voronoi a partire dai punti dove sono associati ai numeri civici (solo che sono ancora pochi)<br>- <a href="https://github.com/matteocontrini">matteo contrini,</a> su GitHub<a href="https://github.com/matteocontrini/comuni-json">, tiene aggiornato un json con i cap</a> (sempre privi di coordinate geografiche)</p>
 <!-- /wp:paragraph -->
 
-<figure><img src="/assets/images/medium/cd26a2217f5ff474.png" alt="Lo sai vero che i CAP non sono open data?" /></figure>
-<figure><img src="/assets/images/medium/14b55c5b53e6b760.png" alt="Lo sai vero che i CAP non sono open data?" /></figure>
-<figure><img src="/assets/images/medium/5973d8d89a65a5b5.gif" alt="Lo sai vero che i CAP non sono open data?" /></figure>
-<figure><img src="/assets/images/medium/8bdb1f15ec7533c3.png" alt="Lo sai vero che i CAP non sono open data?" /></figure>
 <p><a href="https://medium.com/p/f40402915a6">Versione originale su Medium</a></p>

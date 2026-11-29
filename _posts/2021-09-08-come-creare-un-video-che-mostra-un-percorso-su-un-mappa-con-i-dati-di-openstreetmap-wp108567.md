@@ -83,7 +83,7 @@ tags:
 <!-- /wp:heading -->
 
 <!-- wp:image {"align":"left","id":108569,"width":252,"height":230,"sizeSlug":"full","linkDestination":"none"} -->
-<div class="wp-block-image"><figure class="alignleft size-full is-resized"><img src="https://de.straba.us/wp-content/uploads/2021/09/image-1.png" alt="" class="wp-image-108569" width="252" height="230"/><figcaption>la pagina informativa del sito del Comune di Trento</figcaption></figure></div>
+<div class="wp-block-image"><figure class="alignleft size-full is-resized"><img src="/assets/images/medium/a7279d28d6d3e521.png" alt="" class="wp-image-108569" width="252" height="230"/><figcaption>la pagina informativa del sito del Comune di Trento</figcaption></figure></div>
 <!-- /wp:image -->
 
 <!-- wp:paragraph -->
@@ -135,7 +135,7 @@ tags:
 <!-- /wp:paragraph -->
 
 <!-- wp:image {"id":108586,"sizeSlug":"full","linkDestination":"none"} -->
-<figure class="wp-block-image size-full"><img src="https://de.straba.us/wp-content/uploads/2021/09/join.png" alt="" class="wp-image-108586"/><figcaption>da openrouteservice a umap</figcaption></figure>
+<figure class="wp-block-image size-full"><img src="/assets/images/medium/1197560f422dd1ad.png" alt="" class="wp-image-108586"/><figcaption>da openrouteservice a umap</figcaption></figure>
 <!-- /wp:image -->
 
 <!-- wp:paragraph -->
@@ -143,7 +143,7 @@ tags:
 <!-- /wp:paragraph -->
 
 <!-- wp:image {"id":108591,"sizeSlug":"full","linkDestination":"none"} -->
-<figure class="wp-block-image size-full"><img src="https://de.straba.us/wp-content/uploads/2021/09/Selection_217.png" alt="" class="wp-image-108591"/><figcaption>la traccia GPX vista con GPX.studio</figcaption></figure>
+<figure class="wp-block-image size-full"><img src="/assets/images/medium/58cf268a6bdb035f.png" alt="" class="wp-image-108591"/><figcaption>la traccia GPX vista con GPX.studio</figcaption></figure>
 <!-- /wp:image -->
 
 <!-- wp:heading {"level":3} -->
@@ -171,7 +171,7 @@ tags:
 <!-- /wp:paragraph -->
 
 <!-- wp:image {"id":108593,"sizeSlug":"full","linkDestination":"none"} -->
-<figure class="wp-block-image size-full"><img src="https://de.straba.us/wp-content/uploads/2021/09/image-7.png" alt="" class="wp-image-108593"/><figcaption>la configurazione di una traccia di GPX Animator</figcaption></figure>
+<figure class="wp-block-image size-full"><img src="/assets/images/medium/a2c1d89dce6b8230.png" alt="" class="wp-image-108593"/><figcaption>la configurazione di una traccia di GPX Animator</figcaption></figure>
 <!-- /wp:image -->
 
 <!-- wp:paragraph -->
@@ -187,7 +187,7 @@ tags:
 <!-- /wp:paragraph -->
 
 <!-- wp:image {"id":108596,"sizeSlug":"large","linkDestination":"none"} -->
-<figure class="wp-block-image size-large"><img src="https://de.straba.us/wp-content/uploads/2021/09/short-1-1024x576.gif" alt="" class="wp-image-108596"/><figcaption>uno zoom su una zona del percorso</figcaption></figure>
+<figure class="wp-block-image size-large"><img src="/assets/images/medium/1862d363691cb7c9.gif" alt="" class="wp-image-108596"/><figcaption>uno zoom su una zona del percorso</figcaption></figure>
 <!-- /wp:image -->
 
 <!-- wp:paragraph -->
@@ -210,9 +210,4 @@ tags:
 <ul><li><a href="https://maps.openrouteservice.org">OpenRouteService</a>:  per creare i percorsi</li><li><a href="https://umap.openstreetmap.fr">uMap</a>: per avere una mappa navigabile</li><li><a href="https://gpx.studio">GPX.studio</a>: per ripulire il flle gpx e il profilo altimetrico</li><li><a href="https://gpx-animator.app/">GPX Animator</a>: per creare il video con la traccia GPX disegnata</li><li>.. il software di video editing che preferisci</li></ul>
 <!-- /wp:list -->
 
-<figure><img src="/assets/images/medium/a7279d28d6d3e521.png" alt="Come creare un video che mostra un percorso su un mappa con i dati di OpenStreetMap" /></figure>
-<figure><img src="/assets/images/medium/1197560f422dd1ad.png" alt="Come creare un video che mostra un percorso su un mappa con i dati di OpenStreetMap" /></figure>
-<figure><img src="/assets/images/medium/58cf268a6bdb035f.png" alt="Come creare un video che mostra un percorso su un mappa con i dati di OpenStreetMap" /></figure>
-<figure><img src="/assets/images/medium/a2c1d89dce6b8230.png" alt="Come creare un video che mostra un percorso su un mappa con i dati di OpenStreetMap" /></figure>
-<figure><img src="/assets/images/medium/1862d363691cb7c9.gif" alt="Come creare un video che mostra un percorso su un mappa con i dati di OpenStreetMap" /></figure>
 <p><a href="https://medium.com/p/619720f15188">Versione originale su Medium</a></p>

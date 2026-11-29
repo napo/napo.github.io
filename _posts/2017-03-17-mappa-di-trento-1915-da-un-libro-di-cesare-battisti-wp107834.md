@@ -18,7 +18,7 @@ tags:
 
 <figure class="featured-image"><img src="https://de.straba.us/wp-content/uploads/2017/03/trento1915_mask.png" alt="mappa di Trento 1915 - da un libro di Cesare Battisti" /></figure>
 
-<blockquote><img class="alignleft wp-image-107836 " src="http://de.straba.us/wp-content/uploads/2017/03/Cesare_Battisti_Milano_1915_portrait-233x300.jpg" width="117" height="151" />
+<blockquote><img class="alignleft wp-image-107836 " src="/assets/images/medium/de4cf09b6f944535.jpg" width="117" height="151" />
 
 Di più avrei potuto fare, specialmente nel campo statistico, se non ci fosse nel nostro paese, e nei privati e negli enti morali, una tal quale ritrosia a confidare al dominio del pubblico dati, fatti e notizie.
 <em><span style="font-size: small;">Cesare Battisti, Trento, 9 Settembre 1898.</span></em></blockquote>
@@ -28,6 +28,10 @@ Una frase del secolo scorso che marca ancora di più l'<em>importanza</em> degli
 Sono venuto a conoscenza di questo testo grazie all<a href="http://www.chefuturo.it/2016/01/wikipedia-trova-casa-in-biblioteca/">'operato della Biblioteca Comunale di Trento </a>con l'iniziativa di fare uso del servizio civile al fine di amplificare i contenuti di opere in pubblico dominio attraverso Wikipedia e i progetti fratelli.
 <img class="alignright" src="https://upload.wikimedia.org/wikipedia/commons/thumb/b/b5/Battisti_-_Il_Trentino%2C_cenni_geografici%2C_storici%2C_economici%2C_1915_00.jpg/450px-Battisti_-_Il_Trentino%2C_cenni_geografici%2C_storici%2C_economici%2C_1915_00.jpg" width="112" height="171" />Pertanto, ora, su <a href="https://it.wikisource.org/">Wikisource</a>, si trovano anche altri <a href="https://it.wikisource.org/wiki/Autore:Cesare_Battisti">libri di questo autore</a>.
 Fra questi un ulteriore libro dedicato al Trentino dal titolo "<a href="https://it.wikisource.org/wiki/Il_Trentino,_cenni_geografici,_storici,_economici">Il Trentino, cenni geografici, storici, economici</a>" pubblicato nel 1915. La copertina riporta che nel libro sono presenti 18 illustrazioni e 19 carte geografiche a colori. Anche qui, il progetto della Biblioteca Comunale, ha lavorato per portare questo materiale su su <a href="https://commons.wikimedia.org/">Commons</a> e renderlo così disponibile a chiunque creando la <a href="https://commons.wikimedia.org/wiki/Category:Illustrations_from_Battisti_-_Il_Trentino,_cenni_geografici,_storici,_economici,_1915">categoria</a> delle illustrazioni del libro.
+
+<figure><img src="/assets/images/medium/05408ceca5e9fa77.gif" alt="http://labmod.org/maps/trento1915/mask.html" /></figure>
+
+<figure><img src="/assets/images/medium/c9133f4033f5eb14.jpg" alt="" /></figure>
 
 Il <a href="http://www.apogeonline.com/webzine/2013/01/14/quando-viene-a-mancare-il-copyright">copyright scade a 70 anni</a> dalla morte dell'autore, e, pertanto, tutto questo materiale può essere distribuito in pubblico dominio.
 Molto probabilmente quel pubblico dominio a cui Cesare Battisti si appellava per poter creare le sue opere.
@@ -77,7 +81,4 @@ Tutto questo grazie al lavoro di Cesare Battisti, del servizio civile della Bibl
 
 &nbsp;
 
-<figure><img src="/assets/images/medium/de4cf09b6f944535.jpg" alt="mappa di Trento 1915 — da un libro di Cesare Battisti" /></figure>
-<figure><img src="/assets/images/medium/05408ceca5e9fa77.gif" alt="mappa di Trento 1915 — da un libro di Cesare Battisti" /></figure>
-<figure><img src="/assets/images/medium/c9133f4033f5eb14.jpg" alt="mappa di Trento 1915 — da un libro di Cesare Battisti" /></figure>
 <p><a href="https://medium.com/p/84935794b1ed">Versione originale su Medium</a></p>

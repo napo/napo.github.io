@@ -22,7 +22,7 @@ tags:
 <!-- /wp:paragraph -->
 
 <!-- wp:image {"id":108394,"sizeSlug":"large","className":"is-style-rounded"} -->
-<figure class="wp-block-image size-large is-style-rounded"><img src="https://de.straba.us/wp-content/uploads/2020/08/la-trento-che-vorrei-foto-672x512-2.jpg" alt="" class="wp-image-108394"/><figcaption><em>Foto Francesca Fattinger </em></figcaption></figure>
+<figure class="wp-block-image size-large is-style-rounded"><img src="/assets/images/medium/dc644e552d8bc005.jpeg" alt="" class="wp-image-108394"/><figcaption><em>Foto Francesca Fattinger </em></figcaption></figure>
 <!-- /wp:image -->
 
 <!-- wp:separator -->
@@ -74,7 +74,7 @@ tags:
 <!-- /wp:paragraph -->
 
 <!-- wp:image {"id":108389,"sizeSlug":"large"} -->
-<figure class="wp-block-image size-large"><img src="https://de.straba.us/wp-content/uploads/2020/08/immagine.png" alt="" class="wp-image-108389"/><figcaption>map data © <a rel="noreferrer noopener" target="_blank" href="http://osm.org/copyright">OpenStreetMap contributors</a> under ODbL</figcaption></figure>
+<figure class="wp-block-image size-large"><img src="/assets/images/medium/6bfc3d7aec216c65.png" alt="" class="wp-image-108389"/><figcaption>map data © <a rel="noreferrer noopener" target="_blank" href="http://osm.org/copyright">OpenStreetMap contributors</a> under ODbL</figcaption></figure>
 <!-- /wp:image -->
 
 <!-- wp:paragraph -->
@@ -137,6 +137,4 @@ tags:
 <p>Lihua ed io invece ci guardiamo e, senza dirci nulla, decidiamo di non salire. Questo perché siamo in anticipo per arrivare alla festa di compleanno, e prendere il treno in direzione opposta ci darà la possibilità di goderci ancora gli scorci sulla nostra città e... di fare il “salto di Ponte Alto”.</p>
 <!-- /wp:paragraph -->
 
-<figure><img src="/assets/images/medium/dc644e552d8bc005.jpeg" alt="la Trento che vorrei: il giro largo" /></figure>
-<figure><img src="/assets/images/medium/6bfc3d7aec216c65.png" alt="la Trento che vorrei: il giro largo" /></figure>
 <p><a href="https://medium.com/p/3a7b1edd50c6">Versione originale su Medium</a></p>

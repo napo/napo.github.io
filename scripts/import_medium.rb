@@ -39,33 +39,184 @@ def sniff_image_extension(path)
   nil
 end
 
+APPENDED_MEDIUM_FIGURE = %r{^<figure><img src="/assets/images/medium/[0-9a-f]{16}\.[a-z]+" alt="[^"]*" /></figure>[ \t]*\n?}
+EXTERNAL_WP_IMAGE = %r{(?:https?:)?//[^"'\s<>]+/wp-content/uploads/[^"'\s<>?]+\.(?:avif|gif|jpe?g|png|svg|webp)(?:\?[^"'\s<>]*)?}i
+ANCHOR_MIN_TOKENS = 4
+ANCHOR_MIN_SCORE = 0.6
+MAX_IMAGE_DISTANCE = 3.0
+
+# Sequenza di blocchi di testo e immagini nell'ordine della storia Medium.
+def medium_blocks(html)
+  html.scan(%r{<(p|h[1-6]|blockquote|li|pre|figure)\b[^>]*>(.*?)</\1>}im).filter_map do |tag, inner|
+    if tag.downcase == "figure"
+      image = image_tags(inner).first
+      next unless image
+
+      caption = inner[%r{<figcaption\b[^>]*>(.*?)</figcaption>}im, 1].to_s
+      caption = CGI.unescapeHTML(caption.gsub(/<[^>]*>/, " ")).gsub(/\s+/, " ").strip
+      { type: :image, url: image[1], caption: caption }
+    else
+      { type: :text, tokens: tokens(inner) }
+    end
+  end
+end
+
+def containment(anchor, block)
+  return 0.0 if anchor.empty?
+
+  (anchor & block).length.to_f / anchor.length
+end
+
+# Indice del blocco WordPress che contiene meglio il testo di riferimento, a partire da `from`.
+def find_anchor(anchor, wp_tokens, from)
+  return if anchor.nil? || anchor.length < ANCHOR_MIN_TOKENS
+
+  best = (from...wp_tokens.length).map { |index| [containment(anchor, wp_tokens[index]), index] }.max_by(&:first)
+  best[1] if best && best[0] >= ANCHOR_MIN_SCORE
+end
+
+def external_images(block)
+  image_tags(block).map { |_, url, _, _| url }.select { |url| url.match?(/\A#{EXTERNAL_WP_IMAGE}\z/) }.uniq
+end
+
+# Punta alla copia locale il tag <img> con quell'URL (e i link all'immagine a piena risoluzione).
+def replace_external_image(block, url, local_url)
+  block = block.gsub(/<img\b[^>]*>/im) do |tag|
+    source = image_tags(tag).first
+    next tag unless source && source[1] == url
+
+    tag.sub(source[3], %(src="#{CGI.escapeHTML(local_url)}"))
+       .gsub(/\s(?:srcset|sizes|data-url|data-orig-file|data-medium-file|data-large-file)=(["'])[^"']*\1/i, "")
+  end
+  bare = url.sub(/\?.*\z/, "")
+  # Gli URL del CDN Jetpack (i0.wp.com…) compaiono anche in altri tag della galleria: lì basta il src.
+  bare.match?(%r{//i\d\.wp\.com/}) ? block : block.gsub(bare, local_url)
+end
+
+# Abbina in ordine le immagini Medium (posizione stimata dal testo) alle immagini WordPress esterne,
+# minimizzando la distanza in blocchi. Restituisce { indice immagine => indice blocco }.
+def align_images(positions, externals)
+  rows = positions.length
+  cols = externals.length
+  cost = Array.new(rows + 1) { Array.new(cols + 1, 0.0) }
+  move = Array.new(rows + 1) { Array.new(cols + 1) }
+  (1..rows).each { |i| cost[i][0] = i * MAX_IMAGE_DISTANCE; move[i][0] = :skip_image }
+  (1..cols).each { |j| move[0][j] = :skip_external }
+  (1..rows).each do |i|
+    (1..cols).each do |j|
+      options = [[cost[i - 1][j] + MAX_IMAGE_DISTANCE, :skip_image], [cost[i][j - 1], :skip_external]]
+      distance = (positions[i - 1] - externals[j - 1][0]).abs
+      options << [cost[i - 1][j - 1] + distance, :match] if distance < MAX_IMAGE_DISTANCE
+      cost[i][j], move[i][j] = options.min_by(&:first)
+    end
+  end
+
+  pairs = {}
+  i = rows
+  j = cols
+  while i.positive? && j.positive?
+    case move[i][j]
+    when :match then pairs[i - 1] = externals[j - 1]; i -= 1; j -= 1
+    when :skip_image then i -= 1
+    else j -= 1
+    end
+  end
+  pairs
+end
+
+# Colloca le immagini di una storia Medium accanto al paragrafo che le precede (o segue) nel testo.
+# Se lì vicino c'è un'immagine WordPress rimasta esterna, ne sostituisce l'URL con la copia locale.
+# Restituisce [blocchi aggiornati, figure non collocate].
+def place_medium_images(blocks, story, site_dir, downloaded)
+  wp_tokens = blocks.map { |block| tokens(block) }
+  sequence = medium_blocks(story[:content])
+  images = []
+  unplaced = []
+  cursor = 0
+
+  sequence.each_with_index do |item, position|
+    next unless item[:type] == :image
+    next if blocks.any? { |block| block.include?(item[:url]) || block.include?(CGI.escapeHTML(item[:url])) }
+
+    local_url = download_image(item[:url], site_dir, downloaded)
+    next if blocks.any? { |block| block.include?(local_url) }
+
+    previous_text = sequence[0...position].reverse.find { |other| other[:type] == :text && other[:tokens].length >= ANCHOR_MIN_TOKENS }
+    next_text = sequence[(position + 1)..].find { |other| other[:type] == :text && other[:tokens].length >= ANCHOR_MIN_TOKENS }
+    figure = %(<figure><img src="#{CGI.escapeHTML(local_url)}" alt="#{CGI.escapeHTML(item[:caption].to_s)}" /></figure>)
+
+    if (index = find_anchor(previous_text&.fetch(:tokens), wp_tokens, cursor))
+      images << { local_url: local_url, figure: figure, index: index, after: true, position: index + 0.5 }
+    elsif (index = find_anchor(next_text&.fetch(:tokens), wp_tokens, cursor))
+      images << { local_url: local_url, figure: figure, index: index, after: false, position: index - 0.5 }
+    else
+      unplaced << figure
+      next
+    end
+    cursor = index
+  end
+
+  # Una voce per ogni immagine esterna, anche se più immagini stanno nello stesso blocco (gallerie).
+  externals = blocks.each_index.flat_map do |index|
+    next [] if blocks[index].include?('class="featured-image"')
+
+    external_images(blocks[index]).map { |url| [index, url] }
+  end
+  pairs = align_images(images.map { |image| image[:position] }, externals)
+
+  insert_after = Hash.new { |hash, key| hash[key] = [] }
+  insert_before = Hash.new { |hash, key| hash[key] = [] }
+  images.each_with_index do |image, number|
+    if (target = pairs[number])
+      index, url = target
+      blocks[index] = replace_external_image(blocks[index], url, image[:local_url])
+    else
+      (image[:after] ? insert_after : insert_before)[image[:index]] << image[:figure]
+    end
+  end
+
+  merged = blocks.each_with_index.flat_map do |block, index|
+    insert_before[index] + [block] + insert_after[index]
+  end
+  [merged, unplaced]
+end
+
 def merge_duplicate_images(duplicates, site_dir, downloaded)
   duplicates.group_by { |_, existing, _| existing[:path] }.each do |path, matches|
-    full_path = path
-    source = File.read(full_path)
-    existing_content = source.split(/^---\s*$\n?/, 3)[2].to_s
-    known_urls = image_tags(existing_content).map { |_, url, _, _| url }.to_set
-    figures = []
+    source = File.read(path)
+    _, front, content = source.split(/^---\s*$\n?/, 3)
+    # Toglie le figure accodate da import precedenti: vengono ricollocate qui sotto.
+    content = content.to_s.gsub(APPENDED_MEDIUM_FIGURE, "")
+    blocks = content.strip.split(/\n[ \t]*\n+/)
+    leftovers = []
+    links = []
 
     matches.each do |story, _, _|
-      image_tags(story[:content]).each do |_, url, _, _|
-        next if known_urls.include?(url) || medium_image_already_present?(existing_content, url)
+      blocks, unplaced = place_medium_images(blocks, story, site_dir, downloaded)
+      leftovers.concat(unplaced)
+      unplaced.each { |figure| $stderr.puts "Immagine Medium non collocata (finisce in coda): #{path}: #{figure}" }
+      next if content.include?(story[:url]) || links.any? { |link| link.include?(story[:url]) }
 
-        local_url = download_image(url, site_dir, downloaded)
-        figures << %(<figure><img src="#{CGI.escapeHTML(local_url)}" alt="#{CGI.escapeHTML(story[:title])}" /></figure>)
-        known_urls << url
-      end
-
-      unless existing_content.include?(story[:url])
-        figures << %(<p><a href="#{CGI.escapeHTML(story[:url])}">Versione originale su Medium</a></p>)
-        existing_content += story[:url]
-      end
+      links << %(<p><a href="#{CGI.escapeHTML(story[:url])}">Versione originale su Medium</a></p>)
     end
 
-    next if figures.empty?
-
-    File.write(full_path, "#{source.rstrip}\n\n#{figures.join("\n")}\n")
+    body = blocks.join("\n\n")
+    body += "\n\n#{leftovers.join("\n")}" unless leftovers.empty?
+    body += "\n\n#{links.join("\n")}" unless links.empty?
+    updated = "---\n#{front}---\n\n#{body}\n"
+    File.write(path, updated) unless updated == source
   end
+end
+
+def report_external_images(site_dir)
+  remaining = Dir.glob(File.join(site_dir, "_posts", "*.md")).sort.filter_map do |path|
+    count = File.read(path).scan(EXTERNAL_WP_IMAGE).uniq.length
+    [path.delete_prefix("#{site_dir}/"), count] if count.positive?
+  end
+  return if remaining.empty?
+
+  puts "Articoli con immagini WordPress ancora esterne: #{remaining.length} (#{remaining.sum(&:last)} immagini)"
+  remaining.each { |path, count| puts "  #{count}\t#{path}" }
 end
 
 def command_output(*command)
@@ -332,7 +483,7 @@ def cleanup_previous_import(site_dir)
 end
 
 unless (2..3).cover?(ARGV.length)
-  abort "Uso: ruby scripts/import_medium.rb EXPORT.zip JEKYLL_SITE_DIR [--dry-run]"
+  abort "Uso: ruby scripts/import_medium.rb EXPORT.zip JEKYLL_SITE_DIR [--dry-run|--merge-only]"
 end
 
 archive_path, site_dir, option = ARGV
@@ -340,7 +491,7 @@ archive_path = File.expand_path(archive_path)
 site_dir = File.expand_path(site_dir)
 abort "Archivio Medium non trovato: #{archive_path}" unless File.file?(archive_path)
 abort "Cartella Jekyll non trovata: #{site_dir}" unless File.directory?(site_dir)
-abort "Opzione non riconosciuta: #{option}" if option && option != "--dry-run"
+abort "Opzione non riconosciuta: #{option}" if option && !%w[--dry-run --merge-only].include?(option)
 
 stories = read_medium_stories(archive_path)
 wordpress_posts = read_wordpress_posts(site_dir)
@@ -362,6 +513,14 @@ end
 
 exit if option == "--dry-run"
 
+if option == "--merge-only"
+  # Ricolloca solo le immagini degli articoli accorpati, senza rigenerare i post *-medium-*.md.
+  downloaded = {}
+  merge_duplicate_images(duplicates, site_dir, downloaded)
+  report_external_images(site_dir)
+  exit
+end
+
 cleanup_previous_import(site_dir)
 downloaded = {}
 output_dir = File.join(site_dir, "_posts")
@@ -375,3 +534,4 @@ kept.each do |story|
 end
 
 puts "Immagini Medium scaricate: #{downloaded.length}"
+report_external_images(site_dir)

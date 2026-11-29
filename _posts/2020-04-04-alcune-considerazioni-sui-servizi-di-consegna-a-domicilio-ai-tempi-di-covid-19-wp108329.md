@@ -41,7 +41,7 @@ tags:
 <!-- /wp:paragraph -->
 
 <!-- wp:image {"id":108332,"sizeSlug":"large"} -->
-<figure class="wp-block-image size-large"><img src="https://i2.wp.com/de.straba.us/wp-content/uploads/2020/04/index.jpeg?fit=851%2C1024&amp;ssl=1" alt="" class="wp-image-108332"/><figcaption>una consegna a domicilio con "o panaro"a Trento <br>(credits: il mio papà)</figcaption></figure>
+<figure class="wp-block-image size-large"><img src="/assets/images/medium/702bae8840e89ed2.jpg" alt="" class="wp-image-108332"/><figcaption>una consegna a domicilio con "o panaro"a Trento <br>(credits: il mio papà)</figcaption></figure>
 <!-- /wp:image -->
 
 <!-- wp:paragraph -->
@@ -64,5 +64,4 @@ tags:
 <p><br></p>
 <!-- /wp:paragraph -->
 
-<figure><img src="/assets/images/medium/702bae8840e89ed2.jpg" alt="alcune considerazioni sui servizi di consegna a domicilio ai tempi di covid-19" /></figure>
 <p><a href="https://medium.com/p/c9f2e787c3d9">Versione originale su Medium</a></p>

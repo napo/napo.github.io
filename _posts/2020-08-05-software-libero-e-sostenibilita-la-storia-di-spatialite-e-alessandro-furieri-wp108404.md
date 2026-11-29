@@ -64,7 +64,7 @@ tags:
 <!-- /wp:paragraph -->
 
 <!-- wp:image {"id":108406,"sizeSlug":"large"} -->
-<figure class="wp-block-image size-large"><img src="https://de.straba.us/wp-content/uploads/2020/08/spatialite-logo-big.png" alt="" class="wp-image-108406"/><figcaption>il logo di spatialite</figcaption></figure>
+<figure class="wp-block-image size-large"><img src="/assets/images/medium/d33757977570c555.png" alt="" class="wp-image-108406"/><figcaption>il logo di spatialite</figcaption></figure>
 <!-- /wp:image -->
 
 <!-- wp:paragraph -->
@@ -184,7 +184,7 @@ tags:
 <!-- /wp:paragraph -->
 
 <!-- wp:image {"id":108405,"sizeSlug":"large"} -->
-<figure class="wp-block-image size-large"><img src="https://de.straba.us/wp-content/uploads/2020/08/Mexican_Standoff.jpg" alt="" class="wp-image-108405"/><figcaption><a href="https://www.flickr.com/people/28293006@N05">Martin SoulStealer</a> - <a href="https://commons.wikimedia.org/wiki/Flickr">Flickr</a>: <a href="https://www.flickr.com/photos/28293006@N05/8144747570">Mexican Standoff</a><br>Scene from a "steampunk" convention, The Asylum, Lincoln, England, September 2012 CC-BY</figcaption></figure>
+<figure class="wp-block-image size-large"><img src="/assets/images/medium/0bad4a496e806e35.jpg" alt="" class="wp-image-108405"/><figcaption><a href="https://www.flickr.com/people/28293006@N05">Martin SoulStealer</a> - <a href="https://commons.wikimedia.org/wiki/Flickr">Flickr</a>: <a href="https://www.flickr.com/photos/28293006@N05/8144747570">Mexican Standoff</a><br>Scene from a "steampunk" convention, The Asylum, Lincoln, England, September 2012 CC-BY</figcaption></figure>
 <!-- /wp:image -->
 
 <!-- wp:heading {"level":4} -->
@@ -243,6 +243,4 @@ tags:
 <p class="has-text-align-right">Alessandro Furieri</p>
 <!-- /wp:paragraph -->
 
-<figure><img src="/assets/images/medium/d33757977570c555.png" alt="Software libero e sostenibilità: la storia di SpatiaLite e Alessandro Furieri" /></figure>
-<figure><img src="/assets/images/medium/0bad4a496e806e35.jpg" alt="Software libero e sostenibilità: la storia di SpatiaLite e Alessandro Furieri" /></figure>
 <p><a href="https://medium.com/p/19b5993e1b83">Versione originale su Medium</a></p>

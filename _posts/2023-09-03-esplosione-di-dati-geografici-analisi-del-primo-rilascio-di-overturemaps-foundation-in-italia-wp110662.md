@@ -28,7 +28,7 @@ tags:
 <!-- /wp:paragraph -->
 
 <!-- wp:image {"id":110679,"sizeSlug":"full","linkDestination":"none"} -->
-<figure class="wp-block-image size-full"><img src="https://de.straba.us/wp-content/uploads/2023/09/image-2.png" alt="" class="wp-image-110679"/></figure>
+<figure class="wp-block-image size-full"><img src="/assets/images/medium/9079063643eeea3b.png" alt="" class="wp-image-110679"/></figure>
 <!-- /wp:image -->
 
 <!-- wp:heading -->
@@ -52,7 +52,7 @@ tags:
 <!-- /wp:paragraph -->
 
 <!-- wp:image {"id":110681,"sizeSlug":"full","linkDestination":"none"} -->
-<figure class="wp-block-image size-full"><img src="https://de.straba.us/wp-content/uploads/2023/09/image-4.png" alt="" class="wp-image-110681"/></figure>
+<figure class="wp-block-image size-full"><img src="/assets/images/medium/fc33320683638396.png" alt="" class="wp-image-110681"/></figure>
 <!-- /wp:image -->
 
 <!-- wp:paragraph -->
@@ -60,7 +60,7 @@ tags:
 <!-- /wp:paragraph -->
 
 <!-- wp:image {"id":110680,"sizeSlug":"full","linkDestination":"none"} -->
-<figure class="wp-block-image size-full"><img src="https://de.straba.us/wp-content/uploads/2023/09/image-3.png" alt="" class="wp-image-110680"/></figure>
+<figure class="wp-block-image size-full"><img src="/assets/images/medium/3b468c3a5fa350ff.png" alt="" class="wp-image-110680"/></figure>
 <!-- /wp:image -->
 
 <!-- wp:heading -->
@@ -72,7 +72,7 @@ tags:
 <!-- /wp:paragraph -->
 
 <!-- wp:image {"id":110682,"sizeSlug":"full","linkDestination":"none"} -->
-<figure class="wp-block-image size-full"><img src="https://de.straba.us/wp-content/uploads/2023/09/image-5.png" alt="" class="wp-image-110682"/></figure>
+<figure class="wp-block-image size-full"><img src="/assets/images/medium/f9abc4f956b867fe.png" alt="" class="wp-image-110682"/></figure>
 <!-- /wp:image -->
 
 <!-- wp:paragraph -->
@@ -92,7 +92,7 @@ tags:
 <!-- /wp:paragraph -->
 
 <!-- wp:image {"id":110683,"sizeSlug":"full","linkDestination":"none"} -->
-<figure class="wp-block-image size-full"><img src="https://de.straba.us/wp-content/uploads/2023/09/image-6.png" alt="" class="wp-image-110683"/></figure>
+<figure class="wp-block-image size-full"><img src="/assets/images/medium/00131beb23bea10f.png" alt="" class="wp-image-110683"/></figure>
 <!-- /wp:image -->
 
 <!-- wp:paragraph -->
@@ -124,7 +124,7 @@ tags:
 <!-- /wp:paragraph -->
 
 <!-- wp:image {"id":110673,"sizeSlug":"full","linkDestination":"none"} -->
-<figure class="wp-block-image size-full"><img src="https://de.straba.us/wp-content/uploads/2023/09/image.png" alt="" class="wp-image-110673"/></figure>
+<figure class="wp-block-image size-full"><img src="/assets/images/medium/7ce257cdd6f08fbe.png" alt="" class="wp-image-110673"/></figure>
 <!-- /wp:image -->
 
 <!-- wp:paragraph -->
@@ -132,7 +132,7 @@ tags:
 <!-- /wp:paragraph -->
 
 <!-- wp:image {"align":"center","id":110674,"sizeSlug":"full","linkDestination":"none"} -->
-<figure class="wp-block-image aligncenter size-full"><img src="https://de.straba.us/wp-content/uploads/2023/09/Screencast-from-2023-09-03-16-31-07.gif" alt="" class="wp-image-110674"/></figure>
+<figure class="wp-block-image aligncenter size-full"><img src="/assets/images/medium/2999b5d819ecbc96.gif" alt="" class="wp-image-110674"/></figure>
 <!-- /wp:image -->
 
 <!-- wp:paragraph -->
@@ -140,7 +140,7 @@ tags:
 <!-- /wp:paragraph -->
 
 <!-- wp:image {"id":110677,"sizeSlug":"full","linkDestination":"none"} -->
-<figure class="wp-block-image size-full"><img src="https://de.straba.us/wp-content/uploads/2023/09/Screencast-from-2023-09-03-16-53-55-2.gif" alt="" class="wp-image-110677"/></figure>
+<figure class="wp-block-image size-full"><img src="/assets/images/medium/2cff3f7be10be335.gif" alt="" class="wp-image-110677"/></figure>
 <!-- /wp:image -->
 
 <!-- wp:paragraph -->
@@ -164,16 +164,7 @@ tags:
 <!-- /wp:paragraph -->
 
 <!-- wp:image {"id":110678,"sizeSlug":"full","linkDestination":"none"} -->
-<figure class="wp-block-image size-full"><img src="https://de.straba.us/wp-content/uploads/2023/09/image-1.png" alt="" class="wp-image-110678"/></figure>
+<figure class="wp-block-image size-full"><img src="/assets/images/medium/7f05235d088feb93.png" alt="" class="wp-image-110678"/></figure>
 <!-- /wp:image -->
 
-<figure><img src="/assets/images/medium/9079063643eeea3b.png" alt="Esplosione di dati geografici: analisi del primo rilascio di OvertureMaps Foundation in Italia" /></figure>
-<figure><img src="/assets/images/medium/fc33320683638396.png" alt="Esplosione di dati geografici: analisi del primo rilascio di OvertureMaps Foundation in Italia" /></figure>
-<figure><img src="/assets/images/medium/3b468c3a5fa350ff.png" alt="Esplosione di dati geografici: analisi del primo rilascio di OvertureMaps Foundation in Italia" /></figure>
-<figure><img src="/assets/images/medium/f9abc4f956b867fe.png" alt="Esplosione di dati geografici: analisi del primo rilascio di OvertureMaps Foundation in Italia" /></figure>
-<figure><img src="/assets/images/medium/00131beb23bea10f.png" alt="Esplosione di dati geografici: analisi del primo rilascio di OvertureMaps Foundation in Italia" /></figure>
-<figure><img src="/assets/images/medium/7ce257cdd6f08fbe.png" alt="Esplosione di dati geografici: analisi del primo rilascio di OvertureMaps Foundation in Italia" /></figure>
-<figure><img src="/assets/images/medium/2999b5d819ecbc96.gif" alt="Esplosione di dati geografici: analisi del primo rilascio di OvertureMaps Foundation in Italia" /></figure>
-<figure><img src="/assets/images/medium/2cff3f7be10be335.gif" alt="Esplosione di dati geografici: analisi del primo rilascio di OvertureMaps Foundation in Italia" /></figure>
-<figure><img src="/assets/images/medium/7f05235d088feb93.png" alt="Esplosione di dati geografici: analisi del primo rilascio di OvertureMaps Foundation in Italia" /></figure>
 <p><a href="https://medium.com/p/94f2114a25f8">Versione originale su Medium</a></p>

@@ -21,7 +21,7 @@ tags:
 <!-- /wp:paragraph -->
 
 <!-- wp:image {"id":108306,"sizeSlug":"large"} -->
-<figure class="wp-block-image size-large"><img src="https://i0.wp.com/de.straba.us/wp-content/uploads/2020/03/Peek-2020-03-10-22-30.gif?fit=1024%2C629&amp;ssl=1" alt="" class="wp-image-108306"/></figure>
+<figure class="wp-block-image size-large"><img src="/assets/images/medium/4b025f35d774e819.gif" alt="" class="wp-image-108306"/></figure>
 <!-- /wp:image -->
 
 <!-- wp:paragraph -->
@@ -37,7 +37,7 @@ tags:
 <!-- /wp:paragraph -->
 
 <!-- wp:image {"id":108314,"sizeSlug":"large"} -->
-<figure class="wp-block-image size-large"><img src="https://de.straba.us/wp-content/uploads/2020/03/Selection_9991392.png" alt="" class="wp-image-108314"/><figcaption>schema riassuntivo del funzionamento di Map With AI (fonte: Facebook)</figcaption></figure>
+<figure class="wp-block-image size-large"><img src="/assets/images/medium/4f1a33e920607d93.png" alt="" class="wp-image-108314"/><figcaption>schema riassuntivo del funzionamento di Map With AI (fonte: Facebook)</figcaption></figure>
 <!-- /wp:image -->
 
 <!-- wp:paragraph -->
@@ -53,7 +53,7 @@ tags:
 <!-- /wp:paragraph -->
 
 <!-- wp:image {"id":108308,"sizeSlug":"large"} -->
-<figure class="wp-block-image size-large"><img src="https://de.straba.us/wp-content/uploads/2020/03/Map-Updates_OSM.jpg" alt="" class="wp-image-108308"/><figcaption>esempio classico di workflow di lavoro sul riuso dei dati openstreetmap (fonte: Facebook)</figcaption></figure>
+<figure class="wp-block-image size-large"><img src="/assets/images/medium/903f508231acca52.jpg" alt="" class="wp-image-108308"/><figcaption>esempio classico di workflow di lavoro sul riuso dei dati openstreetmap (fonte: Facebook)</figcaption></figure>
 <!-- /wp:image -->
 
 <!-- wp:paragraph -->
@@ -61,7 +61,7 @@ tags:
 <!-- /wp:paragraph -->
 
 <!-- wp:image {"id":108309,"sizeSlug":"large"} -->
-<figure class="wp-block-image size-large"><img src="https://de.straba.us/wp-content/uploads/2020/03/Eng-Blog-_Map-Updates_V1-11.jpg" alt="" class="wp-image-108309"/><figcaption>lo schema di validazione di MaRS (fonte: Facebook)</figcaption></figure>
+<figure class="wp-block-image size-large"><img src="/assets/images/medium/d475fcb02ed7ea8d.jpg" alt="" class="wp-image-108309"/><figcaption>lo schema di validazione di MaRS (fonte: Facebook)</figcaption></figure>
 <!-- /wp:image -->
 
 <!-- wp:paragraph -->
@@ -69,7 +69,7 @@ tags:
 <!-- /wp:paragraph -->
 
 <!-- wp:image {"id":108310,"sizeSlug":"large"} -->
-<figure class="wp-block-image size-large"><img src="https://de.straba.us/wp-content/uploads/2020/03/Eng-Blog-_Map-Updates_V1-13.jpg" alt="" class="wp-image-108310"/><figcaption>il workflow di MaRS (fonte: Facebook)</figcaption></figure>
+<figure class="wp-block-image size-large"><img src="/assets/images/medium/452ef6717abeb285.jpg" alt="" class="wp-image-108310"/><figcaption>il workflow di MaRS (fonte: Facebook)</figcaption></figure>
 <!-- /wp:image -->
 
 <!-- wp:paragraph -->
@@ -77,7 +77,7 @@ tags:
 <!-- /wp:paragraph -->
 
 <!-- wp:image {"id":108311,"sizeSlug":"large"} -->
-<figure class="wp-block-image size-large"><img src="https://i0.wp.com/de.straba.us/wp-content/uploads/2020/03/daylight-header.jpg?fit=1024%2C310&amp;ssl=1" alt="" class="wp-image-108311"/><figcaption>l'attuale logo di Dalylight Map Distribution (fonte: Michal Migurski)<br></figcaption></figure>
+<figure class="wp-block-image size-large"><img src="/assets/images/medium/b64424e567fb31e5.jpg" alt="" class="wp-image-108311"/><figcaption>l'attuale logo di Dalylight Map Distribution (fonte: Michal Migurski)<br></figcaption></figure>
 <!-- /wp:image -->
 
 <!-- wp:paragraph -->
@@ -88,10 +88,4 @@ tags:
 <p>... un contributo che sicuramente cambierà il modo di vedere OpenStreetMap</p>
 <!-- /wp:paragraph -->
 
-<figure><img src="/assets/images/medium/4b025f35d774e819.gif" alt="Daylight Map Distribution — il dataset OpenStreetMap di Facebook" /></figure>
-<figure><img src="/assets/images/medium/4f1a33e920607d93.png" alt="Daylight Map Distribution — il dataset OpenStreetMap di Facebook" /></figure>
-<figure><img src="/assets/images/medium/903f508231acca52.jpg" alt="Daylight Map Distribution — il dataset OpenStreetMap di Facebook" /></figure>
-<figure><img src="/assets/images/medium/d475fcb02ed7ea8d.jpg" alt="Daylight Map Distribution — il dataset OpenStreetMap di Facebook" /></figure>
-<figure><img src="/assets/images/medium/452ef6717abeb285.jpg" alt="Daylight Map Distribution — il dataset OpenStreetMap di Facebook" /></figure>
-<figure><img src="/assets/images/medium/b64424e567fb31e5.jpg" alt="Daylight Map Distribution — il dataset OpenStreetMap di Facebook" /></figure>
 <p><a href="https://medium.com/p/c14befeb2867">Versione originale su Medium</a></p>

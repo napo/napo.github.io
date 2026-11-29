@@ -34,7 +34,7 @@ tags:
 <!-- /wp:paragraph -->
 
 <!-- wp:image {"id":108185} -->
-<figure class="wp-block-image"><img src="https://i1.wp.com/de.straba.us/wp-content/uploads/2019/06/1559499647972-f3ca1e46-26cd-42e4-83fc-daecb9d79318_.jpg?fit=682%2C1024" alt="" class="wp-image-108185"/></figure>
+<figure class="wp-block-image"><img src="/assets/images/medium/bec488958c6dcd65.jpg" alt="" class="wp-image-108185"/></figure>
 <!-- /wp:image -->
 
 <!-- wp:paragraph -->
@@ -50,13 +50,11 @@ tags:
 <!-- /wp:paragraph -->
 
 <!-- wp:image {"id":108184} -->
-<figure class="wp-block-image"><img src="https://i0.wp.com/de.straba.us/wp-content/uploads/2019/06/shadow.png?fit=1024%2C342" alt="" class="wp-image-108184"/></figure>
+<figure class="wp-block-image"><img src="/assets/images/medium/db3c3c4e1c54b4e4.png" alt="" class="wp-image-108184"/></figure>
 <!-- /wp:image -->
 
 <!-- wp:paragraph -->
 <p><strong>Grazie di tutto</strong>, le vostre giocatrici preferite.</p>
 <!-- /wp:paragraph -->
 
-<figure><img src="/assets/images/medium/bec488958c6dcd65.jpg" alt="Lettera di fine stagione" /></figure>
-<figure><img src="/assets/images/medium/db3c3c4e1c54b4e4.png" alt="Lettera di fine stagione" /></figure>
 <p><a href="https://medium.com/p/a6da8681fdd6">Versione originale su Medium</a></p>

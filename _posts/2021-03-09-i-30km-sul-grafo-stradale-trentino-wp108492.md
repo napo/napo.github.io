@@ -80,7 +80,7 @@ tags:
 <!-- /wp:paragraph -->
 
 <!-- wp:image {"id":108494,"sizeSlug":"large","linkDestination":"none"} -->
-<figure class="wp-block-image size-large"><img src="https://de.straba.us/wp-content/uploads/2021/03/Selezione_1520.png" alt="" class="wp-image-108494"/><figcaption>le zone in blu rappresentano i comuni del Trentino fino a 5.000 abitanti</figcaption></figure>
+<figure class="wp-block-image size-large"><img src="/assets/images/medium/c5cef6c48a20e773.png" alt="" class="wp-image-108494"/><figcaption>le zone in blu rappresentano i comuni del Trentino fino a 5.000 abitanti</figcaption></figure>
 <!-- /wp:image -->
 
 <!-- wp:paragraph -->
@@ -92,7 +92,7 @@ tags:
 <!-- /wp:heading -->
 
 <!-- wp:image {"id":108495,"sizeSlug":"large","linkDestination":"none"} -->
-<figure class="wp-block-image size-large"><img src="https://de.straba.us/wp-content/uploads/2021/03/Selezione_1521.png" alt="" class="wp-image-108495"/><figcaption>in rosso il confine comunale di Valdaone, in nero quello della Provincia Autonoma di Trento <br>mappa di sfondo @OpenStreetMap</figcaption></figure>
+<figure class="wp-block-image size-large"><img src="/assets/images/medium/b3d2d7bdefdb2f98.png" alt="" class="wp-image-108495"/><figcaption>in rosso il confine comunale di Valdaone, in nero quello della Provincia Autonoma di Trento <br>mappa di sfondo @OpenStreetMap</figcaption></figure>
 <!-- /wp:image -->
 
 <!-- wp:paragraph -->
@@ -100,7 +100,7 @@ tags:
 <!-- /wp:paragraph -->
 
 <!-- wp:image {"id":108497,"sizeSlug":"large","linkDestination":"none"} -->
-<figure class="wp-block-image size-large"><img src="https://de.straba.us/wp-content/uploads/2021/03/Selezione_1523.png" alt="" class="wp-image-108497"/><figcaption>il confine comunale di Valdaone su mappa Wikipedia @OpenStreetMap</figcaption></figure>
+<figure class="wp-block-image size-large"><img src="/assets/images/medium/f38c9bc1c23d1248.png" alt="" class="wp-image-108497"/><figcaption>il confine comunale di Valdaone su mappa Wikipedia @OpenStreetMap</figcaption></figure>
 <!-- /wp:image -->
 
 <!-- wp:paragraph -->
@@ -108,7 +108,7 @@ tags:
 <!-- /wp:paragraph -->
 
 <!-- wp:image {"id":108498,"sizeSlug":"large","linkDestination":"none"} -->
-<figure class="wp-block-image size-large"><img src="https://de.straba.us/wp-content/uploads/2021/03/Selezione_1524.png" alt="" class="wp-image-108498"/></figure>
+<figure class="wp-block-image size-large"><img src="/assets/images/medium/3891f6a377de3069.png" alt="" class="wp-image-108498"/></figure>
 <!-- /wp:image -->
 
 <!-- wp:paragraph -->
@@ -116,7 +116,7 @@ tags:
 <!-- /wp:paragraph -->
 
 <!-- wp:image {"id":108499,"sizeSlug":"large","linkDestination":"none"} -->
-<figure class="wp-block-image size-large"><img src="https://de.straba.us/wp-content/uploads/2021/03/Selezione_1525.png" alt="" class="wp-image-108499"/><figcaption>in colore ocra definisce l'area di 30km di percorribilità dai confini comunali</figcaption></figure>
+<figure class="wp-block-image size-large"><img src="/assets/images/medium/c536b63493ca9cb4.png" alt="" class="wp-image-108499"/><figcaption>in colore ocra definisce l'area di 30km di percorribilità dai confini comunali</figcaption></figure>
 <!-- /wp:image -->
 
 <!-- wp:paragraph -->
@@ -132,7 +132,7 @@ tags:
 <!-- /wp:paragraph -->
 
 <!-- wp:image {"id":108500,"sizeSlug":"large","linkDestination":"none"} -->
-<figure class="wp-block-image size-large"><img src="https://de.straba.us/wp-content/uploads/2021/03/Selezione_1526.png" alt="" class="wp-image-108500"/><figcaption>l'estensione del Comune di Tre Ville (in rosso) composto da 2 enclavi</figcaption></figure>
+<figure class="wp-block-image size-large"><img src="/assets/images/medium/255161297dfb720a.png" alt="" class="wp-image-108500"/><figcaption>l'estensione del Comune di Tre Ville (in rosso) composto da 2 enclavi</figcaption></figure>
 <!-- /wp:image -->
 
 <!-- wp:paragraph -->
@@ -140,7 +140,7 @@ tags:
 <!-- /wp:paragraph -->
 
 <!-- wp:image {"id":108501,"sizeSlug":"large","linkDestination":"none"} -->
-<figure class="wp-block-image size-large"><img src="https://de.straba.us/wp-content/uploads/2021/03/Selezione_1527.png" alt="" class="wp-image-108501"/><figcaption>le due enclavi di Tre Ville</figcaption></figure>
+<figure class="wp-block-image size-large"><img src="/assets/images/medium/c56961e792eefc12.png" alt="" class="wp-image-108501"/><figcaption>le due enclavi di Tre Ville</figcaption></figure>
 <!-- /wp:image -->
 
 <!-- wp:paragraph -->
@@ -148,7 +148,7 @@ tags:
 <!-- /wp:paragraph -->
 
 <!-- wp:image {"id":108502,"sizeSlug":"large","linkDestination":"none"} -->
-<figure class="wp-block-image size-large"><img src="https://de.straba.us/wp-content/uploads/2021/03/Selezione_1528.png" alt="" class="wp-image-108502"/><figcaption>l'area dell'isodistanza a 30km coperta dal Comune di Tre Ville</figcaption></figure>
+<figure class="wp-block-image size-large"><img src="/assets/images/medium/7033a22c98f7a7bb.png" alt="" class="wp-image-108502"/><figcaption>l'area dell'isodistanza a 30km coperta dal Comune di Tre Ville</figcaption></figure>
 <!-- /wp:image -->
 
 <!-- wp:paragraph -->
@@ -168,7 +168,7 @@ tags:
 <!-- /wp:paragraph -->
 
 <!-- wp:image {"id":108503,"sizeSlug":"large","linkDestination":"none"} -->
-<figure class="wp-block-image size-large"><img src="https://de.straba.us/wp-content/uploads/2021/03/Selezione_1529.png" alt="" class="wp-image-108503"/><figcaption>il confine (in rosso) di Terre D'Adige</figcaption></figure>
+<figure class="wp-block-image size-large"><img src="/assets/images/medium/b38fe72c3a50e8b9.png" alt="" class="wp-image-108503"/><figcaption>il confine (in rosso) di Terre D'Adige</figcaption></figure>
 <!-- /wp:image -->
 
 <!-- wp:paragraph -->
@@ -176,7 +176,7 @@ tags:
 <!-- /wp:paragraph -->
 
 <!-- wp:image {"id":108504,"sizeSlug":"large","linkDestination":"none"} -->
-<figure class="wp-block-image size-large"><img src="https://de.straba.us/wp-content/uploads/2021/03/Selezione_1530.png" alt="" class="wp-image-108504"/><figcaption>l'area dell'isodistanza a 30km coperta dal Comune di Terre d'Adige</figcaption></figure>
+<figure class="wp-block-image size-large"><img src="/assets/images/medium/2e1123ebad452b12.png" alt="" class="wp-image-108504"/><figcaption>l'area dell'isodistanza a 30km coperta dal Comune di Terre d'Adige</figcaption></figure>
 <!-- /wp:image -->
 
 <!-- wp:paragraph -->
@@ -207,14 +207,4 @@ tags:
 <p></p>
 <!-- /wp:paragraph -->
 
-<figure><img src="/assets/images/medium/c5cef6c48a20e773.png" alt="I 30km sul grafo stradale trentino" /></figure>
-<figure><img src="/assets/images/medium/b3d2d7bdefdb2f98.png" alt="I 30km sul grafo stradale trentino" /></figure>
-<figure><img src="/assets/images/medium/f38c9bc1c23d1248.png" alt="I 30km sul grafo stradale trentino" /></figure>
-<figure><img src="/assets/images/medium/3891f6a377de3069.png" alt="I 30km sul grafo stradale trentino" /></figure>
-<figure><img src="/assets/images/medium/c536b63493ca9cb4.png" alt="I 30km sul grafo stradale trentino" /></figure>
-<figure><img src="/assets/images/medium/255161297dfb720a.png" alt="I 30km sul grafo stradale trentino" /></figure>
-<figure><img src="/assets/images/medium/c56961e792eefc12.png" alt="I 30km sul grafo stradale trentino" /></figure>
-<figure><img src="/assets/images/medium/7033a22c98f7a7bb.png" alt="I 30km sul grafo stradale trentino" /></figure>
-<figure><img src="/assets/images/medium/b38fe72c3a50e8b9.png" alt="I 30km sul grafo stradale trentino" /></figure>
-<figure><img src="/assets/images/medium/2e1123ebad452b12.png" alt="I 30km sul grafo stradale trentino" /></figure>
 <p><a href="https://medium.com/p/bbc05945ecbe">Versione originale su Medium</a></p>

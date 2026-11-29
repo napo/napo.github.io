@@ -25,7 +25,7 @@ Da un <a href="https://whosonfirst.org/blog/2018/08/21/license-change/">post</a>
 
 &nbsp;
 
-<img class="size-medium wp-image-108055 aligncenter" src="http://de.straba.us/wp-content/uploads/2018/08/cdla_logo-300x59.png" alt="" width="300" height="59" />
+<img class="size-medium wp-image-108055 aligncenter" src="/assets/images/medium/89f32727c696e802.png" alt="" width="300" height="59" />
 
 &nbsp;
 
@@ -39,7 +39,7 @@ Detto cosi suona come un qualcosa di già rivisto nei progetti come <a href="htt
 Le Open Data Commons nascevano per superare il limite del diritto sui generis (= il diritto sulle banche dati) non presente nelle Creative Commons ed hanno avuto la loro fortuna con l'adozione, da parte del progetto <a href="http://www.openstreetmap.org">OpenStreetMap</a>, della licenza <a href="https://it.okfn.org/odbl/">ODbL</a>.
 La ODbL si è dimostrata una licenza interessante nel mondo del copyleft in quanto introduce un concetto non ancora applicato ai dati: un dataset rilasciato in ODbL può essere usato a qualsiasi scopo, con l'obbligo però di restituire tutte le modifiche con gli stessi termini della licenza e di citare la fonte nei prodotti derivati. Detto <a href="https://www.openstreetmap.org/copyright">nel caso specifico di OpenStreetMap:</a> le modifiche ai dati devono essere sempre accessibili a chiunque e mai chiuse, mentre, la creazione di mappe può usare un qualsiasi tipo di licenza, a patto che citi la fonte con la dicitura "© OpenStreetMap contributors".
 
-Una che offre un buon compromesso fra l'obbligo di tenere sempre la banca dati ap<a href="https://blog.openstreetmap.org/2017/03/17/use-of-cc-by-data/#"><img class="alignright wp-image-108045 size-medium" src="http://de.straba.us/wp-content/uploads/2018/08/Selection_521-300x161.png" alt="" width="300" height="161" /></a>erta e il suo riuso.
+Una che offre un buon compromesso fra l'obbligo di tenere sempre la banca dati ap<a href="https://blog.openstreetmap.org/2017/03/17/use-of-cc-by-data/#"><img class="alignright wp-image-108045 size-medium" src="/assets/images/medium/2e25ca906ab2798d.png" alt="" width="300" height="161" /></a>erta e il suo riuso.
 Nel frattempo le licenze Creative Commons, usate sempre più spesso anche per i dati, dalla versione 4.0 hanno inserito i riferimenti al diritto sui generis ed hanno accontentato i molti che chiedevano a gran voce di poter usare la licenze CC-BY (quella con il solo vincolo di attribuzione) sui dati, divenendo, almeno per l'Italia, la licenza open data più utilizzata.
 
 Di contro le evoluzioni delle Creative Commons non sono andate di pari passo con la ODbL (che di fatto è rimasta lì ferma) arrivando addirittura a creare una <a href="https://blog.openstreetmap.org/2017/03/17/use-of-cc-by-data/">incompatibilità</a> fra le due creando così un balzo indietro per cui, ora, è necessario chiedere il permesso per importare i dati ...
@@ -59,7 +59,7 @@ Community Data License Agreement pertanto propone due soluzioni per ricalcare qu
 
 <h3>le definizioni presenti nel testi delle licenze CDLA</h3>
 
-<a href="https://cdla.io/permissive-1-0/"><img class="alignleft size-medium wp-image-108046" src="http://de.straba.us/wp-content/uploads/2018/08/Selection_522-300x243.png" alt="" width="300" height="243" /></a>Le licenze solitamente cominciano nel creare la definizione dei termini necessari per specificare chi rilascia i dati, chi va a riusarli e tutti i casi del come riusare.
+<a href="https://cdla.io/permissive-1-0/"><img class="alignleft size-medium wp-image-108046" src="/assets/images/medium/667c42af278a8318.png" alt="" width="300" height="243" /></a>Le licenze solitamente cominciano nel creare la definizione dei termini necessari per specificare chi rilascia i dati, chi va a riusarli e tutti i casi del come riusare.
 Ecco, nei vari "come" troviamo parole come "<em>Add</em>", "<em>Computational Use"</em>, "<em>Enhanced</em> <em>Data</em>", "<em>Modify</em>", "<em>Publish</em>","<em>Receive</em>", "Results" ... tutte "azioni" che fa chiunque si ritrova a maneggiare dati (in particolare i data scientist) nelle continue trasformazioni, integrazioni e distribuzioni nel proprio lavoro.
 Assieme a questi vale la pena citare anche altre due definizioni: quella "<em>data</em>" (= dati) dove si specifica <em>"le informazioni (comprese le informazioni sul copyright, come immagini o testo), collettive o individuali, create o raccolte da un fornitore di dati o da un'entità che agisce per suo conto [...]"</em> e quella di<em> "diritto sui generis sulle banche dati”</em> con il preciso riferimento alla direttiva europea che la ha introdotto.
 Queste necessità di introdurre queste definizioni fa capire, da subito, che la licenza è ben studiata e incentrata sul reale riuso dei dati evitando di creare inutili discussioni e problemi giuridici complessi.
@@ -90,8 +90,6 @@ Il blog post di Who's On First conclude dicendo "è vero che ora facciamo parte 
 E personalmente anche io, dopo tutti questi anni di discussioni fra lo scegliere una licenza creative commons (cc-by) o una italiana (la iodl 2.0) o la continua discussione sulla validità giuridica della cc0, credo proprio che questo caso sia quello di gran lunga più interessante se non altro perché, finalmente, siamo davanti ad un testo di licenza sui dati pensata proprio per tutte le azioni di riuso sui dati.
 Io ci credo.
 
-<figure><img src="/assets/images/medium/89f32727c696e802.png" alt="Community Data License Agreement — Permissive: una licenza opendata ben studiata" /></figure>
-<figure><img src="/assets/images/medium/2e25ca906ab2798d.png" alt="Community Data License Agreement — Permissive: una licenza opendata ben studiata" /></figure>
-<figure><img src="/assets/images/medium/667c42af278a8318.png" alt="Community Data License Agreement — Permissive: una licenza opendata ben studiata" /></figure>
-<figure><img src="/assets/images/medium/f74d4ae0d7b62b55.png" alt="Community Data License Agreement — Permissive: una licenza opendata ben studiata" /></figure>
 <p><a href="https://medium.com/p/140dacc83cf8">Versione originale su Medium</a></p>
+
+<figure><img src="/assets/images/medium/f74d4ae0d7b62b55.png" alt="" /></figure>

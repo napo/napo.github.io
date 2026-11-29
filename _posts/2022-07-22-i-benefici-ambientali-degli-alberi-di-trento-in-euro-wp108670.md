@@ -37,7 +37,7 @@ tags:
 <!-- /wp:paragraph -->
 
 <!-- wp:image {"id":108683,"sizeSlug":"full","linkDestination":"none"} -->
-<figure class="wp-block-image size-full"><img src="https://de.straba.us/wp-content/uploads/2022/07/1400-old-ginkgo-tree-yellow-leaves-buddhist-temple-china-1-768x552-1.jpg" alt="" class="wp-image-108683"/><figcaption>il millenario ginkgo biloba che ogni anno crea un tappeto dorato in un tempio buddista cinese ai piedi del monte Zhongnan</figcaption></figure>
+<figure class="wp-block-image size-full"><img src="/assets/images/medium/0bcd074e45178456.jpg" alt="" class="wp-image-108683"/><figcaption>il millenario ginkgo biloba che ogni anno crea un tappeto dorato in un tempio buddista cinese ai piedi del monte Zhongnan</figcaption></figure>
 <!-- /wp:image -->
 
 <!-- wp:paragraph -->
@@ -65,7 +65,7 @@ tags:
 <!-- /wp:paragraph -->
 
 <!-- wp:image {"id":108685,"sizeSlug":"large","linkDestination":"none"} -->
-<figure class="wp-block-image size-large"><img src="https://de.straba.us/wp-content/uploads/2022/07/1_gEpd55UAV-i1GUi3rFTr7g-scaled-1-1024x582.jpeg" alt="" class="wp-image-108685"/><figcaption>i servizi che gli alberi riescono a dare ad una città - Dark Matters Lab</figcaption></figure>
+<figure class="wp-block-image size-large"><img src="/assets/images/medium/993b1abc13705c87.jpg" alt="" class="wp-image-108685"/><figcaption>i servizi che gli alberi riescono a dare ad una città - Dark Matters Lab</figcaption></figure>
 <!-- /wp:image -->
 
 <!-- wp:paragraph -->
@@ -101,7 +101,7 @@ tags:
 <!-- /wp:paragraph -->
 
 <!-- wp:image {"id":108686,"sizeSlug":"large","linkDestination":"none"} -->
-<figure class="wp-block-image size-large"><img src="https://de.straba.us/wp-content/uploads/2022/07/image-1024x672.png" alt="" class="wp-image-108686"/><figcaption>la piattaforma che mostra il valore degli alberi della città di New York</figcaption></figure>
+<figure class="wp-block-image size-large"><img src="/assets/images/medium/7a633ce267454b73.png" alt="" class="wp-image-108686"/><figcaption>la piattaforma che mostra il valore degli alberi della città di New York</figcaption></figure>
 <!-- /wp:image -->
 
 <!-- wp:paragraph -->
@@ -109,7 +109,7 @@ tags:
 <!-- /wp:paragraph -->
 
 <!-- wp:image {"id":108689,"sizeSlug":"large","linkDestination":"none"} -->
-<figure class="wp-block-image size-large"><img src="https://de.straba.us/wp-content/uploads/2022/07/image-2-1024x779.png" alt="" class="wp-image-108689"/><figcaption>come si presenta l'applicazione</figcaption></figure>
+<figure class="wp-block-image size-large"><img src="/assets/images/medium/0e7b3b266a229313.png" alt="" class="wp-image-108689"/><figcaption>come si presenta l'applicazione</figcaption></figure>
 <!-- /wp:image -->
 
 <!-- wp:paragraph -->
@@ -129,7 +129,7 @@ tags:
 <!-- /wp:paragraph -->
 
 <!-- wp:image {"id":108692,"sizeSlug":"large","linkDestination":"none"} -->
-<figure class="wp-block-image size-large"><img src="https://de.straba.us/wp-content/uploads/2022/07/image-5-1024x883.png" alt="" class="wp-image-108692"/></figure>
+<figure class="wp-block-image size-large"><img src="/assets/images/medium/2776a8c15f8464a9.png" alt="" class="wp-image-108692"/></figure>
 <!-- /wp:image -->
 
 <!-- wp:paragraph -->
@@ -137,7 +137,7 @@ tags:
 <!-- /wp:paragraph -->
 
 <!-- wp:image {"id":108693,"sizeSlug":"large","linkDestination":"none"} -->
-<figure class="wp-block-image size-large"><img src="https://de.straba.us/wp-content/uploads/2022/07/image-6-1024x841.png" alt="" class="wp-image-108693"/><figcaption>il valore di un singolo albero</figcaption></figure>
+<figure class="wp-block-image size-large"><img src="/assets/images/medium/5c4281a695ee3c4f.png" alt="" class="wp-image-108693"/><figcaption>il valore di un singolo albero</figcaption></figure>
 <!-- /wp:image -->
 
 <!-- wp:paragraph -->
@@ -145,7 +145,7 @@ tags:
 <!-- /wp:paragraph -->
 
 <!-- wp:image {"id":108694,"sizeSlug":"large","linkDestination":"none"} -->
-<figure class="wp-block-image size-large"><img src="https://de.straba.us/wp-content/uploads/2022/07/image-7-1024x709.png" alt="" class="wp-image-108694"/><figcaption>il calcolo dell'eco benefit degli alberi nella zona del parco di Maso Ginocchio - in alto a destra, in giallo, gli strumenti per la creazione del poligono</figcaption></figure>
+<figure class="wp-block-image size-large"><img src="/assets/images/medium/9a39e077a84892e2.png" alt="" class="wp-image-108694"/><figcaption>il calcolo dell'eco benefit degli alberi nella zona del parco di Maso Ginocchio - in alto a destra, in giallo, gli strumenti per la creazione del poligono</figcaption></figure>
 <!-- /wp:image -->
 
 <!-- wp:paragraph -->
@@ -172,11 +172,4 @@ tags:
 <p></p>
 <!-- /wp:paragraph -->
 
-<figure><img src="/assets/images/medium/0bcd074e45178456.jpg" alt="i benefici ambientali degli alberi di Trento in euro" /></figure>
-<figure><img src="/assets/images/medium/993b1abc13705c87.jpg" alt="i benefici ambientali degli alberi di Trento in euro" /></figure>
-<figure><img src="/assets/images/medium/7a633ce267454b73.png" alt="i benefici ambientali degli alberi di Trento in euro" /></figure>
-<figure><img src="/assets/images/medium/0e7b3b266a229313.png" alt="i benefici ambientali degli alberi di Trento in euro" /></figure>
-<figure><img src="/assets/images/medium/2776a8c15f8464a9.png" alt="i benefici ambientali degli alberi di Trento in euro" /></figure>
-<figure><img src="/assets/images/medium/5c4281a695ee3c4f.png" alt="i benefici ambientali degli alberi di Trento in euro" /></figure>
-<figure><img src="/assets/images/medium/9a39e077a84892e2.png" alt="i benefici ambientali degli alberi di Trento in euro" /></figure>
 <p><a href="https://medium.com/p/ffd94d6b495e">Versione originale su Medium</a></p>

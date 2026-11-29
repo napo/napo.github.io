@@ -44,4 +44,10 @@ L'esportazione personale di Medium va importata con:
 ruby scripts/import_medium.rb medium-export.zip .
 ```
 
-Vengono importate tutte le storie pubblicate; le bozze sono escluse. Tutti gli articoli, inclusi quelli provenienti da Medium, compaiono nell'archivio **Articoli**. Le storie con almeno il 95% del testo in comune vengono accorpate; per titoli uguali basta l'80% di somiglianza. Le immagini Medium e il link alla fonte vengono aggiunti all'articolo esistente. Le immagini delle nuove storie Medium vengono salvate localmente.
+Vengono importate tutte le storie pubblicate; le bozze sono escluse. Tutti gli articoli, inclusi quelli provenienti da Medium, compaiono nell'archivio **Articoli**. Le storie con almeno il 95% del testo in comune vengono accorpate; per titoli uguali basta l'80% di somiglianza. Nelle storie accorpate le immagini Medium vengono collocate accanto al paragrafo che le precede su Medium: se lì vicino c'è un'immagine WordPress rimasta esterna (non trovata nel backup FTP), il suo URL viene sostituito con la copia locale; le altre vengono inserite nel testo. Solo le immagini senza un punto riconoscibile finiscono in fondo, insieme al link alla fonte. Le immagini delle nuove storie Medium vengono salvate localmente. A fine esecuzione lo script elenca gli articoli che hanno ancora immagini WordPress esterne.
+
+Per ricollocare le immagini negli articoli accorpati senza rigenerare i post `*-medium-*.md` (che potrebbero essere stati modificati a mano):
+
+```sh
+ruby scripts/import_medium.rb medium-export.zip . --merge-only
+```

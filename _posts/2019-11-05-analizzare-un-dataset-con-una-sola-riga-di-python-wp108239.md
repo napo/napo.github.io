@@ -50,7 +50,7 @@ incidenti.groupby('anno').size().plot.bar(figsize=(15,15))</pre>
 <!-- /wp:enlighter/codeblock -->
 
 <!-- wp:image {"id":108240} -->
-<figure class="wp-block-image"><img src="http://de.straba.us/wp-content/uploads/2019/11/index.png" alt="" class="wp-image-108240"/><figcaption>numero di incidenti per anno registrati dal Comune di Trento</figcaption></figure>
+<figure class="wp-block-image"><img src="/assets/images/medium/07ae41d0f29defd1.png" alt="" class="wp-image-108240"/><figcaption>numero di incidenti per anno registrati dal Comune di Trento</figcaption></figure>
 <!-- /wp:image -->
 
 <!-- wp:paragraph -->
@@ -66,7 +66,7 @@ tf.set_background(tf.shade(agg, cmap=fire),"black")</pre>
 <!-- /wp:enlighter/codeblock -->
 
 <!-- wp:image {"id":108241} -->
-<figure class="wp-block-image"><img src="http://de.straba.us/wp-content/uploads/2019/11/datashader_incidenti.png" alt="" class="wp-image-108241"/><figcaption>intensità dei punti degli incidenti a Trento dal 2002 al 2019</figcaption></figure>
+<figure class="wp-block-image"><img src="/assets/images/medium/8660c0ecca31ac14.png" alt="" class="wp-image-108241"/><figcaption>intensità dei punti degli incidenti a Trento dal 2002 al 2019</figcaption></figure>
 <!-- /wp:image -->
 
 <!-- wp:paragraph -->
@@ -91,7 +91,7 @@ m</pre>
 <!-- /wp:enlighter/codeblock -->
 
 <!-- wp:image {"id":108242} -->
-<figure class="wp-block-image"><img src="http://de.straba.us/wp-content/uploads/2019/11/Selection_999914.png" alt="" class="wp-image-108242"/><figcaption>map  tiles by Stamen Design - under cc-by 3.0 - data © OpenStreetmap contributors</figcaption></figure>
+<figure class="wp-block-image"><img src="/assets/images/medium/5f3a6b5e9eaaecd8.png" alt="" class="wp-image-108242"/><figcaption>map  tiles by Stamen Design - under cc-by 3.0 - data © OpenStreetmap contributors</figcaption></figure>
 <!-- /wp:image -->
 
 <!-- wp:paragraph -->
@@ -134,7 +134,7 @@ df.profile_report(title='Incidenti a Trento',style={'full_width':True})</pre>
 <!-- /wp:paragraph -->
 
 <!-- wp:image {"id":108243} -->
-<figure class="wp-block-image"><img src="https://i2.wp.com/de.straba.us/wp-content/uploads/2019/11/Peek-2019-11-05-17-21.gif?fit=1024%2C606" alt="" class="wp-image-108243"/><figcaption>gif animata con il report creato da pandas_profiling</figcaption></figure>
+<figure class="wp-block-image"><img src="/assets/images/medium/3703b425607c508f.gif" alt="" class="wp-image-108243"/><figcaption>gif animata con il report creato da pandas_profiling</figcaption></figure>
 <!-- /wp:image -->
 
 <!-- wp:enlighter/codeblock {"language":"python"} -->
@@ -192,8 +192,4 @@ pd.read_csv("<span style="color:purple">http://servizi.apss.tn.it/opendata/FARM0
 <p></p>
 <!-- /wp:paragraph -->
 
-<figure><img src="/assets/images/medium/07ae41d0f29defd1.png" alt="analizzare un dataset con una sola riga di python" /></figure>
-<figure><img src="/assets/images/medium/8660c0ecca31ac14.png" alt="analizzare un dataset con una sola riga di python" /></figure>
-<figure><img src="/assets/images/medium/5f3a6b5e9eaaecd8.png" alt="analizzare un dataset con una sola riga di python" /></figure>
-<figure><img src="/assets/images/medium/3703b425607c508f.gif" alt="analizzare un dataset con una sola riga di python" /></figure>
 <p><a href="https://medium.com/p/1b79958c38c2">Versione originale su Medium</a></p>

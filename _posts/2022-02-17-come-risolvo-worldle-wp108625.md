@@ -44,7 +44,7 @@ tags:
 <!-- /wp:paragraph -->
 
 <!-- wp:image {"id":108634,"sizeSlug":"full","linkDestination":"none"} -->
-<figure class="wp-block-image size-full"><img src="https://de.straba.us/wp-content/uploads/2022/02/image.png" alt="" class="wp-image-108634"/><figcaption>ecco come si presenza worldle</figcaption></figure>
+<figure class="wp-block-image size-full"><img src="/assets/images/medium/f09e35ca2087ba0b.png" alt="" class="wp-image-108634"/><figcaption>ecco come si presenza worldle</figcaption></figure>
 <!-- /wp:image -->
 
 <!-- wp:paragraph -->
@@ -64,7 +64,7 @@ tags:
 <!-- /wp:paragraph -->
 
 <!-- wp:image {"id":108636,"sizeSlug":"full","linkDestination":"none"} -->
-<figure class="wp-block-image size-full"><img src="https://de.straba.us/wp-content/uploads/2022/02/image-1.png" alt="" class="wp-image-108636"/><figcaption>la home page di umap.openstreetmap.fr</figcaption></figure>
+<figure class="wp-block-image size-full"><img src="/assets/images/medium/a7a249df66bca5cb.png" alt="" class="wp-image-108636"/><figcaption>la home page di umap.openstreetmap.fr</figcaption></figure>
 <!-- /wp:image -->
 
 <!-- wp:paragraph -->
@@ -76,7 +76,7 @@ tags:
 <!-- /wp:paragraph -->
 
 <!-- wp:image {"id":108637,"sizeSlug":"full","linkDestination":"none"} -->
-<figure class="wp-block-image size-full"><img src="https://de.straba.us/wp-content/uploads/2022/02/image-2.png" alt="" class="wp-image-108637"/><figcaption>cambiare lo sfondo di umap premendo sul apposito bottone (1) e scegliendo lo sfondo (2)</figcaption></figure>
+<figure class="wp-block-image size-full"><img src="/assets/images/medium/f41bc5c530c60ae3.png" alt="" class="wp-image-108637"/><figcaption>cambiare lo sfondo di umap premendo sul apposito bottone (1) e scegliendo lo sfondo (2)</figcaption></figure>
 <!-- /wp:image -->
 
 <!-- wp:paragraph -->
@@ -84,7 +84,7 @@ tags:
 <!-- /wp:paragraph -->
 
 <!-- wp:image {"id":108640,"sizeSlug":"full","linkDestination":"none"} -->
-<figure class="wp-block-image size-full"><img src="https://de.straba.us/wp-content/uploads/2022/02/image-5.png" alt="" class="wp-image-108640"/><figcaption>fare tesoro degli indizi che offre Wordle</figcaption></figure>
+<figure class="wp-block-image size-full"><img src="/assets/images/medium/5e13c45163ed5c93.png" alt="" class="wp-image-108640"/><figcaption>fare tesoro degli indizi che offre Wordle</figcaption></figure>
 <!-- /wp:image -->
 
 <!-- wp:paragraph -->
@@ -96,7 +96,7 @@ tags:
 <!-- /wp:paragraph -->
 
 <!-- wp:image {"id":108639,"sizeSlug":"full","linkDestination":"none"} -->
-<figure class="wp-block-image size-full"><img src="https://de.straba.us/wp-content/uploads/2022/02/image-4.png" alt="" class="wp-image-108639"/><figcaption>dove trovare l'espansione dei comandi disponibili su umap</figcaption></figure>
+<figure class="wp-block-image size-full"><img src="/assets/images/medium/38197575a2330ed0.png" alt="" class="wp-image-108639"/><figcaption>dove trovare l'espansione dei comandi disponibili su umap</figcaption></figure>
 <!-- /wp:image -->
 
 <!-- wp:paragraph -->
@@ -104,7 +104,7 @@ tags:
 <!-- /wp:paragraph -->
 
 <!-- wp:image {"id":108641,"sizeSlug":"full","linkDestination":"none"} -->
-<figure class="wp-block-image size-full"><img src="https://de.straba.us/wp-content/uploads/2022/02/image-6.png" alt="" class="wp-image-108641"/><figcaption>una volta scelto il righello (1) cominciare a muoversi dal punto di partenza (1) inserendo un punto alla volta (2) fino ad arrivare vicino alla distanza suggerita</figcaption></figure>
+<figure class="wp-block-image size-full"><img src="/assets/images/medium/621d82fb33fe36cb.png" alt="" class="wp-image-108641"/><figcaption>una volta scelto il righello (1) cominciare a muoversi dal punto di partenza (1) inserendo un punto alla volta (2) fino ad arrivare vicino alla distanza suggerita</figcaption></figure>
 <!-- /wp:image -->
 
 <!-- wp:paragraph -->
@@ -112,7 +112,7 @@ tags:
 <!-- /wp:paragraph -->
 
 <!-- wp:image {"id":108642,"sizeSlug":"full","linkDestination":"none"} -->
-<figure class="wp-block-image size-full"><img src="https://de.straba.us/wp-content/uploads/2022/02/image-7.png" alt="" class="wp-image-108642"/><figcaption>... ed ora che sei nell'area corretta, sgrana bene gli occhi, anche se molto probabilmente l'ultimo punto disegnato con il righello è già nei confini della nazione da scoprire</figcaption></figure>
+<figure class="wp-block-image size-full"><img src="/assets/images/medium/08e4a2a3831ca921.png" alt="" class="wp-image-108642"/><figcaption>... ed ora che sei nell'area corretta, sgrana bene gli occhi, anche se molto probabilmente l'ultimo punto disegnato con il righello è già nei confini della nazione da scoprire</figcaption></figure>
 <!-- /wp:image -->
 
 <!-- wp:paragraph -->
@@ -120,7 +120,7 @@ tags:
 <!-- /wp:paragraph -->
 
 <!-- wp:image {"id":108643,"sizeSlug":"full","linkDestination":"none"} -->
-<figure class="wp-block-image size-full"><img src="https://de.straba.us/wp-content/uploads/2022/02/image-8.png" alt="" class="wp-image-108643"/><figcaption>la risposta è giusta e possiamo anche "bullarc" condividendo il risultato sui social network ;)</figcaption></figure>
+<figure class="wp-block-image size-full"><img src="/assets/images/medium/42ef8bb719e38801.png" alt="" class="wp-image-108643"/><figcaption>la risposta è giusta e possiamo anche "bullarc" condividendo il risultato sui social network ;)</figcaption></figure>
 <!-- /wp:image -->
 
 <!-- wp:paragraph -->
@@ -131,12 +131,4 @@ tags:
 <p>Se pensate che questo sia barare, vi sbagliate di brutto: le mappe servono proprio a questo!<br><br>HAPPY GEOHACKING!!!</p>
 <!-- /wp:paragraph -->
 
-<figure><img src="/assets/images/medium/f09e35ca2087ba0b.png" alt="Come risolvo Worldle" /></figure>
-<figure><img src="/assets/images/medium/a7a249df66bca5cb.png" alt="Come risolvo Worldle" /></figure>
-<figure><img src="/assets/images/medium/f41bc5c530c60ae3.png" alt="Come risolvo Worldle" /></figure>
-<figure><img src="/assets/images/medium/5e13c45163ed5c93.png" alt="Come risolvo Worldle" /></figure>
-<figure><img src="/assets/images/medium/38197575a2330ed0.png" alt="Come risolvo Worldle" /></figure>
-<figure><img src="/assets/images/medium/621d82fb33fe36cb.png" alt="Come risolvo Worldle" /></figure>
-<figure><img src="/assets/images/medium/08e4a2a3831ca921.png" alt="Come risolvo Worldle" /></figure>
-<figure><img src="/assets/images/medium/42ef8bb719e38801.png" alt="Come risolvo Worldle" /></figure>
 <p><a href="https://medium.com/p/159e33120f73">Versione originale su Medium</a></p>

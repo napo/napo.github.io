@@ -28,7 +28,7 @@ tags:
 <!-- /wp:paragraph -->
 
 <!-- wp:image {"id":108101} -->
-<figure class="wp-block-image"><img src="http://de.straba.us/wp-content/uploads/2018/12/1VpfJ7yNNLFQFfdPpCL3gvg.png" alt="" class="wp-image-108101"/></figure>
+<figure class="wp-block-image"><img src="/assets/images/medium/9d3f687941e7d6e7.png" alt="" class="wp-image-108101"/></figure>
 <!-- /wp:image -->
 
 <!-- wp:paragraph -->
@@ -62,7 +62,7 @@ presenti una serie di tag che danno informazioni descrittive (es. “<em>&lt;PS&
 <!-- /wp:paragraph -->
 
 <!-- wp:image {"id":108102} -->
-<figure class="wp-block-image"><img src="http://de.straba.us/wp-content/uploads/2018/12/1b56q-g8GsV3YH9Ty11CyOw.png" alt="" class="wp-image-108102"/></figure>
+<figure class="wp-block-image"><img src="/assets/images/medium/144e7c160425eab7.png" alt="" class="wp-image-108102"/></figure>
 <!-- /wp:image -->
 
 <!-- wp:paragraph -->
@@ -87,7 +87,7 @@ codice) e di quelli in osservazione.<br>Ciascuna di queste informazioni corrispo
 <!-- /wp:paragraph -->
 
 <!-- wp:image {"id":108103} -->
-<figure class="wp-block-image"><img src="http://de.straba.us/wp-content/uploads/2018/12/1AGO4NX30R1NHLMYqTY4fmQ.gif" alt="" class="wp-image-108103"/></figure>
+<figure class="wp-block-image"><img src="/assets/images/medium/fb107bc5dcd64e28.gif" alt="" class="wp-image-108103"/></figure>
 <!-- /wp:image -->
 
 <!-- wp:paragraph -->
@@ -99,7 +99,7 @@ il comando</p>
 <!-- /wp:paragraph -->
 
 <!-- wp:image {"id":108104} -->
-<figure class="wp-block-image"><img src="http://de.straba.us/wp-content/uploads/2018/12/1WKajRE2yJ3ah-e_msx30RA.gif" alt="" class="wp-image-108104"/></figure>
+<figure class="wp-block-image"><img src="/assets/images/medium/92b66c3c4c6d7d49.gif" alt="" class="wp-image-108104"/></figure>
 <!-- /wp:image -->
 
 <!-- wp:paragraph -->
@@ -113,7 +113,7 @@ creare dei grafici interattivi o immagine statiche da rendere pubblici.</p>
 <!-- /wp:paragraph -->
 
 <!-- wp:image {"id":108105,"linkDestination":"custom"} -->
-<figure class="wp-block-image"><img src="http://de.straba.us/wp-content/uploads/2018/12/1wXQzcx92bf0xupspNqTTKw.png" alt="" class="wp-image-108105"/></figure>
+<figure class="wp-block-image"><img src="/assets/images/medium/28264fe36d527833.png" alt="" class="wp-image-108105"/></figure>
 <!-- /wp:image -->
 
 <!-- wp:paragraph -->
@@ -132,7 +132,7 @@ nostra dashboard deve visualizzare.<br>È possibile cominciare con un modello gi
 <!-- /wp:paragraph -->
 
 <!-- wp:image {"id":108106} -->
-<figure class="wp-block-image"><img src="http://de.straba.us/wp-content/uploads/2018/12/1anmxYLk_LPUIj0Aum0wiyg.png" alt="" class="wp-image-108106"/></figure>
+<figure class="wp-block-image"><img src="/assets/images/medium/67cbf5afa2b8cfda.png" alt="" class="wp-image-108106"/></figure>
 <!-- /wp:image -->
 
 <!-- wp:paragraph -->
@@ -140,6 +140,8 @@ nostra dashboard deve visualizzare.<br>È possibile cominciare con un modello gi
  questo caso va scelto il foglio di calcolo presente in Google 
 Spreadsheet con la tabella creata dalla trasformazione del file xml.</p>
 <!-- /wp:paragraph -->
+
+<figure><img src="/assets/images/medium/6e592900eb4d0c37.gif" alt="" /></figure>
 
 <!-- wp:image -->
 <figure class="wp-block-image"><img src="blob:http://de.straba.us/7d8f8630-83f6-4c06-85ca-a5f7d03650f0" alt=""/></figure>
@@ -150,7 +152,7 @@ Spreadsheet con la tabella creata dalla trasformazione del file xml.</p>
 <!-- /wp:paragraph -->
 
 <!-- wp:image {"id":108108} -->
-<figure class="wp-block-image"><img src="http://de.straba.us/wp-content/uploads/2018/12/1O-VZsKfinaUJ3I5qu7VSRw.png" alt="" class="wp-image-108108"/></figure>
+<figure class="wp-block-image"><img src="/assets/images/medium/0dfa695996261237.png" alt="" class="wp-image-108108"/></figure>
 <!-- /wp:image -->
 
 <!-- wp:paragraph -->
@@ -222,12 +224,4 @@ nuova variabile che contiene la somma dei valori.</p>
 <p>PS:<br>questo vuole essere solo un tutorial per guidare alla creazione non di certo una dashboard efficace&nbsp;:)</p>
 <!-- /wp:paragraph -->
 
-<figure><img src="/assets/images/medium/9d3f687941e7d6e7.png" alt="Da Google Spreadsheet ad una dashboard con Google Data Studio" /></figure>
-<figure><img src="/assets/images/medium/144e7c160425eab7.png" alt="Da Google Spreadsheet ad una dashboard con Google Data Studio" /></figure>
-<figure><img src="/assets/images/medium/fb107bc5dcd64e28.gif" alt="Da Google Spreadsheet ad una dashboard con Google Data Studio" /></figure>
-<figure><img src="/assets/images/medium/92b66c3c4c6d7d49.gif" alt="Da Google Spreadsheet ad una dashboard con Google Data Studio" /></figure>
-<figure><img src="/assets/images/medium/28264fe36d527833.png" alt="Da Google Spreadsheet ad una dashboard con Google Data Studio" /></figure>
-<figure><img src="/assets/images/medium/67cbf5afa2b8cfda.png" alt="Da Google Spreadsheet ad una dashboard con Google Data Studio" /></figure>
-<figure><img src="/assets/images/medium/6e592900eb4d0c37.gif" alt="Da Google Spreadsheet ad una dashboard con Google Data Studio" /></figure>
-<figure><img src="/assets/images/medium/0dfa695996261237.png" alt="Da Google Spreadsheet ad una dashboard con Google Data Studio" /></figure>
 <p><a href="https://medium.com/p/2aa69f6af8e8">Versione originale su Medium</a></p>

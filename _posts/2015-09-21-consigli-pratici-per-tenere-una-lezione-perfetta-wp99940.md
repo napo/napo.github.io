@@ -21,7 +21,7 @@ tags:
 In alcuni casi però, grazie alla passione alcuni insegnanti mettevano nelle loro lezioni, mi trasformavo quasi in studente modello.<br />
 Ci sono insegnanti che si rassegnano alle capacità degli studenti, altri che si concentrano invece su se stessi e sull&#8217;oggetto della lezione, e, infine, quelli che cercano di capire gli studenti e coinvolgerli.</p>
 
-<div id="attachment_45782" style="width: 360px" class="wp-caption aligncenter"><a href="http://www.chefuturo.it/wp-content/uploads/2015/09/07Teachers-t_span-articleLarge.jpg"><img class=" wp-image-45782 " alt="Credtis: nytimes.com" src="http://www.chefuturo.it/wp-content/uploads/2015/09/07Teachers-t_span-articleLarge.jpg" width="350" /></a><p class="wp-caption-text">Credtis: nytimes.com</p></div>
+<div id="attachment_45782" style="width: 360px" class="wp-caption aligncenter"><a href="/assets/images/medium/5a02f20f1c2a4a39.jpg"><img class=" wp-image-45782 " alt="Credtis: nytimes.com" src="/assets/images/medium/5a02f20f1c2a4a39.jpg" width="350" /></a><p class="wp-caption-text">Credtis: nytimes.com</p></div>
 
 <p style="text-align: justify">Ora non sono più studente da molto tempo ma mi capita costantemente, seppure in contesti diversi, di rivestire il ruolo del docente. Per la maggior parte si tratta di casi molto specifici come lezioni universitarie, corsi di aggiornamento per dipendenti pubblici o insegnanti (o allenatori) ma anche gruppi di studenti delle superiori.</p>
 
@@ -49,6 +49,8 @@ Queste barriere devono essere preventivate (dove possibile) dal docente e, comun
 <p style="text-align: justify"><strong>Gli psicologi Peter Honey e Alan Mumford,</strong> basandosi sulla teoria del <a href="https://it.wikipedia.org/wiki/David_Kolb#Il_ciclo_di_Kolb" target="_blank">ciclo di Kolb</a> (esperienza concreta → osservazione riflessiva → concettualizzazione astratta → sperimentazione attiva) individuano 4 stili: attivista, riflessivo, teorico e pragmatico.<br />
 Senza entrare troppo nella teoria mi spiego con gli atteggiamenti che si hanno davanti ad una scatola di Lego.</p>
 
+<figure><img src="/assets/images/medium/0f30403ac66103f0.gif" alt="source: http://www.admeliora.net/crea.asp?ID=27" /></figure>
+
 <p style="text-align: justify"><strong>Lo stile dell&#8217;attivista</strong> è quello di aprire la scatola, senza leggere le istruzioni e cominciare da subito a costruire arrendosi alle istruzione nei punti chiave.</p>
 
 <p style="text-align: justify">Di contro, <strong>il teorico,</strong> prima legge tutte le istruzioni, poi guarda tutti i pezzi, arriva a catalogarli, a studiarne ogni minimo dettaglio e costruisce.</p>
@@ -66,6 +68,8 @@ Questo dipende molto dal contesto in cui si andrà ad insegnare e dal pubblico c
 
 <p style="text-align: justify">Si tratta di <strong>una piramide</strong> basata su 6 fasi di acquisizione di informazioni e teorie (conoscenza, comprensione, applicazione, analisi, sintesi e valutazione). Ogni fase implica la precedente.</p>
 
+<figure><img src="/assets/images/medium/449e155442dd45bb.gif" alt="source: http://ar.cetl.hku.hk/bloom.htm" /></figure>
+
 <blockquote>
 <p style="text-align: left">Una lezione deve porsi la domanda quale gradino vuole raggiungere e se le persone a cui ci si rivolge sono in grado.</p>
 </blockquote>
@@ -80,7 +84,7 @@ Si tratta a tutti gli effetti dell&#8217;unità di misura per capire l&#8217;eff
 
 <p style="text-align: justify"><strong>Gli obbiettivi devono essere “SMART”</strong>, ovvero: Specifici, Misurabili, Arrivabili (= raggiungibili), Realistici e basati sul Tempo (mai sforare il tempo a disposizione!).</p>
 
-<div id="attachment_45793" style="width: 360px" class="wp-caption aligncenter"><a href="http://www.chefuturo.it/wp-content/uploads/2015/09/privilege-lesson-1__605.png"><img class=" wp-image-45793 " alt="Credits: boredpanda.com" src="http://www.chefuturo.it/wp-content/uploads/2015/09/privilege-lesson-1__605.png" width="350" /></a><p class="wp-caption-text">Credits: boredpanda.com</p></div>
+<div id="attachment_45793" style="width: 360px" class="wp-caption aligncenter"><a href="/assets/images/medium/106eb83f8e729e2a.png"><img class=" wp-image-45793 " alt="Credits: boredpanda.com" src="/assets/images/medium/106eb83f8e729e2a.png" width="350" /></a><p class="wp-caption-text">Credits: boredpanda.com</p></div>
 
 <h2 style="text-align: justify">LA REGOLA DELLE 4 C</h2>
 
@@ -141,7 +145,7 @@ Questo passaggio deve essere sempre raggiunto nel momento in cui si implementa l
 
 <p style="text-align: justify">Si tratta della sua valutazione personale, del capire se gli obiettivi di apprendimento sono stati capiti. È il passaggio attraverso cui dovrà poi sviluppare la propria riflessione sulla sua unità didattica per proseguire poi in altri percorsi.</p>
 
-<div id="attachment_45791" style="width: 360px" class="wp-caption aligncenter"><a href="http://www.chefuturo.it/wp-content/uploads/2015/09/attimo-fuggente.jpg"><img class=" wp-image-45791 " alt="Robin Williams in un fotogramma del film &quot;L'attimo fuggente&quot;, di Peter Weir. (1989)" src="http://www.chefuturo.it/wp-content/uploads/2015/09/attimo-fuggente.jpg" width="350" /></a><p class="wp-caption-text">Robin Williams in una scena del film &#8220;L&#8217;attimo fuggente&#8221;, di Peter Weir. (1989)</p></div>
+<div id="attachment_45791" style="width: 360px" class="wp-caption aligncenter"><a href="/assets/images/medium/32cd38dcd018db5a.jpg"><img class=" wp-image-45791 " alt="Robin Williams in un fotogramma del film &quot;L'attimo fuggente&quot;, di Peter Weir. (1989)" src="/assets/images/medium/32cd38dcd018db5a.jpg" width="350" /></a><p class="wp-caption-text">Robin Williams in una scena del film &#8220;L&#8217;attimo fuggente&#8221;, di Peter Weir. (1989)</p></div>
 
 <p style="text-align: justify"><strong>Il tempo non deve essere il nemico della lezione.</strong> Il nemico della lezione è il mancato raggiungimento degli obiettivi di apprendimento e prima questi sono raggiunti e maggiore sarà il tempo a disposizione per allineamento e riflessione con i partecipanti e la loro crescita.</p>
 
@@ -155,9 +159,4 @@ Condividere quello che si ha imparato è creare un bene comune.</p>
 <p style="text-align: right"><strong>MAURIZIO NAPOLITANO</strong><br />
 <em>Trento, 17 settembre 2015</em></p>
 
-<figure><img src="/assets/images/medium/5a02f20f1c2a4a39.jpg" alt="I miei appunti per fare una buona lezione" /></figure>
-<figure><img src="/assets/images/medium/0f30403ac66103f0.gif" alt="I miei appunti per fare una buona lezione" /></figure>
-<figure><img src="/assets/images/medium/449e155442dd45bb.gif" alt="I miei appunti per fare una buona lezione" /></figure>
-<figure><img src="/assets/images/medium/106eb83f8e729e2a.png" alt="I miei appunti per fare una buona lezione" /></figure>
-<figure><img src="/assets/images/medium/32cd38dcd018db5a.jpg" alt="I miei appunti per fare una buona lezione" /></figure>
 <p><a href="https://medium.com/p/cdeecb8cd264">Versione originale su Medium</a></p>

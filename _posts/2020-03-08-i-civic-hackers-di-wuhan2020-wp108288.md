@@ -35,7 +35,7 @@ tags:
 <!-- /wp:paragraph -->
 
 <!-- wp:image {"align":"center","id":108290,"width":369,"height":132,"sizeSlug":"large"} -->
-<div class="wp-block-image"><figure class="aligncenter size-large is-resized"><img src="https://de.straba.us/wp-content/uploads/2020/03/wuhan2020-logo-white.png" alt="wuhan2020 - logo" class="wp-image-108290" width="369" height="132"/></figure></div>
+<div class="wp-block-image"><figure class="aligncenter size-large is-resized"><img src="/assets/images/medium/e277ab1cd0f8acd0.png" alt="wuhan2020 - logo" class="wp-image-108290" width="369" height="132"/></figure></div>
 <!-- /wp:image -->
 
 <!-- wp:paragraph -->
@@ -63,7 +63,7 @@ tags:
 <!-- /wp:paragraph -->
 
 <!-- wp:image {"id":108289,"sizeSlug":"large"} -->
-<figure class="wp-block-image size-large"><img src="https://de.straba.us/wp-content/uploads/2020/03/image102.png" alt="wuhan2020 - cosa fa la community" class="wp-image-108289"/><figcaption>quanto la comunità di Wuhan2020 si è proposta di creare riassunto in una immagine</figcaption></figure>
+<figure class="wp-block-image size-large"><img src="/assets/images/medium/a0d27c6fd6c2ff80.png" alt="wuhan2020 - cosa fa la community" class="wp-image-108289"/><figcaption>quanto la comunità di Wuhan2020 si è proposta di creare riassunto in una immagine</figcaption></figure>
 <!-- /wp:image -->
 
 <!-- wp:paragraph -->
@@ -71,7 +71,7 @@ tags:
 <!-- /wp:paragraph -->
 
 <!-- wp:image {"id":108291,"sizeSlug":"large"} -->
-<figure class="wp-block-image size-large"><img src="https://de.straba.us/wp-content/uploads/2020/03/lapiattaformadiwuhan2020.png" alt="il logo del sistema informativo di wuhan2020" class="wp-image-108291"/></figure>
+<figure class="wp-block-image size-large"><img src="/assets/images/medium/7cc665dec9088182.png" alt="il logo del sistema informativo di wuhan2020" class="wp-image-108291"/></figure>
 <!-- /wp:image -->
 
 <!-- wp:paragraph -->
@@ -79,7 +79,7 @@ tags:
 <!-- /wp:paragraph -->
 
 <!-- wp:image {"id":108293,"sizeSlug":"large"} -->
-<figure class="wp-block-image size-large"><img src="https://de.straba.us/wp-content/uploads/2020/03/Selection_9991374.png" alt="home page del servizio online" class="wp-image-108293"/></figure>
+<figure class="wp-block-image size-large"><img src="/assets/images/medium/5cfede36ee1a7db5.png" alt="home page del servizio online" class="wp-image-108293"/></figure>
 <!-- /wp:image -->
 
 <!-- wp:paragraph -->
@@ -107,7 +107,7 @@ tags:
 <!-- /wp:paragraph -->
 
 <!-- wp:image {"id":108295,"sizeSlug":"large"} -->
-<figure class="wp-block-image size-large"><img src="https://de.straba.us/wp-content/uploads/2020/03/workflow_wuhan2020.jpeg" alt="" class="wp-image-108295"/></figure>
+<figure class="wp-block-image size-large"><img src="/assets/images/medium/aad4de9286e1f4ac.jpg" alt="" class="wp-image-108295"/></figure>
 <!-- /wp:image -->
 
 <!-- wp:paragraph -->
@@ -115,7 +115,7 @@ tags:
 <!-- /wp:paragraph -->
 
 <!-- wp:image {"align":"center","id":108297,"width":450,"height":401,"sizeSlug":"large"} -->
-<div class="wp-block-image"><figure class="aligncenter size-large is-resized"><img src="https://de.straba.us/wp-content/uploads/2020/03/Selection_9991376.png" alt="Hack for WuHan" class="wp-image-108297" width="450" height="401"/></figure></div>
+<div class="wp-block-image"><figure class="aligncenter size-large is-resized"><img src="/assets/images/medium/b25acc0d32e0829b.png" alt="Hack for WuHan" class="wp-image-108297" width="450" height="401"/></figure></div>
 <!-- /wp:image -->
 
 <!-- wp:paragraph -->
@@ -130,10 +130,4 @@ tags:
 <p>un ringraziamento speciale a mia moglie Lihua Ma nel supporto con il cinese e conoscere questa storia&nbsp;;)</p>
 <!-- /wp:paragraph -->
 
-<figure><img src="/assets/images/medium/e277ab1cd0f8acd0.png" alt="I civic hackers di Wuhan2020" /></figure>
-<figure><img src="/assets/images/medium/a0d27c6fd6c2ff80.png" alt="I civic hackers di Wuhan2020" /></figure>
-<figure><img src="/assets/images/medium/7cc665dec9088182.png" alt="I civic hackers di Wuhan2020" /></figure>
-<figure><img src="/assets/images/medium/5cfede36ee1a7db5.png" alt="I civic hackers di Wuhan2020" /></figure>
-<figure><img src="/assets/images/medium/aad4de9286e1f4ac.jpg" alt="I civic hackers di Wuhan2020" /></figure>
-<figure><img src="/assets/images/medium/b25acc0d32e0829b.png" alt="I civic hackers di Wuhan2020" /></figure>
 <p><a href="https://medium.com/p/f2cafef14086">Versione originale su Medium</a></p>

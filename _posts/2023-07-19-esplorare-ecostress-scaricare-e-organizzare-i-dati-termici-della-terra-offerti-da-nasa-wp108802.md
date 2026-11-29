@@ -31,7 +31,7 @@ tags:
 <!-- /wp:paragraph -->
 
 <!-- wp:image {"align":"left","id":108807,"sizeSlug":"full","linkDestination":"none","className":"is-style-default"} -->
-<figure class="wp-block-image alignleft size-full is-style-default"><img src="https://de.straba.us/wp-content/uploads/2023/07/330px-Ecostress_on_ISS-1.jpg" alt="" class="wp-image-108807"/><figcaption class="wp-element-caption">il radiometro ECOSTRESS della International Space Station</figcaption></figure>
+<figure class="wp-block-image alignleft size-full is-style-default"><img src="/assets/images/medium/5598fc7fd74d4644.jpg" alt="" class="wp-image-108807"/><figcaption class="wp-element-caption">il radiometro ECOSTRESS della International Space Station</figcaption></figure>
 <!-- /wp:image -->
 
 <!-- wp:paragraph -->
@@ -73,7 +73,7 @@ tags:
 <!-- /wp:paragraph -->
 
 <!-- wp:jetpack/tiled-gallery {"columnWidths":[["43.54416","56.45584"]],"ids":[108808,108809]} -->
-<div class="wp-block-jetpack-tiled-gallery aligncenter is-style-rectangular"><div class="tiled-gallery__gallery"><div class="tiled-gallery__row"><div class="tiled-gallery__col" style="flex-basis:43.54416%"><figure class="tiled-gallery__item"><img alt="" data-height="768" data-id="108808" data-link="https://de.straba.us/?attachment_id=108808" data-url="https://de.straba.us/wp-content/uploads/2023/07/Land-surface_temperature_in_Prague_on_18_June_2022-min-min-1025x768-1.jpg" data-width="1025" src="https://i1.wp.com/de.straba.us/wp-content/uploads/2023/07/Land-surface_temperature_in_Prague_on_18_June_2022-min-min-1025x768-1.jpg?ssl=1" data-amp-layout="responsive"/></figure></div><div class="tiled-gallery__col" style="flex-basis:56.45584%"><figure class="tiled-gallery__item"><img alt="" data-height="739" data-id="108809" data-link="https://de.straba.us/?attachment_id=108809" data-url="https://de.straba.us/wp-content/uploads/2023/07/isole-calore-milano-1280x739-2-1024x591.jpeg" data-width="1280" src="https://i0.wp.com/de.straba.us/wp-content/uploads/2023/07/isole-calore-milano-1280x739-2-1024x591.jpeg?ssl=1" data-amp-layout="responsive"/></figure></div></div></div></div>
+<div class="wp-block-jetpack-tiled-gallery aligncenter is-style-rectangular"><div class="tiled-gallery__gallery"><div class="tiled-gallery__row"><div class="tiled-gallery__col" style="flex-basis:43.54416%"><figure class="tiled-gallery__item"><img alt="" data-height="768" data-id="108808" data-link="https://de.straba.us/?attachment_id=108808" data-width="1025" src="/assets/images/medium/a2b17ce6e38c8e79.jpg" data-amp-layout="responsive"/></figure></div><div class="tiled-gallery__col" style="flex-basis:56.45584%"><figure class="tiled-gallery__item"><img alt="" data-height="739" data-id="108809" data-link="https://de.straba.us/?attachment_id=108809" data-width="1280" src="/assets/images/medium/3a668ae069ac76c0.jpg" data-amp-layout="responsive"/></figure></div></div></div></div>
 <!-- /wp:jetpack/tiled-gallery -->
 
 <!-- wp:paragraph -->
@@ -89,11 +89,11 @@ tags:
 <!-- /wp:paragraph -->
 
 <!-- wp:image {"id":108810,"sizeSlug":"large","linkDestination":"none"} -->
-<figure class="wp-block-image size-large"><img src="https://de.straba.us/wp-content/uploads/2023/07/Screenshot-from-2023-07-19-11-53-00-1024x510.png" alt="" class="wp-image-108810"/><figcaption class="wp-element-caption">Interfaccia del portale dei dati di NASA: il rettangolo azzurro è la zona scelta per la ricerca, mentre in verde una delle aree da poter scaricare</figcaption></figure>
+<figure class="wp-block-image size-large"><img src="/assets/images/medium/a47511149b463b57.png" alt="" class="wp-image-108810"/><figcaption class="wp-element-caption">Interfaccia del portale dei dati di NASA: il rettangolo azzurro è la zona scelta per la ricerca, mentre in verde una delle aree da poter scaricare</figcaption></figure>
 <!-- /wp:image -->
 
 <!-- wp:image {"align":"right","id":108811,"sizeSlug":"full","linkDestination":"none"} -->
-<figure class="wp-block-image alignright size-full"><img src="https://de.straba.us/wp-content/uploads/2023/07/image.png" alt="" class="wp-image-108811"/></figure>
+<figure class="wp-block-image alignright size-full"><img src="/assets/images/medium/c874e30928ef150b.png" alt="" class="wp-image-108811"/></figure>
 <!-- /wp:image -->
 
 <!-- wp:paragraph -->
@@ -105,7 +105,7 @@ tags:
 <!-- /wp:paragraph -->
 
 <!-- wp:image {"id":108813,"width":840,"height":706,"sizeSlug":"large","linkDestination":"none"} -->
-<figure class="wp-block-image size-large is-resized"><img src="https://de.straba.us/wp-content/uploads/2023/07/image-1-1024x861.png" alt="" class="wp-image-108813" width="840" height="706"/></figure>
+<figure class="wp-block-image size-large is-resized"><img src="/assets/images/medium/d66cf0ab0e71e2e5.png" alt="" class="wp-image-108813" width="840" height="706"/></figure>
 <!-- /wp:image -->
 
 <!-- wp:heading -->
@@ -121,7 +121,7 @@ tags:
 <!-- /wp:paragraph -->
 
 <!-- wp:image {"id":108814,"sizeSlug":"full","linkDestination":"none"} -->
-<figure class="wp-block-image size-full"><img src="https://de.straba.us/wp-content/uploads/2023/07/image-2.png" alt="" class="wp-image-108814"/></figure>
+<figure class="wp-block-image size-full"><img src="/assets/images/medium/d9d4ed86be0d5666.png" alt="" class="wp-image-108814"/></figure>
 <!-- /wp:image -->
 
 <!-- wp:paragraph -->
@@ -133,7 +133,7 @@ tags:
 <!-- /wp:paragraph -->
 
 <!-- wp:jetpack/tiled-gallery {"columnWidths":[["44.20174","55.79826"]],"ids":[108815,108816]} -->
-<div class="wp-block-jetpack-tiled-gallery aligncenter is-style-rectangular"><div class="tiled-gallery__gallery"><div class="tiled-gallery__row"><div class="tiled-gallery__col" style="flex-basis:44.20174%"><figure class="tiled-gallery__item"><img alt="" data-height="588" data-id="108815" data-link="https://de.straba.us/?attachment_id=108815" data-url="https://de.straba.us/wp-content/uploads/2023/07/Screenshot-from-2023-07-19-12-27-33.png" data-width="575" src="https://i2.wp.com/de.straba.us/wp-content/uploads/2023/07/Screenshot-from-2023-07-19-12-27-33.png?ssl=1" data-amp-layout="responsive"/></figure></div><div class="tiled-gallery__col" style="flex-basis:55.79826%"><figure class="tiled-gallery__item"><img alt="" data-height="829" data-id="108816" data-link="https://de.straba.us/?attachment_id=108816" data-url="https://de.straba.us/wp-content/uploads/2023/07/ECOSTRESS_L2_LSTE_28491_008_20230716T002924_0601_02.1.jpg" data-width="1024" src="https://i1.wp.com/de.straba.us/wp-content/uploads/2023/07/ECOSTRESS_L2_LSTE_28491_008_20230716T002924_0601_02.1.jpg?ssl=1" data-amp-layout="responsive"/></figure></div></div></div></div>
+<div class="wp-block-jetpack-tiled-gallery aligncenter is-style-rectangular"><div class="tiled-gallery__gallery"><div class="tiled-gallery__row"><div class="tiled-gallery__col" style="flex-basis:44.20174%"><figure class="tiled-gallery__item"><img alt="" data-height="588" data-id="108815" data-link="https://de.straba.us/?attachment_id=108815" data-width="575" src="/assets/images/medium/24943cefdad2d819.png" data-amp-layout="responsive"/></figure></div><div class="tiled-gallery__col" style="flex-basis:55.79826%"><figure class="tiled-gallery__item"><img alt="" data-height="829" data-id="108816" data-link="https://de.straba.us/?attachment_id=108816" data-width="1024" src="/assets/images/medium/db50244feb8959f4.jpg" data-amp-layout="responsive"/></figure></div></div></div></div>
 <!-- /wp:jetpack/tiled-gallery -->
 
 <!-- wp:paragraph -->
@@ -145,7 +145,7 @@ tags:
 <!-- /wp:paragraph -->
 
 <!-- wp:image {"id":108817,"sizeSlug":"large","linkDestination":"none"} -->
-<figure class="wp-block-image size-large"><img src="https://de.straba.us/wp-content/uploads/2023/07/image-3-1024x704.png" alt="" class="wp-image-108817"/></figure>
+<figure class="wp-block-image size-large"><img src="/assets/images/medium/9b3b1d9ac2576fd0.png" alt="" class="wp-image-108817"/></figure>
 <!-- /wp:image -->
 
 <!-- wp:paragraph -->
@@ -165,7 +165,7 @@ tags:
 <!-- /wp:paragraph -->
 
 <!-- wp:image {"id":108819,"sizeSlug":"full","linkDestination":"none"} -->
-<figure class="wp-block-image size-full"><img src="https://de.straba.us/wp-content/uploads/2023/07/image-5.png" alt="" class="wp-image-108819"/></figure>
+<figure class="wp-block-image size-full"><img src="/assets/images/medium/5cbc4a23a405441a.png" alt="" class="wp-image-108819"/></figure>
 <!-- /wp:image -->
 
 <!-- wp:paragraph -->
@@ -177,7 +177,7 @@ tags:
 <!-- /wp:paragraph -->
 
 <!-- wp:image {"id":108820,"sizeSlug":"full","linkDestination":"none"} -->
-<figure class="wp-block-image size-full"><img src="https://de.straba.us/wp-content/uploads/2023/07/image-6.png" alt="" class="wp-image-108820"/></figure>
+<figure class="wp-block-image size-full"><img src="/assets/images/medium/278c9aa51f771609.png" alt="" class="wp-image-108820"/></figure>
 <!-- /wp:image -->
 
 <!-- wp:paragraph -->
@@ -197,7 +197,7 @@ tags:
 <!-- /wp:paragraph -->
 
 <!-- wp:image {"id":108821,"sizeSlug":"large","linkDestination":"none"} -->
-<figure class="wp-block-image size-large"><img src="https://de.straba.us/wp-content/uploads/2023/07/image-7-976x1024.png" alt="" class="wp-image-108821"/></figure>
+<figure class="wp-block-image size-large"><img src="/assets/images/medium/15ca47e768cef69e.png" alt="" class="wp-image-108821"/></figure>
 <!-- /wp:image -->
 
 <!-- wp:paragraph -->
@@ -205,7 +205,7 @@ tags:
 <!-- /wp:paragraph -->
 
 <!-- wp:image {"id":108822,"sizeSlug":"large","linkDestination":"none"} -->
-<figure class="wp-block-image size-large"><img src="https://de.straba.us/wp-content/uploads/2023/07/image-8-976x1024.png" alt="" class="wp-image-108822"/></figure>
+<figure class="wp-block-image size-large"><img src="/assets/images/medium/01575d57d18b9bbc.png" alt="" class="wp-image-108822"/></figure>
 <!-- /wp:image -->
 
 <!-- wp:paragraph -->
@@ -213,7 +213,7 @@ tags:
 <!-- /wp:paragraph -->
 
 <!-- wp:image {"id":108823,"sizeSlug":"full","linkDestination":"none"} -->
-<figure class="wp-block-image size-full"><img src="https://de.straba.us/wp-content/uploads/2023/07/image-9.png" alt="" class="wp-image-108823"/></figure>
+<figure class="wp-block-image size-full"><img src="/assets/images/medium/d492c321d913a0dc.png" alt="" class="wp-image-108823"/></figure>
 <!-- /wp:image -->
 
 <!-- wp:paragraph -->
@@ -224,19 +224,4 @@ tags:
 <p>Il consiglio è DIVERTIRSI E STUDIARE!</p>
 <!-- /wp:paragraph -->
 
-<figure><img src="/assets/images/medium/5598fc7fd74d4644.jpg" alt="Esplorare ECOSTRESS: scaricare e organizzare i dati termici della Terra offerti da NASA" /></figure>
-<figure><img src="/assets/images/medium/a2b17ce6e38c8e79.jpg" alt="Esplorare ECOSTRESS: scaricare e organizzare i dati termici della Terra offerti da NASA" /></figure>
-<figure><img src="/assets/images/medium/3a668ae069ac76c0.jpg" alt="Esplorare ECOSTRESS: scaricare e organizzare i dati termici della Terra offerti da NASA" /></figure>
-<figure><img src="/assets/images/medium/a47511149b463b57.png" alt="Esplorare ECOSTRESS: scaricare e organizzare i dati termici della Terra offerti da NASA" /></figure>
-<figure><img src="/assets/images/medium/c874e30928ef150b.png" alt="Esplorare ECOSTRESS: scaricare e organizzare i dati termici della Terra offerti da NASA" /></figure>
-<figure><img src="/assets/images/medium/d66cf0ab0e71e2e5.png" alt="Esplorare ECOSTRESS: scaricare e organizzare i dati termici della Terra offerti da NASA" /></figure>
-<figure><img src="/assets/images/medium/d9d4ed86be0d5666.png" alt="Esplorare ECOSTRESS: scaricare e organizzare i dati termici della Terra offerti da NASA" /></figure>
-<figure><img src="/assets/images/medium/24943cefdad2d819.png" alt="Esplorare ECOSTRESS: scaricare e organizzare i dati termici della Terra offerti da NASA" /></figure>
-<figure><img src="/assets/images/medium/db50244feb8959f4.jpg" alt="Esplorare ECOSTRESS: scaricare e organizzare i dati termici della Terra offerti da NASA" /></figure>
-<figure><img src="/assets/images/medium/9b3b1d9ac2576fd0.png" alt="Esplorare ECOSTRESS: scaricare e organizzare i dati termici della Terra offerti da NASA" /></figure>
-<figure><img src="/assets/images/medium/5cbc4a23a405441a.png" alt="Esplorare ECOSTRESS: scaricare e organizzare i dati termici della Terra offerti da NASA" /></figure>
-<figure><img src="/assets/images/medium/278c9aa51f771609.png" alt="Esplorare ECOSTRESS: scaricare e organizzare i dati termici della Terra offerti da NASA" /></figure>
-<figure><img src="/assets/images/medium/15ca47e768cef69e.png" alt="Esplorare ECOSTRESS: scaricare e organizzare i dati termici della Terra offerti da NASA" /></figure>
-<figure><img src="/assets/images/medium/01575d57d18b9bbc.png" alt="Esplorare ECOSTRESS: scaricare e organizzare i dati termici della Terra offerti da NASA" /></figure>
-<figure><img src="/assets/images/medium/d492c321d913a0dc.png" alt="Esplorare ECOSTRESS: scaricare e organizzare i dati termici della Terra offerti da NASA" /></figure>
 <p><a href="https://medium.com/p/fa554861e117">Versione originale su Medium</a></p>

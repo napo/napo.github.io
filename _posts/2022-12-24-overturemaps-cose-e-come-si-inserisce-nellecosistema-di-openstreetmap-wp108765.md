@@ -38,7 +38,7 @@ tags:
 <!-- /wp:paragraph -->
 
 <!-- wp:image {"id":108767,"sizeSlug":"large","linkDestination":"none"} -->
-<figure class="wp-block-image size-large"><img src="https://de.straba.us/wp-content/uploads/2022/12/image-1-1024x303.png" alt="" class="wp-image-108767"/><figcaption class="wp-element-caption">https://overturemaps.org</figcaption></figure>
+<figure class="wp-block-image size-large"><img src="/assets/images/medium/c5ae28321ddd2b05.png" alt="" class="wp-image-108767"/><figcaption class="wp-element-caption">https://overturemaps.org</figcaption></figure>
 <!-- /wp:image -->
 
 <!-- wp:paragraph -->
@@ -54,6 +54,8 @@ tags:
 <!-- wp:paragraph -->
 <p>ed è molto difficile per chiunque si interessi del mercato ICT pensare che non sia questa l'intenzione.<br>In questi ultimi anni le aziende coinvolte - e non solo - hanno cominciato a fare investimenti nell'informazione geografica.<br>Lo hanno fatto avvicinandosi lentamente, e poi in maniera sempre più concreta, ad OpenStreetMap.<br>Sono già diverse edizioni di<a href="https://stateofthemap.org/"> State of the Map</a> - la conferenza internazionale di OpenStreetMap - dove la presenza di <strong>Facebook</strong> (Meta), <strong>Apple</strong>, <strong>Microsoft</strong>, <strong>TomTom</strong> non è solamente presente come <a rel="noreferrer noopener" href="https://2022.stateofthemap.org/#sponsors" target="_blank">sponsor</a> dell'evento ma anche con interventi dove raccontano come usano i dati e come si rapportano con la comunità: </p>
 <!-- /wp:paragraph -->
+
+<figure><img src="/assets/images/medium/a05fd88ff79d3485.png" alt="" /></figure>
 
 <!-- wp:list -->
 <ul><!-- wp:list-item -->
@@ -132,7 +134,7 @@ tags:
 <!-- /wp:paragraph -->
 
 <!-- wp:image {"align":"center","id":108769,"sizeSlug":"full","linkDestination":"none"} -->
-<figure class="wp-block-image aligncenter size-full"><img src="https://de.straba.us/wp-content/uploads/2022/12/image-3.png" alt="" class="wp-image-108769"/><figcaption class="wp-element-caption">https://www.openstreetmap.org/about</figcaption></figure>
+<figure class="wp-block-image aligncenter size-full"><img src="/assets/images/medium/85bec1037c44525c.png" alt="" class="wp-image-108769"/><figcaption class="wp-element-caption">https://www.openstreetmap.org/about</figcaption></figure>
 <!-- /wp:image -->
 
 <!-- wp:paragraph -->
@@ -152,7 +154,7 @@ tags:
 <!-- /wp:paragraph -->
 
 <!-- wp:image {"id":108770,"sizeSlug":"full","linkDestination":"none"} -->
-<figure class="wp-block-image size-full"><img src="https://de.straba.us/wp-content/uploads/2022/12/1024px-Amenity_school_usage_example_single_school_-_Proposal.svg_.png" alt="" class="wp-image-108770"/><figcaption class="wp-element-caption">lo schema di come si può presentare una scuola - https://wiki.openstreetmap.org/wiki/Tag:amenity%3Dschool</figcaption></figure>
+<figure class="wp-block-image size-full"><img src="/assets/images/medium/30697a29a9071f8e.png" alt="" class="wp-image-108770"/><figcaption class="wp-element-caption">lo schema di come si può presentare una scuola - https://wiki.openstreetmap.org/wiki/Tag:amenity%3Dschool</figcaption></figure>
 <!-- /wp:image -->
 
 <!-- wp:paragraph -->
@@ -160,7 +162,7 @@ tags:
 <!-- /wp:paragraph -->
 
 <!-- wp:image {"id":108771,"sizeSlug":"large","linkDestination":"none"} -->
-<figure class="wp-block-image size-large"><img src="https://de.straba.us/wp-content/uploads/2022/12/image-4-1024x424.png" alt="" class="wp-image-108771"/></figure>
+<figure class="wp-block-image size-large"><img src="/assets/images/medium/c3ea630b3b4841ae.png" alt="" class="wp-image-108771"/></figure>
 <!-- /wp:image -->
 
 <!-- wp:paragraph -->
@@ -172,7 +174,7 @@ tags:
 <!-- /wp:paragraph -->
 
 <!-- wp:image {"id":108772,"sizeSlug":"large","linkDestination":"none"} -->
-<figure class="wp-block-image size-large"><img src="https://de.straba.us/wp-content/uploads/2022/12/image-5-1024x354.png" alt="" class="wp-image-108772"/><figcaption class="wp-element-caption">le FAQ di OvertureMaps riguardo il rapporto con OpenStreetMap e le licenze usate</figcaption></figure>
+<figure class="wp-block-image size-large"><img src="/assets/images/medium/a8a53a3e2b72bad1.png" alt="" class="wp-image-108772"/><figcaption class="wp-element-caption">le FAQ di OvertureMaps riguardo il rapporto con OpenStreetMap e le licenze usate</figcaption></figure>
 <!-- /wp:image -->
 
 <!-- wp:paragraph -->
@@ -187,10 +189,4 @@ tags:
 <p>Il dibattito comunque è molto ampio e sul forum di OpenStreetMap se ne sta discutendo da un po'.<br>Il consiglio e di <a href="https://community.openstreetmap.org/t/overturemaps-org-big-businesses-osmf-alternative/6760" target="_blank" rel="noreferrer noopener">dare una sbirciata lì.</a></p>
 <!-- /wp:paragraph -->
 
-<figure><img src="/assets/images/medium/c5ae28321ddd2b05.png" alt="OvertureMaps: cos’è e come si inserisce nell’ecosistema di OpenStreetMap?" /></figure>
-<figure><img src="/assets/images/medium/a05fd88ff79d3485.png" alt="OvertureMaps: cos’è e come si inserisce nell’ecosistema di OpenStreetMap?" /></figure>
-<figure><img src="/assets/images/medium/85bec1037c44525c.png" alt="OvertureMaps: cos’è e come si inserisce nell’ecosistema di OpenStreetMap?" /></figure>
-<figure><img src="/assets/images/medium/30697a29a9071f8e.png" alt="OvertureMaps: cos’è e come si inserisce nell’ecosistema di OpenStreetMap?" /></figure>
-<figure><img src="/assets/images/medium/c3ea630b3b4841ae.png" alt="OvertureMaps: cos’è e come si inserisce nell’ecosistema di OpenStreetMap?" /></figure>
-<figure><img src="/assets/images/medium/a8a53a3e2b72bad1.png" alt="OvertureMaps: cos’è e come si inserisce nell’ecosistema di OpenStreetMap?" /></figure>
 <p><a href="https://medium.com/p/70ce7ea057b3">Versione originale su Medium</a></p>

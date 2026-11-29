@@ -22,7 +22,7 @@ tags:
 <!-- /wp:paragraph -->
 
 <!-- wp:image {"id":108176} -->
-<figure class="wp-block-image"><img src="http://de.straba.us/wp-content/uploads/2019/05/IMG_20190528_191710-1024x768.jpg" alt="" class="wp-image-108176"/><figcaption>la tavola imbandita per la cena evento di fine anno</figcaption></figure>
+<figure class="wp-block-image"><img src="/assets/images/medium/24f5ce2efbcd21db.jpg" alt="" class="wp-image-108176"/><figcaption>la tavola imbandita per la cena evento di fine anno</figcaption></figure>
 <!-- /wp:image -->
 
 <!-- wp:paragraph -->
@@ -54,7 +54,7 @@ tags:
 <!-- /wp:quote -->
 
 <!-- wp:image {"id":108179} -->
-<figure class="wp-block-image"><img src="http://de.straba.us/wp-content/uploads/2019/05/60969809_441666179713360_928898511918604153_n.jpg" alt="" class="wp-image-108179"/><figcaption>alcuni scatti dei piatti prodotti dai ragazzi: tutte ricette fatte da loro ragionando in coppia</figcaption></figure>
+<figure class="wp-block-image"><img src="/assets/images/medium/9c6c31bb32d18475.jpg" alt="" class="wp-image-108179"/><figcaption>alcuni scatti dei piatti prodotti dai ragazzi: tutte ricette fatte da loro ragionando in coppia</figcaption></figure>
 <!-- /wp:image -->
 
 <!-- wp:paragraph -->
@@ -74,7 +74,7 @@ tags:
 <!-- /wp:paragraph -->
 
 <!-- wp:image {"id":108181} -->
-<figure class="wp-block-image"><img src="https://i1.wp.com/de.straba.us/wp-content/uploads/2019/05/WhatsApp-Image-2019-05-29-at-01.09.53.jpeg?fit=1024%2C768" alt="" class="wp-image-108181"/><figcaption>la biancarossa, mousse allo yogurth bianco e cocco con varianti di lampone e cioccolato</figcaption></figure>
+<figure class="wp-block-image"><img src="/assets/images/medium/2889c9d6f4ccc949.jpg" alt="" class="wp-image-108181"/><figcaption>la biancarossa, mousse allo yogurth bianco e cocco con varianti di lampone e cioccolato</figcaption></figure>
 <!-- /wp:image -->
 
 <!-- wp:paragraph -->
@@ -85,7 +85,4 @@ tags:
 <p>Si! Ragazzi! Non siete più bimbi. Siete diventati dei professionisti della ristorazione. Avete acquistato i <strong>SUPERPOTERI</strong>, ora manca poco per l'esame finale, ma già agli occhi dei vostri genitori siete pronti a spiccare il volo.<br><br>BRAVE! BRAVI! <br>E GRANDISSIMI I VOSTRI DOCENTI</p>
 <!-- /wp:paragraph -->
 
-<figure><img src="/assets/images/medium/24f5ce2efbcd21db.jpg" alt="mamma e papà: ho finito la scuola per cuochi ed ora ho i superpoteri!" /></figure>
-<figure><img src="/assets/images/medium/9c6c31bb32d18475.jpg" alt="mamma e papà: ho finito la scuola per cuochi ed ora ho i superpoteri!" /></figure>
-<figure><img src="/assets/images/medium/2889c9d6f4ccc949.jpg" alt="mamma e papà: ho finito la scuola per cuochi ed ora ho i superpoteri!" /></figure>
 <p><a href="https://medium.com/p/6e9283a81f6d">Versione originale su Medium</a></p>

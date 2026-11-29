@@ -34,7 +34,7 @@ tags:
 <!-- /wp:paragraph -->
 
 <!-- wp:image {"id":108164} -->
-<figure class="wp-block-image"><img src="https://i1.wp.com/de.straba.us/wp-content/uploads/2019/05/3JTew-tv.jpglarge.jpeg?fit=843%2C1024" alt="" class="wp-image-108164"/><figcaption>"Discutere con una donna è come leggere il contratto di licenza del software. Alla fine, ignori tutto e fai clic su Accetto. "</figcaption></figure>
+<figure class="wp-block-image"><img src="/assets/images/medium/d247a49edd5974ea.jpg" alt="" class="wp-image-108164"/><figcaption>"Discutere con una donna è come leggere il contratto di licenza del software. Alla fine, ignori tutto e fai clic su Accetto. "</figcaption></figure>
 <!-- /wp:image -->
 
 <!-- wp:paragraph -->
@@ -62,7 +62,7 @@ tags:
 <!-- /wp:paragraph -->
 
 <!-- wp:image {"id":108165} -->
-<figure class="wp-block-image"><img src="http://de.straba.us/wp-content/uploads/2019/05/hatcher-17-728.jpg" alt="" class="wp-image-108165"/><figcaption>Quali licenze per gli open data secondo la open definition (2011)- slide di Jordan Hatcher - autore delle licenze OpenDataCommons https://www.slideshare.net/epsiplatform/hatcher</figcaption></figure>
+<figure class="wp-block-image"><img src="/assets/images/medium/3b55062e6468f645.jpg" alt="" class="wp-image-108165"/><figcaption>Quali licenze per gli open data secondo la open definition (2011)- slide di Jordan Hatcher - autore delle licenze OpenDataCommons https://www.slideshare.net/epsiplatform/hatcher</figcaption></figure>
 <!-- /wp:image -->
 
 <!-- wp:heading -->
@@ -90,7 +90,7 @@ tags:
 <!-- /wp:paragraph -->
 
 <!-- wp:image {"id":108166} -->
-<figure class="wp-block-image"><img src="http://de.straba.us/wp-content/uploads/2019/05/image.png" alt="" class="wp-image-108166"/></figure>
+<figure class="wp-block-image"><img src="/assets/images/medium/f56caf66a168eb5d.png" alt="" class="wp-image-108166"/></figure>
 <!-- /wp:image -->
 
 <!-- wp:paragraph -->
@@ -122,7 +122,7 @@ tags:
 <!-- /wp:paragraph -->
 
 <!-- wp:image {"id":108167} -->
-<figure class="wp-block-image"><img src="https://i0.wp.com/de.straba.us/wp-content/uploads/2019/05/license-scorecard.png?fit=1024%2C501" alt="" class="wp-image-108167"/><figcaption>punteggi di valutazione delle licenze di attribuzione per gli open data da parte della Commission Europea</figcaption></figure>
+<figure class="wp-block-image"><img src="/assets/images/medium/342b09c115f93bd7.png" alt="" class="wp-image-108167"/><figcaption>punteggi di valutazione delle licenze di attribuzione per gli open data da parte della Commission Europea</figcaption></figure>
 <!-- /wp:image -->
 
 <!-- wp:heading {"level":4} -->
@@ -201,8 +201,4 @@ tags:
 <p>Un grazie di cuore (in ordine casuale) a Morena Ragone <a href="https://forumpa2019.eventifpa.it/it/event-details/?id=8692">(in particolare per il suo intervento a ForumPA 2019</a>), Monica Palmirani, Matteo Fortini, Giorgia Lodi, Andrea Borruso, Daniele Crespi, Federico Morando, Simone Aliprandi, Carlo Piana e molti altri ancora per i preziosi spunti che danno e continuano a dare su questo lungo dibattito.</p>
 <!-- /wp:paragraph -->
 
-<figure><img src="/assets/images/medium/d247a49edd5974ea.jpg" alt="Quale licenza per gli opendata?" /></figure>
-<figure><img src="/assets/images/medium/3b55062e6468f645.jpg" alt="Quale licenza per gli opendata?" /></figure>
-<figure><img src="/assets/images/medium/f56caf66a168eb5d.png" alt="Quale licenza per gli opendata?" /></figure>
-<figure><img src="/assets/images/medium/342b09c115f93bd7.png" alt="Quale licenza per gli opendata?" /></figure>
 <p><a href="https://medium.com/p/ea18a5ed592d">Versione originale su Medium</a></p>

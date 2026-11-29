@@ -45,7 +45,7 @@ tags:
 <!-- /wp:paragraph -->
 
 <!-- wp:image {"id":108663,"sizeSlug":"full","linkDestination":"none"} -->
-<figure class="wp-block-image size-full"><img src="https://de.straba.us/wp-content/uploads/2022/07/6469206137_6a5a4842b9_c.jpg" alt="" class="wp-image-108663"/><figcaption><a rel="noreferrer noopener" href="https://www.flickr.com/photos/rheinitz/6469206137/" target="_blank">Look But Don't Touch</a> by <a rel="noreferrer noopener" href="https://www.flickr.com/photos/rheinitz/" target="_blank">Randy Heinitz</a> distributed under CC-BY</figcaption></figure>
+<figure class="wp-block-image size-full"><img src="/assets/images/medium/6e683c2b735a6212.jpg" alt="" class="wp-image-108663"/><figcaption><a rel="noreferrer noopener" href="https://www.flickr.com/photos/rheinitz/6469206137/" target="_blank">Look But Don't Touch</a> by <a rel="noreferrer noopener" href="https://www.flickr.com/photos/rheinitz/" target="_blank">Randy Heinitz</a> distributed under CC-BY</figcaption></figure>
 <!-- /wp:image -->
 
 <!-- wp:paragraph -->
@@ -56,5 +56,4 @@ tags:
 <p>Mi chiedo quali siano le ragioni che hanno portato a tali restrizioni o, quantomeno, qualcosa lo posso immaginare ... solo che mi rimane parecchio amaro in bocca.</p>
 <!-- /wp:paragraph -->
 
-<figure><img src="/assets/images/medium/6e683c2b735a6212.jpg" alt="I termini di riuso dei dati sul sito dell’Agenzia dei Monopoli :/" /></figure>
 <p><a href="https://medium.com/p/1f61033712d5">Versione originale su Medium</a></p>

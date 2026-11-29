@@ -32,7 +32,7 @@ tags:
 <!-- /wp:paragraph -->
 
 <!-- wp:image {"id":108729,"sizeSlug":"full","linkDestination":"none"} -->
-<figure class="wp-block-image size-full"><img src="https://de.straba.us/wp-content/uploads/2022/09/image-3.png" alt="" class="wp-image-108729"/></figure>
+<figure class="wp-block-image size-full"><img src="/assets/images/medium/c4ee16ae63989f29.png" alt="" class="wp-image-108729"/></figure>
 <!-- /wp:image -->
 
 <!-- wp:paragraph -->
@@ -52,7 +52,7 @@ tags:
 <!-- /wp:paragraph -->
 
 <!-- wp:image {"id":108728,"sizeSlug":"full","linkDestination":"none"} -->
-<figure class="wp-block-image size-full"><img src="https://de.straba.us/wp-content/uploads/2022/09/image-2.png" alt="" class="wp-image-108728"/></figure>
+<figure class="wp-block-image size-full"><img src="/assets/images/medium/ba4d13e7eb5fa43f.png" alt="" class="wp-image-108728"/></figure>
 <!-- /wp:image -->
 
 <!-- wp:paragraph -->
@@ -64,7 +64,7 @@ tags:
 <!-- /wp:paragraph -->
 
 <!-- wp:image {"id":108730,"sizeSlug":"full","linkDestination":"none"} -->
-<figure class="wp-block-image size-full"><img src="https://de.straba.us/wp-content/uploads/2022/09/image-4.png" alt="" class="wp-image-108730"/></figure>
+<figure class="wp-block-image size-full"><img src="/assets/images/medium/09726ee048ad9ef9.png" alt="" class="wp-image-108730"/></figure>
 <!-- /wp:image -->
 
 <!-- wp:paragraph -->
@@ -119,7 +119,4 @@ tags:
 <p></p>
 <!-- /wp:paragraph -->
 
-<figure><img src="/assets/images/medium/c4ee16ae63989f29.png" alt="OpenStreetMap conquista anche l’Istituto Geografico Militare" /></figure>
-<figure><img src="/assets/images/medium/ba4d13e7eb5fa43f.png" alt="OpenStreetMap conquista anche l’Istituto Geografico Militare" /></figure>
-<figure><img src="/assets/images/medium/09726ee048ad9ef9.png" alt="OpenStreetMap conquista anche l’Istituto Geografico Militare" /></figure>
 <p><a href="https://medium.com/p/bfcb889c8a48">Versione originale su Medium</a></p>

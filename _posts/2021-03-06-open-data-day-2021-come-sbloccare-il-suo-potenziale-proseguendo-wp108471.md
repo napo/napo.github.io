@@ -29,7 +29,7 @@ tags:
 <!-- /wp:paragraph -->
 
 <!-- wp:image {"id":108472,"sizeSlug":"large","linkDestination":"none"} -->
-<figure class="wp-block-image size-large"><img src="https://de.straba.us/wp-content/uploads/2021/03/1wA2BX2FsOFQHQiIL_EFpLw.jpeg" alt="" class="wp-image-108472"/><figcaption>Foto di <a href="https://unsplash.com/@showcatgoldstrand?utm_source=unsplash&amp;utm_medium=referral&amp;utm_content=creditCopyText">Showcat Goldstrand</a> da <a href="https://unsplash.com/s/photos/open-data?utm_source=unsplash&amp;utm_medium=referral&amp;utm_content=creditCopyText">Unsplash</a></figcaption></figure>
+<figure class="wp-block-image size-large"><img src="/assets/images/medium/4a39dbd50878ab29.jpg" alt="" class="wp-image-108472"/><figcaption>Foto di <a href="https://unsplash.com/@showcatgoldstrand?utm_source=unsplash&amp;utm_medium=referral&amp;utm_content=creditCopyText">Showcat Goldstrand</a> da <a href="https://unsplash.com/s/photos/open-data?utm_source=unsplash&amp;utm_medium=referral&amp;utm_content=creditCopyText">Unsplash</a></figcaption></figure>
 <!-- /wp:image -->
 
 <!-- wp:paragraph -->
@@ -45,7 +45,7 @@ tags:
 <!-- /wp:paragraph -->
 
 <!-- wp:image {"id":108480,"sizeSlug":"large","linkDestination":"none"} -->
-<figure class="wp-block-image size-large"><img src="https://de.straba.us/wp-content/uploads/2021/03/0_wEjUisvHnNOFZIf.jpeg" alt="" class="wp-image-108480"/></figure>
+<figure class="wp-block-image size-large"><img src="/assets/images/medium/5eea161f8672a482.jpg" alt="" class="wp-image-108480"/></figure>
 <!-- /wp:image -->
 
 <!-- wp:heading -->
@@ -57,7 +57,7 @@ tags:
 <!-- /wp:paragraph -->
 
 <!-- wp:image {"id":108481,"sizeSlug":"large","linkDestination":"none"} -->
-<figure class="wp-block-image size-large"><img src="https://de.straba.us/wp-content/uploads/2021/03/third-wave-of-opendata.png" alt="" class="wp-image-108481"/><figcaption><em>The Three Waves of Open Data</em></figcaption></figure>
+<figure class="wp-block-image size-large"><img src="/assets/images/medium/274ec12e87f71fa3.png" alt="" class="wp-image-108481"/><figcaption><em>The Three Waves of Open Data</em></figcaption></figure>
 <!-- /wp:image -->
 
 <!-- wp:paragraph -->
@@ -81,7 +81,7 @@ tags:
 <!-- /wp:paragraph -->
 
 <!-- wp:image {"id":108482,"sizeSlug":"large","linkDestination":"none"} -->
-<figure class="wp-block-image size-large"><img src="https://de.straba.us/wp-content/uploads/2021/03/schema_terza_ondata-1022x1024.png" alt="" class="wp-image-108482"/><figcaption>Elementi principali della terza ondata di dati aperti</figcaption></figure>
+<figure class="wp-block-image size-large"><img src="/assets/images/medium/a23eaff5757dd67c.png" alt="" class="wp-image-108482"/><figcaption>Elementi principali della terza ondata di dati aperti</figcaption></figure>
 <!-- /wp:image -->
 
 <!-- wp:paragraph -->
@@ -105,7 +105,7 @@ tags:
 <!-- /wp:paragraph -->
 
 <!-- wp:image {"id":108488,"sizeSlug":"large","linkDestination":"none"} -->
-<figure class="wp-block-image size-large"><img src="https://de.straba.us/wp-content/uploads/2021/03/1AI3L_HJAvirwFuipLjtyoQ.jpeg" alt="" class="wp-image-108488"/><figcaption>Foto di <a href="https://unsplash.com/@larskienle?utm_source=unsplash&amp;utm_medium=referral&amp;utm_content=creditCopyText">Lars Kienle</a> ad <a href="https://unsplash.com/@larskienle?utm_source=unsplash&amp;utm_medium=referral&amp;utm_content=creditCopyText">Unsplash</a></figcaption></figure>
+<figure class="wp-block-image size-large"><img src="/assets/images/medium/4414822eaafa4c80.jpg" alt="" class="wp-image-108488"/><figcaption>Foto di <a href="https://unsplash.com/@larskienle?utm_source=unsplash&amp;utm_medium=referral&amp;utm_content=creditCopyText">Lars Kienle</a> ad <a href="https://unsplash.com/@larskienle?utm_source=unsplash&amp;utm_medium=referral&amp;utm_content=creditCopyText">Unsplash</a></figcaption></figure>
 <!-- /wp:image -->
 
 <!-- wp:heading -->
@@ -141,7 +141,7 @@ tags:
 <!-- /wp:paragraph -->
 
 <!-- wp:image {"id":108489,"sizeSlug":"large","linkDestination":"none"} -->
-<figure class="wp-block-image size-large"><img src="https://de.straba.us/wp-content/uploads/2021/03/1bPOQ0AK-xJm6BuIzM-gQQ.jpeg" alt="" class="wp-image-108489"/><figcaption>Foto di <a href="https://unsplash.com/@miguelbautistadp?utm_source=unsplash&amp;utm_medium=referral&amp;utm_content=creditCopyText">Miguel Bautista</a> su <a href="https://unsplash.com/@miguelbautistadp?utm_source=unsplash&amp;utm_medium=referral&amp;utm_content=creditCopyText">Unsplash</a></figcaption></figure>
+<figure class="wp-block-image size-large"><img src="/assets/images/medium/0f602e51ffbda96c.jpg" alt="" class="wp-image-108489"/><figcaption>Foto di <a href="https://unsplash.com/@miguelbautistadp?utm_source=unsplash&amp;utm_medium=referral&amp;utm_content=creditCopyText">Miguel Bautista</a> su <a href="https://unsplash.com/@miguelbautistadp?utm_source=unsplash&amp;utm_medium=referral&amp;utm_content=creditCopyText">Unsplash</a></figcaption></figure>
 <!-- /wp:image -->
 
 <!-- wp:heading -->
@@ -160,10 +160,4 @@ tags:
 <p></p>
 <!-- /wp:paragraph -->
 
-<figure><img src="/assets/images/medium/4a39dbd50878ab29.jpg" alt="Open Data Day 2021: come proseguire per sbloccare il suo potenziale?" /></figure>
-<figure><img src="/assets/images/medium/5eea161f8672a482.jpg" alt="Open Data Day 2021: come proseguire per sbloccare il suo potenziale?" /></figure>
-<figure><img src="/assets/images/medium/274ec12e87f71fa3.png" alt="Open Data Day 2021: come proseguire per sbloccare il suo potenziale?" /></figure>
-<figure><img src="/assets/images/medium/a23eaff5757dd67c.png" alt="Open Data Day 2021: come proseguire per sbloccare il suo potenziale?" /></figure>
-<figure><img src="/assets/images/medium/4414822eaafa4c80.jpg" alt="Open Data Day 2021: come proseguire per sbloccare il suo potenziale?" /></figure>
-<figure><img src="/assets/images/medium/0f602e51ffbda96c.jpg" alt="Open Data Day 2021: come proseguire per sbloccare il suo potenziale?" /></figure>
 <p><a href="https://medium.com/p/7aaca45f14dc">Versione originale su Medium</a></p>

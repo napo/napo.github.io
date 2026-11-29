@@ -29,7 +29,7 @@ tags:
 <!-- /wp:paragraph -->
 
 <!-- wp:image {"id":108647,"sizeSlug":"full","linkDestination":"none"} -->
-<figure class="wp-block-image size-full"><img src="https://de.straba.us/wp-content/uploads/2022/02/image-9.png" alt="" class="wp-image-108647"/><figcaption>lo Stato da scoprire su Worldle del 17/02/2022</figcaption></figure>
+<figure class="wp-block-image size-full"><img src="/assets/images/medium/6036505530b5d8e6.png" alt="" class="wp-image-108647"/><figcaption>lo Stato da scoprire su Worldle del 17/02/2022</figcaption></figure>
 <!-- /wp:image -->
 
 <!-- wp:paragraph -->
@@ -69,7 +69,7 @@ tags:
 <!-- /wp:paragraph -->
 
 <!-- wp:image {"id":108648,"sizeSlug":"full","linkDestination":"none"} -->
-<figure class="wp-block-image size-full"><img src="https://de.straba.us/wp-content/uploads/2022/02/image-10.png" alt="" class="wp-image-108648"/><figcaption>it è il country code dell'Italia</figcaption></figure>
+<figure class="wp-block-image size-full"><img src="/assets/images/medium/917cf7913179445e.png" alt="" class="wp-image-108648"/><figcaption>it è il country code dell'Italia</figcaption></figure>
 <!-- /wp:image -->
 
 <!-- wp:paragraph -->
@@ -85,14 +85,11 @@ tags:
 <!-- /wp:paragraph -->
 
 <!-- wp:image {"id":108649,"sizeSlug":"full","linkDestination":"none"} -->
-<figure class="wp-block-image size-full"><img src="https://de.straba.us/wp-content/uploads/2022/02/image-11.png" alt="" class="wp-image-108649"/></figure>
+<figure class="wp-block-image size-full"><img src="/assets/images/medium/d692e507906de9ee.png" alt="" class="wp-image-108649"/></figure>
 <!-- /wp:image -->
 
 <!-- wp:paragraph -->
 <p><br></p>
 <!-- /wp:paragraph -->
 
-<figure><img src="/assets/images/medium/6036505530b5d8e6.png" alt="Vincere facile a Worldle" /></figure>
-<figure><img src="/assets/images/medium/917cf7913179445e.png" alt="Vincere facile a Worldle" /></figure>
-<figure><img src="/assets/images/medium/d692e507906de9ee.png" alt="Vincere facile a Worldle" /></figure>
 <p><a href="https://medium.com/p/6ad027adab1f">Versione originale su Medium</a></p>

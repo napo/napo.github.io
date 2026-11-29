@@ -30,6 +30,8 @@ tags:
 
 <p class="graf graf--p"><a class="markup--anchor markup--p-anchor" href="http://airbnb.io/projects/superset/" target="_blank" rel="noopener" data-href="http://airbnb.io/projects/superset/">Apache Superset</a> è un prodotto open source creato dai laboratori di <a class="markup--anchor markup--p-anchor" href="http://airbnb.io/" target="_blank" rel="noopener" data-href="http://airbnb.io/">AirBnB engineering &amp; data science</a> per creare dashboard interattive via web. Il progetto è partito più di un anno fa da una hackathon assumendo il nome di Caravel poi di Panoramix e infine di Superset. L'interesse che si è creato poi intorno al progetto ha fatto si che ora il progetto sia ospitato nello spazio <a class="markup--anchor markup--p-anchor" href="https://github.com/apache/" target="_blank" rel="noopener" data-href="https://github.com/apache/">GitHub di Apache Foundation</a>.</p>
 
+<figure><img src="/assets/images/medium/34d958f54ebbe618.png" alt="" /></figure>
+
 <figure class="graf graf--figure"><img class="graf-image" src="https://cdn-images-1.medium.com/max/1067/1*fdIIpdmzdIVMFm8aWwaG9A.png" data-image-id="1*fdIIpdmzdIVMFm8aWwaG9A.png" data-width="738" data-height="494" /></figure>
 
 <h3 class="graf graf--h4"><strong class="markup--strong markup--h4-strong">Installazione</strong></h3>
@@ -87,10 +89,14 @@ Da qui si abbandona la shell per usare il browser e aprirlo all'indirizzo <a cla
 
 <p class="graf graf--p">Verrà presentata la pagina di login e, una volta inserite le credenziali scelte in fase di installazione si accederà ad una pagina con l'elenco delle dashboard pre-installate (ammesso che si abbia fatto questa scelta in fase di setup).</p>
 
+<figure><img src="/assets/images/medium/46ee991f17e9c22d.png" alt="la pagina di Superset dopo l&#39;autenticazione con le configurazioni dimostrative installate" /></figure>
+
 <figure class="graf graf--figure"><img class="graf-image" src="https://cdn-images-1.medium.com/max/1067/1*uQjqXC967X6i4rnFm-mL1w.png" data-image-id="1*uQjqXC967X6i4rnFm-mL1w.png" data-width="761" data-height="450" /></figure>
 la pagina di Superset dopo l'autenticazione con le configurazioni dimostrative installate
 
 <p class="graf graf--p">Basterà sceglierne una qualsiasi per rimanere stupiti delle potenzialità di questo strumento.</p>
+
+<figure><img src="/assets/images/medium/efb57ee44dec47cf.png" alt="dashboard creata con superset sui dati della popolazione offerto da World Bank — in evidenza la funzione di filtro" /></figure>
 
 <figure class="graf graf--figure"><img class="graf-image" src="https://cdn-images-1.medium.com/max/1067/1*O-HSbk4OLn1RwaCS9IpBEw.png" data-image-id="1*O-HSbk4OLn1RwaCS9IpBEw.png" data-width="841" data-height="568" />
 
@@ -117,6 +123,8 @@ A fare questo bellissimo lavoro ci pensa la suite <a class="markup--anchor marku
 Come esempio prendiamo un file CSV dalla sezione <a class="markup--anchor markup--p-anchor" href="http://dati.consip.it/" target="_blank" rel="noopener" data-href="http://dati.consip.it/">Open Data di CONSIP</a>.
 Questo portale offre alcuni dataset aggiornati ma la metadazione lascia a desiderare (ma hanno comunque la capacità di produrre <a class="markup--anchor markup--p-anchor" href="http://www.fabiodisconzi.com/webzine/opendata/30/societa-opendata-trasparenza-problemi/index.html" target="_blank" rel="noopener" data-href="http://www.fabiodisconzi.com/webzine/opendata/30/societa-opendata-trasparenza-problemi/index.html">grattacapi</a>).
 Fra i dataset disponibili andiamo a prenderne uno che contiene almeno una colonna con una data, pertanto il più aggiornato della sezione "<a class="markup--anchor markup--p-anchor" href="http://dati.consip.it/dataset/dataset-bandi-e-gare" target="_blank" rel="noopener" data-href="http://dati.consip.it/dataset/dataset-bandi-e-gare">Bandi e Gare</a>". Il file <a class="markup--anchor markup--p-anchor" href="http://dati.consip.it/dataset/934b3e63-c83b-4185-bb06-60c04d209bc6/resource/377784b5-bb11-4a3e-a3a7-e1e48d122892/download/bandiegare2017.csv" target="_blank" rel="noopener" data-href="http://dati.consip.it/dataset/934b3e63-c83b-4185-bb06-60c04d209bc6/resource/377784b5-bb11-4a3e-a3a7-e1e48d122892/download/bandiegare2017.csv">bandiegare2017.csv</a>. Aprendolo con LibreCalc si può cominciare ad investigarlo e scoprire che la codifica caratteri è la ISO-8859–15.</p>
+
+<figure><img src="/assets/images/medium/b6d5d7ed1bf605b1.png" alt="importazione del file bandiegari2017.csv in LibreCalc" /></figure>
 
 <figure class="graf graf--figure"><img class="graf-image" src="https://cdn-images-1.medium.com/max/1067/1*zkkrfktBAq77ZxAdKyAYpg.png" data-image-id="1*zkkrfktBAq77ZxAdKyAYpg.png" data-width="693" data-height="648" />
 
@@ -161,12 +169,16 @@ Esempio
 </em>Premendo poi il tasto "<em class="markup--em markup--p-em">Test Connection</em>" si potrà verificare di avere fatto correttamente il collegamento.
 (abilitando invece <em class="markup--em markup--p-em"> Expose in SQL Lab</em> e <em class="markup--em markup--p-em">Allow CREATE TABLE AS)</em> si potranno fare operazioni più complesse)</p>
 
+<figure><img src="/assets/images/medium/c840063b6b2d2516.png" alt="Esempio di collegamento SQLite" /></figure>
+
 <figure class="graf graf--figure"><img class="graf-image" src="https://cdn-images-1.medium.com/max/1067/1*HDJNsD1JYbGmQZh4q91Kog.png" data-image-id="1*HDJNsD1JYbGmQZh4q91Kog.png" data-width="734" data-height="319" /></figure>
 Esempio di collegamento SQLite
 
 <p class="graf graf--p">Fatto il collegamento al database occorre ora informare Superset di quale tabella fare uso.
 Il percorso del menu da seguire questa volta è <a class="markup--anchor markup--p-anchor" href="http://0.0.0.0:8088/tablemodelview/list/" target="_blank" rel="noopener" data-href="http://0.0.0.0:8088/tablemodelview/list/"><em class="markup--em markup--p-em">Source -&gt; Tables</em></a>
 Nuovamente premendo sul "+" si ottiene la scheda dove inserire le informazioni che si trattano del nome del database e nome della tabella.</p>
+
+<figure><img src="/assets/images/medium/0910b16ea5b5f879.png" alt="aggiungere nuove tabelle in Superset" /></figure>
 
 <figure class="graf graf--figure"><img class="graf-image" src="https://cdn-images-1.medium.com/max/1067/1*2YM0FKqOScm957EF3Kyzmg.png" data-image-id="1*2YM0FKqOScm957EF3Kyzmg.png" data-width="702" data-height="392" />
 
@@ -180,6 +192,8 @@ Nuovamente premendo sul "+" si ottiene la scheda dove inserire le informazioni c
 
 <p class="graf graf--p">L'elenco presenta, vicino al nome di ogni tabella, tre bottoni: <em class="markup--em markup--p-em">show record</em>, <em class="markup--em markup--p-em">edit record</em> e <em class="markup--em markup--p-em">delete record</em>.
 Prima di creare la "slice" è opportuno andare a modificare le impostazioni dei campi (= colonne) della tabella ("<em class="markup--em markup--p-em">edit record</em>")</p>
+
+<figure><img src="/assets/images/medium/a2bf283c76ea7dde.png" alt="le opzioni possibili sulle colonne della tabella" /></figure>
 
 <figure class="graf graf--figure"><img class="graf-image" src="https://cdn-images-1.medium.com/max/1067/1*jN8UYI4EgzfBtsW4Zo_OBw.png" data-image-id="1*jN8UYI4EgzfBtsW4Zo_OBw.png" data-width="932" data-height="361" />
 
@@ -202,6 +216,8 @@ Superset assegna in automatico le proprietà correte in relazione al tipo di dat
 Superset permette di personalizzare queste formattazioni grazie a tutte le combinazioni che si possono creare con la <a class="markup--anchor markup--p-anchor" href="https://docs.python.org/2/library/datetime.html#strftime-strptime-behavior" target="_blank" rel="noopener" data-href="https://docs.python.org/2/library/datetime.html#strftime-strptime-behavior">gestione delle date in python</a>.
 Nel caso specifico della tabella dati che stiamo analizzando va fatta la considerazione che CSVKit ha individuato in automatico le colonne che contengono date e poi le ha formattate seguendo lo standard <em class="markup--em markup--p-em">anno-mese-giorno. </em>Questa formattazione, in superset, viene definita in questo modo:<em class="markup--em markup--p-em"> %Y-%m-%d </em></p>
 
+<figure><img src="/assets/images/medium/6ade324ef53c0587.png" alt="definizione del formato della data" /></figure>
+
 <figure class="graf graf--figure"><img class="graf-image" src="https://cdn-images-1.medium.com/max/1067/1*QM06JkVpzG_ZCSUcI9etDw.png" data-image-id="1*QM06JkVpzG_ZCSUcI9etDw.png" data-width="1162" data-height="249" />
 
 <figcaption class="imageCaption">definizione del formato della data</figcaption>
@@ -215,6 +231,8 @@ Una buona guida per cominciare la si può trovare su <a class="markup--anchor ma
 <h3 class="graf graf--p"><strong class="markup--strong markup--p-strong">Creazione di una Dashboard</strong></h3>
 
 <p class="graf graf--p">Una volta sicuri delle impostazioni fatte si può passare alla creazione delle slice (= i singoli grafici) tornando sull'<a class="markup--anchor markup--p-anchor" href="http://0.0.0.0:8088/tablemodelview/list/" target="_blank" rel="noopener" data-href="http://0.0.0.0:8088/tablemodelview/list/">elenco delle tabelle</a> e cliccando sulla tabella di nostro interesse ("<em class="markup--em markup--p-em">bandiegare2017</em>").</p>
+
+<figure><img src="/assets/images/medium/6eb5ddddc077f9f1.png" alt="l&#39;interfaccia per la creazione delle slice" /></figure>
 
 <figure class="graf graf--figure"><img class="graf-image" src="https://cdn-images-1.medium.com/max/1067/1*7wvHm5kSKtpslzvjaPRyVA.png" data-image-id="1*7wvHm5kSKtpslzvjaPRyVA.png" data-width="1342" data-height="450" />
 
@@ -236,6 +254,14 @@ Quello che si ottiene, al primo colpo, lascia un po' perplessi visto che non si 
 Basta cambiare il valore di "<em class="markup--em markup--p-em">Since</em>" con "<em class="markup--em markup--p-em">100 years ago</em>" e premere poi sul bottone di query in cima alla colonna, per vedere il valore cambiare.
 Se poi si vuole investigare una o più variabili è sufficiente scegliere su "<em class="markup--em markup--p-em">Metrics</em>" quale/i variabile/i investigare ed eventualmente raggrupparle.</p>
 
+<figure><img src="/assets/images/medium/88e25bd184d1da61.png" alt="" /></figure>
+
+<figure><img src="/assets/images/medium/f51962907f95d137.png" alt="" /></figure>
+
+<figure><img src="/assets/images/medium/8eeacd4ca9e09ba9.png" alt="" /></figure>
+
+<figure><img src="/assets/images/medium/5e1f717953adfaab.png" alt="La lista dei grafici interattivi che si possono creare con Superset" /></figure>
+
 <figure class="graf graf--figure graf--layoutOutsetRow is-partialWidth"></figure>
 <figure class="graf graf--figure graf--layoutOutsetRowContinue is-partialWidth"><img class="graf-image" src="https://cdn-images-1.medium.com/max/533/1*zN2XiagGO1qqkOO5gawkgg.png" data-image-id="1*zN2XiagGO1qqkOO5gawkgg.png" data-width="879" data-height="479" /></figure>
 <figure class="graf graf--figure graf--layoutOutsetRowContinue is-partialWidth"><img class="graf-image" src="https://cdn-images-1.medium.com/max/533/1*-W6mGufi52DZ-A0fP6PTPg.png" data-image-id="1*-W6mGufi52DZ-A0fP6PTPg.png" data-width="875" data-height="475" /></figure>
@@ -248,6 +274,10 @@ Se poi si vuole investigare una o più variabili è sufficiente scegliere su "<e
 
 <p class="graf graf--p">La scelta del tipo di grafico avviene su una lista di 33 alternative che si raggiungono con un clic sull'etichetta del grafico scelto sotto la voce "<em class="markup--em markup--p-em">Visualization Type</em>".
 In alcuni casi la colonna con le impostazioni cambia in relazione al tipo di grafico.</p>
+
+<figure><img src="/assets/images/medium/1568e82eca4fd2ea.png" alt="" /></figure>
+
+<figure><img src="/assets/images/medium/54c72f7d35005078.png" alt="come si presenta la visualizzazione “Word Count” di Superset usando i dati consip per categoria merceologica" /></figure>
 
 <figure class="graf graf--figure graf--layoutOutsetRow is-partialWidth"><img class="graf-image" src="https://cdn-images-1.medium.com/max/1067/1*77vQD9aG-34CWf3k2MrT9A.png" data-image-id="1*77vQD9aG-34CWf3k2MrT9A.png" data-width="886" data-height="446" /></figure>
 <figure class="graf graf--figure graf--layoutOutsetRowContinue is-partialWidth"><img class="graf-image" src="https://cdn-images-1.medium.com/max/533/1*u0IRtbtLDejQE7V2K_iv4Q.png" data-image-id="1*u0IRtbtLDejQE7V2K_iv4Q.png" data-width="418" data-height="402" />
@@ -266,6 +296,8 @@ Le operazioni da eseguire sono:
 - infine scegliere a piacere le modalità di ordinamento (<em class="markup--em markup--p-em">flat, random, square</em>) e le dimensioni che il carattere deve avere dal valore più piccolo al più grande.
 Premendo il tasto <em class="markup--em markup--p-em">Query</em> in alto a sinistra si otterrà la visualizzazione richiesta</p>
 
+<figure><img src="/assets/images/medium/dd2c0aeff29ca3ac.png" alt="come si presenta la visualizzazione &quot;Word Count&quot; di Superset usando i dati consip per categoria merceologica" /></figure>
+
 <figure class="graf graf--figure graf--layoutOutsetCenter"><img class="graf-image" src="https://cdn-images-1.medium.com/max/1333/1*R85ed2x0P7w9SjfltxpL5A.png" data-image-id="1*R85ed2x0P7w9SjfltxpL5A.png" data-width="615" data-height="601" />
 
 <figcaption class="imageCaption">come si presenta la visualizzazione "Word Count" di Superset usando i dati consip per categoria merceologica</figcaption>
@@ -283,6 +315,8 @@ Nella sezione Filters, si sceglie il bottone "<em class="markup--em markup--p-em
 <p class="graf graf--p">Se il risultato è quello che si vuole utilizzare per la dashboard che si vuole creare sarà sufficiente scegliere il bottone "<em class="markup--em markup--p-em">Save</em>" in alto a sinistra.
 Da qui una finestra di dialogo chiederà che nome assegnare e se salvare la "slice" o se assegnarla ad una dashboard precedentemente creata o se assegnarla ad una dashboard da creare.</p>
 
+<figure><img src="/assets/images/medium/8463e9cb04ee1d44.png" alt="finestra di dialogo di salvataggio della pagina" /></figure>
+
 <figure class="graf graf--figure"><img class="graf-image" src="https://cdn-images-1.medium.com/max/1067/1*LcgKabybyiV0Cnz5WsY6LA.png" data-image-id="1*LcgKabybyiV0Cnz5WsY6LA.png" data-width="611" data-height="358" />
 
 <figcaption class="imageCaption">finestra di dialogo di salvataggio della pagina</figcaption>
@@ -290,6 +324,8 @@ Da qui una finestra di dialogo chiederà che nome assegnare e se salvare la "sli
 </figure>
 
 <p class="graf graf--p">lo schema per costruire ulteriori slice avviene allo stesso modo facendo sempre attenzione a cosa si vuole rappresentare e che messaggio si vuole dare.</p>
+
+<figure><img src="/assets/images/medium/b55369bc93956624.png" alt="heatmap calendar" /></figure>
 
 <figure class="graf graf--figure graf--layoutOutsetCenter"><img class="graf-image" src="https://cdn-images-1.medium.com/max/1333/1*aoUIN4BfXB2WeCjF0QXVCA.png" data-image-id="1*aoUIN4BfXB2WeCjF0QXVCA.png" data-width="1364" data-height="446" />
 
@@ -299,6 +335,8 @@ Da qui una finestra di dialogo chiederà che nome assegnare e se salvare la "sli
 
 <p class="graf graf--p">Non manca poi la possibilità di creare tabelle semplici o complesse (come le tabelle pivot) e quella di creare filtri selezionabili dalla dashboard.
 La creazione della dashboard vera e propria avviene o durante la creazione (delle slice aggiungendo o creando nuove dashboard) o dal <a class="markup--anchor markup--p-anchor" href="http://0.0.0.0:8088/dashboardmodelview/list/" target="_blank" rel="noopener" data-href="http://0.0.0.0:8088/dashboardmodelview/list/">menu dedicato</a></p>
+
+<figure><img src="/assets/images/medium/a97ec4585a9867db.png" alt="l&#39;uso dei filtri da dashboard con influenza sugli altri grafici" /></figure>
 
 <figure class="graf graf--figure graf--layoutOutsetRow is-partialWidth"><img class="graf-image" src="https://cdn-images-1.medium.com/max/800/1*kSIGUt2mdZmUcEa5VB0KnA.png" data-image-id="1*kSIGUt2mdZmUcEa5VB0KnA.png" data-width="1186" data-height="776" /></figure>
 <figure class="graf graf--figure graf--layoutOutsetRowContinue is-partialWidth"><img class="graf-image" src="https://cdn-images-1.medium.com/max/800/1*KEKmV5_aw-k-iQsLZjCK7Q.png" data-image-id="1*KEKmV5_aw-k-iQsLZjCK7Q.png" data-width="1179" data-height="788" />
@@ -310,6 +348,8 @@ La creazione della dashboard vera e propria avviene o durante la creazione (dell
 
 <p class="graf graf--p">nella configurazione dei database è possibile estenderne l'utilizzo nella funzione "<a class="markup--anchor markup--p-anchor" href="http://0.0.0.0:8088/superset/sqllab#" target="_blank" rel="noopener" data-href="http://0.0.0.0:8088/superset/sqllab#"><em class="markup--em markup--p-em">SQL Lab</em></a>" di Superset.
 Questa funzione permette di investigare le tabelle di un database e di creare query complesse (es. unioni fra più tabelle) da cui creare quindi tabelle secondarie che possono poi essere esposte come slice e quindi nelle dashboard.</p>
+
+<figure><img src="/assets/images/medium/26d7d336063ec0ef.png" alt="la funzione SQL Lab di Superset" /></figure>
 
 <figure class="graf graf--figure"><img class="graf-image" src="https://cdn-images-1.medium.com/max/1067/1*75l9-zXTDWj1myVvWvjVpQ.png" data-image-id="1*75l9-zXTDWj1myVvWvjVpQ.png" data-width="1354" data-height="508" />
 
@@ -328,6 +368,8 @@ Quindi è facile immaginare che, condividendo l'url si condivida automaticamente
 Questa, in realtà, è una idea sbagliata.
 Gli sviluppatori di Superset hanno realizzato un sistema di gestione degli accessi (ACL) molto avanzato che permette di definire i diritti di lettura, scrittura, modifica e cancellazione a vari livelli.
 Per prendere confidenza con queste funzionalità vediamo come va sviluppata la visualizzazione in forma anonima (quindi in lettura e senza bisogno di autenticazione) di una dashboard creata a partire dal nostro dataset di esempio.</p>
+
+<figure><img src="/assets/images/medium/d2d909d541632891.png" alt="definizione dei permessi in lettura alla dashboard creata" /></figure>
 
 <figure class="graf graf--figure"><img class="graf-image" src="https://cdn-images-1.medium.com/max/1067/1*IflV3iSzmVNhKSV3n4bN1g.png" data-image-id="1*IflV3iSzmVNhKSV3n4bN1g.png" data-width="511" data-height="461" />
 
@@ -363,25 +405,4 @@ Intanto, per chi deve affinare alcune operazioni (es. uso nella piattaforma in a
     <li class="graf graf--p">il servizio può essere messo in produzione secondo la <a class="markup--anchor markup--p-anchor" href="http://flask.pocoo.org/docs/0.12/deploying/#deployment" target="_blank" rel="noopener" data-href="http://flask.pocoo.org/docs/0.12/deploying/#deployment">documentazione</a> fornita da <a class="markup--anchor markup--p-anchor" href="http://flask.pocoo.org/" target="_blank" rel="noopener" data-href="http://flask.pocoo.org/">Flask</a></li>
 </ul>
 
-<figure><img src="/assets/images/medium/34d958f54ebbe618.png" alt="Creare dashboard con Superset" /></figure>
-<figure><img src="/assets/images/medium/46ee991f17e9c22d.png" alt="Creare dashboard con Superset" /></figure>
-<figure><img src="/assets/images/medium/efb57ee44dec47cf.png" alt="Creare dashboard con Superset" /></figure>
-<figure><img src="/assets/images/medium/b6d5d7ed1bf605b1.png" alt="Creare dashboard con Superset" /></figure>
-<figure><img src="/assets/images/medium/c840063b6b2d2516.png" alt="Creare dashboard con Superset" /></figure>
-<figure><img src="/assets/images/medium/0910b16ea5b5f879.png" alt="Creare dashboard con Superset" /></figure>
-<figure><img src="/assets/images/medium/a2bf283c76ea7dde.png" alt="Creare dashboard con Superset" /></figure>
-<figure><img src="/assets/images/medium/6ade324ef53c0587.png" alt="Creare dashboard con Superset" /></figure>
-<figure><img src="/assets/images/medium/6eb5ddddc077f9f1.png" alt="Creare dashboard con Superset" /></figure>
-<figure><img src="/assets/images/medium/88e25bd184d1da61.png" alt="Creare dashboard con Superset" /></figure>
-<figure><img src="/assets/images/medium/f51962907f95d137.png" alt="Creare dashboard con Superset" /></figure>
-<figure><img src="/assets/images/medium/8eeacd4ca9e09ba9.png" alt="Creare dashboard con Superset" /></figure>
-<figure><img src="/assets/images/medium/5e1f717953adfaab.png" alt="Creare dashboard con Superset" /></figure>
-<figure><img src="/assets/images/medium/1568e82eca4fd2ea.png" alt="Creare dashboard con Superset" /></figure>
-<figure><img src="/assets/images/medium/54c72f7d35005078.png" alt="Creare dashboard con Superset" /></figure>
-<figure><img src="/assets/images/medium/dd2c0aeff29ca3ac.png" alt="Creare dashboard con Superset" /></figure>
-<figure><img src="/assets/images/medium/8463e9cb04ee1d44.png" alt="Creare dashboard con Superset" /></figure>
-<figure><img src="/assets/images/medium/b55369bc93956624.png" alt="Creare dashboard con Superset" /></figure>
-<figure><img src="/assets/images/medium/a97ec4585a9867db.png" alt="Creare dashboard con Superset" /></figure>
-<figure><img src="/assets/images/medium/26d7d336063ec0ef.png" alt="Creare dashboard con Superset" /></figure>
-<figure><img src="/assets/images/medium/d2d909d541632891.png" alt="Creare dashboard con Superset" /></figure>
 <p><a href="https://medium.com/p/4e576fa42807">Versione originale su Medium</a></p>

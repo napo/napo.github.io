@@ -35,7 +35,7 @@ tags:
 <!-- /wp:paragraph -->
 
 <!-- wp:image {"id":108751,"sizeSlug":"full","linkDestination":"none"} -->
-<figure class="wp-block-image size-full"><img src="https://de.straba.us/wp-content/uploads/2022/12/Banner_Landing_page__1663851188117.png" alt="" class="wp-image-108751"/></figure>
+<figure class="wp-block-image size-full"><img src="/assets/images/medium/79ec5e7146f6536a.png" alt="" class="wp-image-108751"/></figure>
 <!-- /wp:image -->
 
 <!-- wp:paragraph -->
@@ -55,7 +55,7 @@ tags:
 <!-- /wp:paragraph -->
 
 <!-- wp:image {"id":108752,"sizeSlug":"full","linkDestination":"none"} -->
-<figure class="wp-block-image size-full"><img src="https://de.straba.us/wp-content/uploads/2022/12/bicistreessate.jpg" alt="" class="wp-image-108752"/><figcaption class="wp-element-caption">Created with GIMP</figcaption></figure>
+<figure class="wp-block-image size-full"><img src="/assets/images/medium/1a7d9328cab6f821.jpg" alt="" class="wp-image-108752"/><figcaption class="wp-element-caption">Created with GIMP</figcaption></figure>
 <!-- /wp:image -->
 
 <!-- wp:paragraph -->
@@ -67,7 +67,7 @@ tags:
 <!-- /wp:paragraph -->
 
 <!-- wp:image {"align":"left","id":108750,"sizeSlug":"full","linkDestination":"none"} -->
-<figure class="wp-block-image alignleft size-full"><img src="https://de.straba.us/wp-content/uploads/2022/12/Questions.png" alt="" class="wp-image-108750"/></figure>
+<figure class="wp-block-image alignleft size-full"><img src="/assets/images/medium/0b4079805f2af131.png" alt="" class="wp-image-108750"/></figure>
 <!-- /wp:image -->
 
 <!-- wp:paragraph -->
@@ -90,7 +90,4 @@ tags:
 <p>PS:&nbsp;<br>un grazie speciale a <a href="https://www.linkedin.com/in/riccardo-nanni-phd-181ba4136/" rel="noreferrer noopener" target="_blank">Riccardo Nanni</a> per tutto il supporto nell'organizzare al meglio i contenuti inviati per la challenge</p>
 <!-- /wp:paragraph -->
 
-<figure><img src="/assets/images/medium/79ec5e7146f6536a.png" alt="Il motivo per cui siamo finalisti alla challenge OSS4SDG delle Nazioni Unite e Commissione Europea" /></figure>
-<figure><img src="/assets/images/medium/1a7d9328cab6f821.jpg" alt="Il motivo per cui siamo finalisti alla challenge OSS4SDG delle Nazioni Unite e Commissione Europea" /></figure>
-<figure><img src="/assets/images/medium/0b4079805f2af131.png" alt="Il motivo per cui siamo finalisti alla challenge OSS4SDG delle Nazioni Unite e Commissione Europea" /></figure>
 <p><a href="https://medium.com/p/20c312518fec">Versione originale su Medium</a></p>

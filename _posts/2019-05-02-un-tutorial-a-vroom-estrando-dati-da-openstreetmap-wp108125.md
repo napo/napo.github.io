@@ -30,7 +30,7 @@ tags:
 <!-- /wp:paragraph -->
 
 <!-- wp:image {"id":108131,"align":"right"} -->
-<div class="wp-block-image"><figure class="alignright"><img src="http://de.straba.us/wp-content/uploads/2019/05/Selection_999351.png" alt="" class="wp-image-108131"/></figure></div>
+<div class="wp-block-image"><figure class="alignright"><img src="/assets/images/medium/000972b58635a4c6.png" alt="" class="wp-image-108131"/></figure></div>
 <!-- /wp:image -->
 
 <!-- wp:paragraph -->
@@ -62,7 +62,7 @@ tags:
 <!-- /wp:paragraph -->
 
 <!-- wp:image {"id":108127} -->
-<figure class="wp-block-image"><img src="http://de.straba.us/wp-content/uploads/2019/05/Selection_999347-1024x686.png" alt="" class="wp-image-108127"/></figure>
+<figure class="wp-block-image"><img src="/assets/images/medium/effca25d4f2aeb18.png" alt="" class="wp-image-108127"/></figure>
 <!-- /wp:image -->
 
 <!-- wp:paragraph -->
@@ -86,7 +86,7 @@ tags:
 <!-- /wp:enlighter/codeblock -->
 
 <!-- wp:image {"id":108147} -->
-<figure class="wp-block-image"><img src="http://de.straba.us/wp-content/uploads/2019/05/Selection_999348-1.png" alt="" class="wp-image-108147"/></figure>
+<figure class="wp-block-image"><img src="/assets/images/medium/841363ef65f84430.png" alt="" class="wp-image-108147"/></figure>
 <!-- /wp:image -->
 
 <!-- wp:paragraph -->
@@ -94,7 +94,7 @@ tags:
 <!-- /wp:paragraph -->
 
 <!-- wp:image {"id":108129} -->
-<figure class="wp-block-image"><img src="http://de.straba.us/wp-content/uploads/2019/05/Selection_999349.png" alt="" class="wp-image-108129"/></figure>
+<figure class="wp-block-image"><img src="/assets/images/medium/1be81e641fff1eda.png" alt="" class="wp-image-108129"/></figure>
 <!-- /wp:image -->
 
 <!-- wp:paragraph -->
@@ -102,7 +102,7 @@ tags:
 <!-- /wp:paragraph -->
 
 <!-- wp:image {"id":108130} -->
-<figure class="wp-block-image"><img src="http://de.straba.us/wp-content/uploads/2019/05/Selection_999350.png" alt="" class="wp-image-108130"/></figure>
+<figure class="wp-block-image"><img src="/assets/images/medium/f687397c0f96966b.png" alt="" class="wp-image-108130"/></figure>
 <!-- /wp:image -->
 
 <!-- wp:heading {"level":3} -->
@@ -114,7 +114,7 @@ tags:
 <!-- /wp:paragraph -->
 
 <!-- wp:image {"id":108132} -->
-<figure class="wp-block-image"><img src="http://de.straba.us/wp-content/uploads/2019/05/Selection_999352-1024x754.png" alt="" class="wp-image-108132"/></figure>
+<figure class="wp-block-image"><img src="/assets/images/medium/4b5c8295c7ba8509.png" alt="" class="wp-image-108132"/></figure>
 <!-- /wp:image -->
 
 <!-- wp:image {"id":108135,"align":"right"} -->
@@ -126,7 +126,7 @@ tags:
 <!-- /wp:paragraph -->
 
 <!-- wp:image {"id":108133} -->
-<figure class="wp-block-image"><img src="http://de.straba.us/wp-content/uploads/2019/05/Selection_999353-1024x758.png" alt="" class="wp-image-108133"/></figure>
+<figure class="wp-block-image"><img src="/assets/images/medium/7a094c9052b8041b.png" alt="" class="wp-image-108133"/></figure>
 <!-- /wp:image -->
 
 <!-- wp:paragraph -->
@@ -134,7 +134,7 @@ tags:
 <!-- /wp:paragraph -->
 
 <!-- wp:image {"id":108136} -->
-<figure class="wp-block-image"><img src="http://de.straba.us/wp-content/uploads/2019/05/Selection_999354.png" alt="" class="wp-image-108136"/></figure>
+<figure class="wp-block-image"><img src="/assets/images/medium/69cf4b10c6dfde70.png" alt="" class="wp-image-108136"/></figure>
 <!-- /wp:image -->
 
 <!-- wp:paragraph -->
@@ -142,20 +142,11 @@ tags:
 <!-- /wp:paragraph -->
 
 <!-- wp:image {"id":108137} -->
-<figure class="wp-block-image"><img src="http://de.straba.us/wp-content/uploads/2019/05/Selection_999356-1024x757.png" alt="" class="wp-image-108137"/></figure>
+<figure class="wp-block-image"><img src="/assets/images/medium/4671848b3fbb29c9.png" alt="" class="wp-image-108137"/></figure>
 <!-- /wp:image -->
 
 <!-- wp:paragraph -->
 <p>Nel caso di Andrea, lui ha deciso di eliminare quelle del centro storico perché le aveva già visitate a piedi.<br><br>Poi però mi ha chiesto di scrivere questo tutorial perchè vuole rifare la stessa esperienza in altre città :)<br><br>Di mio ho anche fatto presente che deve anche ringraziare la comunità di OpenStreetMap per tenere aggiornati i dati delle pasticcerie e che, nel suo viaggiare, può sempre continuare a contribuire al progetto :)<br></p>
 <!-- /wp:paragraph -->
 
-<figure><img src="/assets/images/medium/000972b58635a4c6.png" alt="un tutorial a Vroom estraendo dati da OpenStreetMap" /></figure>
-<figure><img src="/assets/images/medium/effca25d4f2aeb18.png" alt="un tutorial a Vroom estraendo dati da OpenStreetMap" /></figure>
-<figure><img src="/assets/images/medium/841363ef65f84430.png" alt="un tutorial a Vroom estraendo dati da OpenStreetMap" /></figure>
-<figure><img src="/assets/images/medium/1be81e641fff1eda.png" alt="un tutorial a Vroom estraendo dati da OpenStreetMap" /></figure>
-<figure><img src="/assets/images/medium/f687397c0f96966b.png" alt="un tutorial a Vroom estraendo dati da OpenStreetMap" /></figure>
-<figure><img src="/assets/images/medium/4b5c8295c7ba8509.png" alt="un tutorial a Vroom estraendo dati da OpenStreetMap" /></figure>
-<figure><img src="/assets/images/medium/7a094c9052b8041b.png" alt="un tutorial a Vroom estraendo dati da OpenStreetMap" /></figure>
-<figure><img src="/assets/images/medium/69cf4b10c6dfde70.png" alt="un tutorial a Vroom estraendo dati da OpenStreetMap" /></figure>
-<figure><img src="/assets/images/medium/4671848b3fbb29c9.png" alt="un tutorial a Vroom estraendo dati da OpenStreetMap" /></figure>
 <p><a href="https://medium.com/p/d26db202d551">Versione originale su Medium</a></p>
