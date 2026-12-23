@@ -8,6 +8,7 @@ translation_of: "/dal-piccolo-all-enorme-l-amore-e-l-attenzione-che-trasformano-
 ai_translated: true
 original_url: "https://medium.com/p/c3ae557a0501"
 render_with_liquid: false
+image: "/assets/images/medium/d08a84b73b024438.jpeg"
 ---
 
 

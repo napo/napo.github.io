@@ -8,6 +8,7 @@ translation_of: "/dallo-zainetto-di-davide-mazzanti-a-matchup-larte-degli-incast
 ai_translated: true
 original_url: "https://napo.medium.com/dallo-zainetto-di-davide-mazzanti-a-matchup-larte-degli-incastri-nella-pallavolo-bb2e64b27716"
 render_with_liquid: false
+image: "/assets/images/medium/350853680b53e89a.jpeg"
 ---
 
 *Two hexagons, six rotations and one question: who do I want in front of me at the net?*

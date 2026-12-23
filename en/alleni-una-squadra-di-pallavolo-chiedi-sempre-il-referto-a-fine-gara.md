@@ -8,6 +8,7 @@ translation_of: "/alleni-una-squadra-di-pallavolo-chiedi-sempre-il-referto-a-fin
 ai_translated: true
 original_url: "https://medium.com/p/65a19a04659d"
 render_with_liquid: false
+image: "/assets/images/medium/dd5a511cff9f0e7d.png"
 ---
 
 

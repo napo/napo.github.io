@@ -8,6 +8,7 @@ translation_of: "/da-index-html-a-index-exe-la-magia-di-pyinstaller-e-github-act
 ai_translated: true
 original_url: "https://medium.com/p/d4f92f168475"
 render_with_liquid: false
+image: "/assets/images/medium/8a282d5d909ff382.png"
 ---
 
 

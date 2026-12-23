@@ -1,0 +1,14 @@
+---
+layout: post
+lang: en
+title: "Andrea, we are heading down different tracks."
+date: "2017-08-01 12:00:00"
+permalink: "/en/andrea-stiamo-andando-su-binari-diversi/"
+translation_of: "/andrea-stiamo-andando-su-binari-diversi/"
+ai_translated: true
+original_url: "https://medium.com/p/80bb286f4e73"
+render_with_liquid: false
+---
+
+
+<section name="f0f7" class="section section--body section--first section--last"><div class="section-divider"><hr class="section-divider"></div><div class="section-content"><div class="section-inner sectionLayout--insetColumn"><p name="b57d" id="b57d" class="graf graf--p graf--leading">Andrea, we are heading down different tracks.<br>Let me restate once more what matters to me, based on the primary sources: the text of CC0 and copyright law.<br>CC0 is a waiver of rights, and therefore not really a licence. So much so that if you go to <a href="https://creativecommons.org/choose/" data-href="https://creativecommons.org/choose/" class="markup--anchor markup--p-anchor" rel="noopener" target="_blank">https://creativecommons.org/choose/</a> where you select the type of licence, the public domain option is defined in a button of its own ("<a href="https://creativecommons.org/publicdomain/" data-href="https://creativecommons.org/publicdomain/" class="markup--anchor markup--p-anchor" rel="noopener" target="_blank"><em class="markup--em markup--p-em">Want public domain instead</em>?</a>") from which, following the path to obtain a CC0, you get the term "<a href="https://creativecommons.org/choose/zero/waiver" data-href="https://creativecommons.org/choose/zero/waiver" class="markup--anchor markup--p-anchor" rel="noopener" target="_blank"><em class="markup--em markup--p-em">CC0 Waiver</em></a>".<br>The result you get leads to a declaration (plus a series of other documents) in which the author of the work declares that they waive any right to the extent permitted by copyright law.<br>In the Italian case, the only rights an author cannot waive are moral rights (= authorship of the work).<br>These are the clarifications I care about underlining.</p><p name="fde5" id="fde5" class="graf graf--p graf-after--p">The considerations I was then making about attribution were side points (since in fact, some argue, given the moral rights issue, CC0 is in effect a "weak" CC-BY).</p><p name="28d9" id="28d9" class="graf graf--p graf-after--p">These are certainly complex topics that cannot be settled this way.<br>But given that Creative Commons itself treats the CCZero case as a case apart, I think it is important to point this out.</p><p name="fe4f" id="fe4f" class="graf graf--p graf-after--p graf--trailing">I am sorry, though, that you took my considerations as mere clarifications.<br>I will stop here, simply restating the concept of the CC0 waiver and its legal limits, without adding anything else.</p></div></div></section>
