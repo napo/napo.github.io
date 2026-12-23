@@ -22,6 +22,8 @@ description: "A space where napo writes about maps, data, sport, free software, 
     fetchpriority="high">
 </section>
 
+{% include home-map.html %}
+
 <section id="articles" class="archive-section" aria-labelledby="articles-title">
   <div class="section-heading">
     <div>

@@ -21,6 +21,8 @@ description: "Uno spazio dove napo racconta di mappe, dati, sport, software libe
     fetchpriority="high">
 </section>
 
+{% include home-map.html %}
+
 <section id="articoli" class="archive-section" aria-labelledby="articles-title">
   <div class="section-heading">
     <div>

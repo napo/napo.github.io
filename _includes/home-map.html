@@ -1,0 +1,16 @@
+<link href="https://unpkg.com/maplibre-gl@4.7.1/dist/maplibre-gl.css" rel="stylesheet">
+<div id="home-map" class="home-map" role="img" aria-label="{% if page.lang == 'en' %}Map of Trento and Trentino, Maptoolkit Hiking style{% else %}Mappa di Trento e del Trentino, stile Hiking di Maptoolkit{% endif %}"></div>
+<script src="https://unpkg.com/maplibre-gl@4.7.1/dist/maplibre-gl.js"></script>
+<script>
+  (function () {
+    var map = new maplibregl.Map({
+      container: 'home-map',
+      style: 'https://styles.maptoolkit.org/hiking.json',
+      center: [11.25, 46.07],
+      zoom: 9.2,
+      attributionControl: { compact: true }
+    });
+    map.addControl(new maplibregl.NavigationControl({ showCompass: false }), 'top-right');
+    map.scrollZoom.disable();
+  })();
+</script>
