@@ -22,7 +22,7 @@ Il blog post <a href="http://creativecommons.org/weblog/entry/26283">http://crea
 
 e con questa introduzione
 
-<em>You may have heard that data is huge — changing the way science is done, enabling new kinds of consumer and business applications, furthering citizen involvement and government transparency, spawning a new class of software for processing big data and new interdisciplinary class of “data scientists” to help utilize all this data — not to mention metadata (data about data), linked data and the semantic web — there’s a whole lot of data, there’s more every day, and it’s potentially extremely valuable.</em>
+<em>You may have heard that data is huge - changing the way science is done, enabling new kinds of consumer and business applications, furthering citizen involvement and government transparency, spawning a new class of software for processing big data and new interdisciplinary class of “data scientists” to help utilize all this data - not to mention metadata (data about data), linked data and the semantic web - there’s a whole lot of data, there’s more every day, and it’s potentially extremely valuable.</em>
 
 il tema così si sposta sull'importanza di avere licenze per i dati (caldeggiando però l'uso della licenza <a href="http://creativecommons.org/choose/zero/?lang=it">CC0</a> - la public domain - quantomeno per i dati scientifici) e, dei limiti che, attualmente le licenze Creative Commons hanno sul tema.
 
@@ -30,7 +30,7 @@ Il 2011 sarà quindi un anno di impegno, da parte di CC, per arrivare alla versi
 
 Che le CC (ad esclusione della CC0) non siano strumenti utili per i dati è descritto nello stesso articolo
 
-<em>"(2) However, where CC0 is not desired for whatever reason (business requirements, community wishes, institutional policy…) CC licenses can and should be used for data and databases, right now (as they have been for 8 years) — <strong>with the important caveat that CC 3.0 license conditions do not extend to “protect” a database that is otherwise uncopyrightable</strong>."</em>
+<em>"(2) However, where CC0 is not desired for whatever reason (business requirements, community wishes, institutional policy…) CC licenses can and should be used for data and databases, right now (as they have been for 8 years) - <strong>with the important caveat that CC 3.0 license conditions do not extend to “protect” a database that is otherwise uncopyrightable</strong>."</em>
 
 Questa nuova idea di Creative Commons ha interessato anche il gruppo di lavoro sulle licenze della OpenStreetMap Foundation che ha subito preso contatti.
 

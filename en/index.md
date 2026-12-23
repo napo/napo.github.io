@@ -1,6 +1,6 @@
 ---
 layout: default
-title: Napo — maps, data and ideas
+title: Napo - maps, data and ideas
 permalink: /en/
 lang: en
 description: "A space where napo writes about maps, data, sport, free software, ideas and a little something personal."

@@ -1,6 +1,6 @@
 ---
 layout: default
-title: Napo — mappe, dati e idee
+title: Napo - mappe, dati e idee
 lang: it
 description: "Uno spazio dove napo racconta di mappe, dati, sport, software libero, idee e qualcosa di personale."
 ---

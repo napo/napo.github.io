@@ -20,7 +20,7 @@ Il 17 luglio 2012, il blog Smart Innovation di ForumPA, riportava l'articolo <em
 <figure class="wp-caption"><a href="/assets/images/wordpress/2012/08/barrieres_for_implementation_of_ogd.png"><img class="size-full wp-image-1853" title="barrieres_for_implementation_of_ogd" src="/assets/images/wordpress/2012/08/barrieres_for_implementation_of_ogd.png" alt="barrieres for implementation of ogd in Austria" width="1024" height="577" /></a> <a href="http://www.slideshare.net/napo/open-government-data-some-hints-about-italy/32">http://www.slideshare.net/napo/open-government-data-some-hints-about-italy/32</a></figure>
 
 qualche approfondimento in inglese qui <a href="http://www.opendata.cz/en/node/37">http://www.opendata.cz/en/node/37</a>
-in particolare: Daniel Medimorec — <a href="http://opendata.cz/files/events/2012-02-28/OpenData_Prague_BKA_20120228.pdf">Open Government — Open Data: Perspective of the Austrian federal level</a>
+in particolare: Daniel Medimorec - <a href="http://opendata.cz/files/events/2012-02-28/OpenData_Prague_BKA_20120228.pdf">Open Government - Open Data: Perspective of the Austrian federal level</a>
 
 <figure class="wp-caption"><a href="/assets/images/wordpress/2012/08/cronologia_rilascio_ogd_vienna.jpg"><img class=" wp-image-1618 " title="cronologia rilascio ogd vienna" src="/assets/images/wordpress/2012/08/cronologia_rilascio_ogd_vienna-300x219.jpg" alt="" width="210" height="153" /></a> <a href="http://www.slideshare.net/SFScon/open-data-strategie-der-stadt-wien"><br />Open Data Strategie der Stadt Wien</a> - Wolfgang Jörg Magistrat der Stadt Wien durante SFCon 2011 a Bolzano</figure>
 
