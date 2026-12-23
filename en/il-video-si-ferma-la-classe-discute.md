@@ -8,6 +8,8 @@ translation_of: "/il-video-si-ferma-la-classe-discute/"
 ai_translated: true
 original_url: "https://napo.medium.com/il-video-si-ferma-la-classe-discute-fdd2c50b424b"
 render_with_liquid: false
+tags: [scuola, education, quiz]
+image: "/assets/images/qurioso/editor.jpeg"
 ---
 
 **How a question during a course for teachers became Qurioso: quizzes with videos and questions, without the cloud, without accounts, without students' data floating around.**

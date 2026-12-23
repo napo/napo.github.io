@@ -8,6 +8,7 @@ translation_of: "/esplorare-ecostress-scaricare-e-organizzare-i-dati-termici-del
 ai_translated: true
 original_url: "https://de.straba.us/esplorare-ecostress-scaricare-e-organizzare-i-dati-termici-della-terra-offerti-da-nasa/"
 render_with_liquid: false
+image: "https://de.straba.us/wp-content/uploads/2023/07/ECOSTRESS_L2_LSTE_28491_008_20230716T002924_0601_02.1.jpg"
 ---
 
 <figure class="featured-image"><img src="https://de.straba.us/wp-content/uploads/2023/07/ECOSTRESS_L2_LSTE_28491_008_20230716T002924_0601_02.1.jpg" alt="Exploring ECOSTRESS: downloading and organizing Earth's thermal data offered by NASA" /></figure>

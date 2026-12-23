@@ -8,6 +8,7 @@ translation_of: "/il-motivo-per-cui-siamo-finalisti-alla-challenge-oss4sdg-delle
 ai_translated: true
 original_url: "https://de.straba.us/il-motivo-per-cui-siamo-finalisti-alla-challenge-oss4sdg-delle-nazioni-unite-e-commissione-europea/"
 render_with_liquid: false
+image: "https://de.straba.us/wp-content/uploads/2022/12/Clusters.png"
 ---
 
 <figure class="featured-image"><img src="https://de.straba.us/wp-content/uploads/2022/12/Clusters.png" alt="The reason we are finalists in the OSS4SDG challenge of the United Nations and the European Commission" /></figure>

@@ -8,6 +8,7 @@ translation_of: "/esplosione-di-dati-geografici-analisi-del-primo-rilascio-di-ov
 ai_translated: true
 original_url: "https://de.straba.us/esplosione-di-dati-geografici-analisi-del-primo-rilascio-di-overturemaps-foundation-in-italia/"
 render_with_liquid: false
+image: "/assets/images/medium/9079063643eeea3b.png"
 ---
 
 <!-- wp:heading -->

@@ -1,0 +1,45 @@
+---
+layout: post
+lang: en
+title: "Your presence on Facebook is worth 7 cents an hour. Welcome to the age of the digital sharecropper"
+date: "2014-09-05 15:19:42"
+permalink: "/en/la-tua-presenza-su-facebook-vale-7-centesimi-lora-benvenuti-nellepoca-del-mezzadro-digitale/"
+translation_of: "/la-tua-presenza-su-facebook-vale-7-centesimi-lora-benvenuti-nellepoca-del-mezzadro-digitale/"
+ai_translated: true
+original_url: "https://de.straba.us/la-tua-presenza-su-facebook-vale-7-centesimi-lora-benvenuti-nellepoca-del-mezzadro-digitale/"
+render_with_liquid: false
+image: "http://www.chefuturo.it/wp-content/uploads/2014/08/aprilzero_home.png"
+---
+
+&#8220;Inventor by day, superhero by night&#8221; this is the phrase with which Anand Sharma, aka AprilZero, introduces himself on his <a href="https://www.facebook.com/aprilzero/about?section=bio">facebook</a> page (to which is then added his list of heroes made up of: Tony Stark, Don Draper&amp;Valentino Rossi). A boy born in Los Angeles who became a <a href="https://www.linkedin.com/in/aprilzero">successful designer</a> currently <a href="http://aprilzero.com/about/">living in San Francisco where he creates internet companies</a>. All this information can be found on the project <a href="http://aprilzero.com">aprilzero.com</a> to which he has dedicated his energies as a &#8220;superhero&#8221; in recent months. In itself it is his personal site where you can find a lot of information about his state of health, about what he got up to during the day, where he has been etc&#8230; etc&#8230;<br />
+<a href="http://www.chefuturo.it/wp-content/uploads/2014/08/aprilzero_home.png"><img class="wp-image-36948 alignnone" alt="aprilzero_home" src="http://www.chefuturo.it/wp-content/uploads/2014/08/aprilzero_home.png" width="500" height="422" /></a>
+
+<h2>How Aprilzero works</h2>
+
+All information that is collected automatically through the use of various applications (mainly from a smartphone): through cardio he collects information on his heart rate, runkeeper keeps track of the times he goes running, moves his movements on foot and by various means of transport, istagram his shots, foursquare the places he has visited, and being then also a programmer all the times he interacted with github to keep the code updated, through then another series of devices that interface with iphone, he also keeps track of his fat percentage, his blood pressure and more.
+
+<a href="http://www.chefuturo.it/wp-content/uploads/2014/08/aprilzero_timeline.png"><img class="wp-image-36947 alignnone" alt="aprilzero_timeline" src="http://www.chefuturo.it/wp-content/uploads/2014/08/aprilzero_timeline.png" width="500" height="422" /></a>
+
+Everything is presented in an application with more than attractive graphics where, in the <a href="http://aprilzero.com/sport/">sport</a>, <a href="http://aprilzero.com/explorer/">explorer</a> and <a href="http://aprilzero.com/journal/">journal</a>) sections you have his state of health (with graphs of the trend over the last week), the track of the last route he ran, the number of miles done on foot or running or climbing walls and more.
+
+The <a href="http://aprilzero.com/explorer/">explorer</a> and <a href="http://aprilzero.com/journal/">journal</a> sections instead show a timeline of the things he did day by day, the places he visited (and he travels a lot), the food he ate, the times he stayed working in front of the computer and much more. What strikes you is, without a shadow of a doubt, the graphic aspect with which everything is presented and the simplicity with which it is possible to investigate the data, in particular the <a href="http://aprilzero.com/explorer/august-2014/">hexagonal grid</a> from which you access the various places he visited (via istagram or foursquare).<br />
+<a href="http://www.chefuturo.it/wp-content/uploads/2014/08/aprilzero_august.png"><img class=" wp-image-36950 alignnone" alt="aprilzero_august" src="http://www.chefuturo.it/wp-content/uploads/2014/08/aprilzero_august.png" width="523" height="440" /></a>
+
+The behind the scenes of this work is then told in the <a href="http://aprilzero.com/journal/" target="_blank">journal</a> section (in turn accompanied by instagram shots) through the posts &#8220;The Making of Aprilzero&#8221; <a href="http://aprilzero.com/journal/making-of-aprilzero/" target="_blank">part 1</a> and <a href="http://aprilzero.com/journal/making-of-aprilzero-part-2/" target="_blank">part 2</a>&#8220;. A more than recommended read from which you can learn: motivations, applications and ideas the project was inspired by, and the list of technologies used, many of which open source and cutting-edge.
+
+The quality of the product has attracted the interest of many people in the world, to the point that Sharma has begun to reason about the project <a href="http://gyrosco.pe/">Gyroscope</a> where anyone, once registered, will be able to connect their data and have their &#8220;aprilzero.com&#8221;.
+
+Many are also the reflections born around this result. Some notes concern privacy, others the way of presenting data, others instead the possibilities that now open up now that data that were previously difficult to retrieve suddenly become easy and quickly assemblable.
+
+<h2>The value of our data</h2>
+
+The fact that our data, on its own, has value is not at all new and that companies have always tried to ask us for it likewise. I believe each of us has had a moment when they were invited by some shopkeeper to fill in a postcard to take part in some lottery. These lotteries put up (and still put up) big prizes also of not inconsiderable values such as sports cars. The price? Filling in a form with some personal data and some small extras. All in all something that costs us little but certainly not the company which to collect that data made a not inconsiderable investment: buying the car, printing the postcards, taking charge of sending them, transferring the data from paper to digital to analyse them. Professor <a href="http://felix.openflows.com/node/4">Felix Stalder</a> <a href="https://www.mail-archive.com/nettime-l@mail.kein.org/msg02721.html">made a simple calculation</a> to get an idea of how much the data of Facebook users is worth starting from the company's balance sheet and dividing it by the number of users. Stefano Quintarelli took it up and revisited it in the blog post <a href="http://blog.quintarelli.it/2014/08/quanto-rendono-a-facebook-i-dati-degli-utenti-un-pensierino-per-le-telco.html">&#8220;how much Facebook users yield&#8221;</a> in order to identify how much profit an hour of a user's visit yields.
+
+<h2>The digital sharecropper</h2>
+
+The calculation thus became: 790,000,000 million / 1,320,000,000 users / 60.833 (hours/quarter) = 0.0984 USDcent/hour, therefore 7 euro cents an hour, 1.5 euro a month, 4.5 euro a quarter. Are we facing a revolution? Something different from the past? The sociologist <a href="http://www.ted.com/speakers/clay_shirky">Clay Shirky</a>, in the book <a href="http://www.amazon.it/Surplus-cognitivo-Creativit%C3%A0-generosit%C3%A0-digitale/dp/8875781680">Cognitive surplus. Creativity and generosity in the digital age</a> introduces a very interesting metaphor, that of the <strong>digital sharecropper.</strong> The concept refers precisely to sharecropping where the landowner offered the sharecropper his resource (= the land) thus allowing him to make it bear fruit and then dividing the gain. A &#8220;win-win&#8221; situation where, creating a sort of symbiosis, both actors obtain the result they want.
+
+<strong>The digital sharecropper</strong> is nothing other than the user of an online application (Twitter, Facebook, Youtube &#8230; and, who knows, also Gyroscope once Anand Sharma has implemented his business model). The user is the digital sharecropper, the online service the owner of the land. One needs the other to cover their needs, a &#8220;win-win&#8221; situation is created, but perhaps better to write &#8220;WIN-win&#8221; since, in any case, whoever had the idea of creating the platform is always the one who manages to earn considerably more. It may be that one day this will change (sharecropping has also been seen as an important moment in the <a href="https://it.wikipedia.org/wiki/Mezzadria#Storia">transition from traditional agriculture to contemporary agriculture</a>), I believe however that for this to happen it is important to offer tools (open data, free software, interoperability, reuse and sustainability are the key words) and stimulate creativity and competition. We, digital sharecroppers, will learn more and more the value of our personal data, we will learn to understand which and when they are needed. Exactly like when we go to vote: that data that the voter generates, on its own may appear as something that counts for little or nothing, but together with that of others who think the same way, it becomes ever more important and can contribute to creating important changes.
+
+Trento, 4 September 2014<br />
+Maurizio Napolitano

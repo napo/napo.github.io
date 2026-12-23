@@ -1,0 +1,38 @@
+---
+layout: post
+lang: en
+title: "#GrazieRita: My letter to Rita Levi Montalcini on knowledge in the open society"
+date: "2013-04-22 13:00:40"
+permalink: "/en/grazierita-la-mia-lettera-a-rita-levi-montalcini-sulla-conoscenza-nella-societa-aperta/"
+translation_of: "/grazierita-la-mia-lettera-a-rita-levi-montalcini-sulla-conoscenza-nella-societa-aperta/"
+ai_translated: true
+original_url: "https://de.straba.us/grazierita-la-mia-lettera-a-rita-levi-montalcini-sulla-conoscenza-nella-societa-aperta/"
+render_with_liquid: false
+image: "/assets/images/wordpress/2013/04/m2.png"
+---
+
+<p><img alt="" src="/assets/images/wordpress/2013/04/m2.png" width="300" height="241"></p>
+<p>Hi Rita, almost 4 months have passed since you left us. You lived for more than<br>
+a century, and, if you were still with us, tomorrow you would have reached the age of 104. Four years ago the whole city had celebrated your 100th birthday with you; this time, the organisation of <a href="http://www.worldwiderome.it/">World Wide Rome</a> has rightly decided to celebrate you again.</p>
+<p>The event has an important name: <a href="http://openscience.worldwiderome.it/openscience/">Open Science</a>,&nbsp; open science and, quoting the website, the intention is to <em>[...] celebrate open, public and collective science, the science that - through the web - is changing the world by making research results available to the whole scientific community and speeding up its progress. [...]</em><br>
+There will be very many people who are making their contribution in this direction; you will then be at the centre, recounted through the living memory of those who knew you and of those who are carrying your research forward.<br>
+I am among the speakers and I do not hide that I am excited about this, for all the esteem and admiration I have for you.<br>
+I too work in the world of research but I will hardly achieve results as great and important as yours; I nevertheless have my own space, which I approach with a great deal of enthusiasm and which gives me the right energy to carry on.<br>
+I study the processes of creating and collecting knowledge in projects such as <a href="https://it.wikipedia.org/wiki/Pagina_principale">Wikipedia</a>, <a href="http://www.openstreetmap.org/">OpenStreetMap</a> and Open Source: they are all projects of very active communities that have in their DNA the motto <em>&ldquo;release early, release often&rdquo; </em>(release early, release right away). Coming into contact with them, you enter the cyclone and fall in love with their goals; you become a spokesperson for the foundations that pursue them (in my case the <a href="http://www.okfn.org/">Open Knowledge Foundation</a>), spreading, often with a fighting spirit, the concept of digital commons.</p>
+<p>At this event in your memory I will be the one who has to break the ice. The title of my talk is &ldquo;Knowledge in the open society&rdquo;. I will talk about the importance of sharing knowledge in history, and about how the tools created to protect talented people, but at the same time to encourage the growth of society, in some cases resemble obstacles.</p>
+<p>I would very much like to talk it over with you, to see how you were able to witness these changes first-hand.<br><img alt="" src="/assets/images/wordpress/2013/04/GodfreyKneller-IsaacNewton-1689.jpg" width="244" height="335">When I tackle this topic, with a new audience, I start from the phrase</p>
+<blockquote><p>&ldquo;If I have seen further, it is by standing on the shoulders of giants&rdquo;</p></blockquote>
+<p>made famous by Isaac Newton. Google itself decided to revisit it for <a href="http://scholar.google.it/">Scholar</a>, the search engine for academic articles (&ldquo;<em>Stand on the shoulders of giants</em>&ldquo;).<br>
+We are living through an important moment in the history of humankind; we are in the midst of what is the ICT revolution, where all the &ldquo;scarcity&rdquo; of resources for the production of knowledge (= the costs) has undergone a sudden acceleration, bringing us into an abundance of tools that convey knowledge. The transformation from analogue to digital of any type of knowledge (books, music, images, video, data &hellip;) happens precisely thanks to software, thanks to the transformation into bits, into digital form, which is enriched by a characteristic that was previously impossible in history: <strong>everything can be cloned endlessly, but not only that, it can also be reused and modified to improve it.</strong> A true magic, which overcomes obstacles that previously seemed insurmountable.<br>
+I would so much have liked to be near you, Rita, when you saw the first laundry done by a washing machine, or the first results of your research being calculated quickly thanks to a computer.<br><img alt="" src="/assets/images/wordpress/2013/04/Portrait_-_Denmark_DTU_2007-3-31.jpg" width="214" height="224">As you well know, to find a compromise between protecting talented people who are able to improve our world, and making sure that what is produced by their genius and creativity can be shared by anyone, tools were introduced through which, for a period of time, the talented person benefits from what they have created, until then leaving it in the public domain.<br>
+These mechanisms are still valid and appreciable but, every now and then, they are somewhat distorted from their purpose, or they clash with the speed of our digital era.<br>
+It is no coincidence that the first people to notice this were computer scientists, and in particular Richard Stallman. At the time a researcher at MIT who, annoyed by the impossibility of being able to use the printer he had bought, because the specifications through which to adapt his own software to that printer were not<br>
+public, decided to abandon that career and begin creating free software thanks to which everyone could benefit from it, study it, modify it, adapt it to their own needs, with the constraint, however, that it would continue to be a common good.</p>
+<p>In fact this overturned the concept of copyright into copyleft (= allowing copying and modification, but obliging people to keep the product as a common good).<br>
+A story from 30 years ago, which nevertheless taught many people and which, slowly, contaminated all the knowledge that became digital, and more and more movements were born that also speak of data and content and which, if then applied to the world of science, become even more important and ask that access to scientific publications too be a shared object.<br>
+Even more so then when it is a public body that finances the research.<br>
+You, Rita, know much better than I do, and you would certainly have had very many stories to tell about how much the concept of sharing is called into question by many researchers, about when people try to convey materials as little as possible in order to maintain an elite position.<br><strong>The whole open knowledge movement, instead, revolves around two concepts: awareness and reuse.</strong><br>
+There is still a lot to do; I am certain, however, that this event in your memory will be one more small step, not only as an occasion to recall the importance of these concepts, but also to increase this awareness and responsibility, which is the keystone for preparing our society in this digital era.<br><a href="https://twitter.com/search?q=%23GrazieRita">#GrazieRita</a></p>
+<p>Rome, 21 April 2013</p>
+<p><em>MAURIZIO NAPOLITANO </em></p>
+<p class="wpematico_credit"><small>Powered by <a href="http://www.wpematico.com" target="_blank">WPeMatico</a></small></p>

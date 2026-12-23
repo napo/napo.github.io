@@ -8,6 +8,7 @@ translation_of: "/l-ingrediente-invisibile-cosa-insegna-davvero-una-scuola-profe
 ai_translated: true
 original_url: "https://medium.com/p/28ac5d86c88f"
 render_with_liquid: false
+image: "/assets/images/medium/9b2c5af40ebb29c8.jpeg"
 ---
 
 
