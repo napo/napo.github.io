@@ -183,7 +183,7 @@ body {
 .sidebar h2,
 .tag-archive h1,
 .tag-archive h2 {
-  font-family: "Fraunces", Georgia, serif;
+  font-family: "Inter", sans-serif;
   font-weight: 500;
   letter-spacing: -0.035em;
 }
@@ -341,7 +341,7 @@ body {
 
 .post-list a {
   color: var(--ink);
-  font-family: "Fraunces", Georgia, serif;
+  font-family: "Inter", sans-serif;
   font-size: 1.12rem;
   font-weight: 500;
   line-height: 1.35;
@@ -694,17 +694,24 @@ body {
 }
 
 .home-map {
-  height: 300px;
   margin: -2.5rem 0 3.5rem;
+}
+#home-map {
+  height: 340px;
   overflow: hidden;
   border: 1px solid #cfdcd4;
   border-radius: 10px;
 }
-.home-map .maplibregl-ctrl-attrib {
-  font-family: "Inter", sans-serif;
-  font-size: 10px;
+.home-map figcaption {
+  margin-top: 0.4rem;
+  color: var(--ink-soft);
+  font-size: 0.75rem;
+  text-align: right;
+}
+.home-map figcaption a {
+  color: var(--blue);
 }
 .post-content {
-  font-family: "Fraunces", Georgia, serif;
-  font-size: 1.14rem;
+  font-family: "Inter", sans-serif;
+  font-size: 1.05rem;
 }
