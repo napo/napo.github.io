@@ -8,6 +8,7 @@ translation_of: "/volleyreport-un-foglio-una-penna-e-una-foto/"
 ai_translated: true
 original_url: "https://medium.com/p/dabba755706c"
 render_with_liquid: false
+image: "/assets/images/medium/a4d2701193c34336.png"
 ---
 
 

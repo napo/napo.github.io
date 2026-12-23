@@ -8,6 +8,7 @@ translation_of: "/the-degree-came-last/"
 ai_translated: false
 original_url: "https://medium.com/p/a9e4f721d476"
 render_with_liquid: false
+image: "/assets/images/medium/4902b82faa5286c0.png"
 ---
 
 

@@ -8,6 +8,7 @@ translation_of: "/semplificare-le-mappe-del-trasporto-pubblico/"
 ai_translated: true
 original_url: "https://medium.com/p/e8c82925c7a2"
 render_with_liquid: false
+image: "/assets/images/medium/1c9d8f9bcf43c62f.jpeg"
 ---
 
 

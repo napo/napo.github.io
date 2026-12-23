@@ -8,6 +8,7 @@ translation_of: "/volleyreportxls/"
 ai_translated: true
 original_url: "https://medium.com/p/84e4a11b5350"
 render_with_liquid: false
+image: "/assets/images/medium/7f95d22e9de32aae.png"
 ---
 
 
