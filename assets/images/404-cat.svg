@@ -1,0 +1,95 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 520" role="img" aria-labelledby="title desc">
+  <title id="title">Curiosity killed the cat</title>
+  <desc id="desc">A cat peeking into a glowing open box, surrounded by question marks and paw prints.</desc>
+  <defs>
+    <linearGradient id="sky" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#1d2a4a"/>
+      <stop offset="1" stop-color="#3b4a73"/>
+    </linearGradient>
+    <radialGradient id="glow" cx="0.5" cy="0.5" r="0.5">
+      <stop offset="0" stop-color="#ffe9a8" stop-opacity="0.95"/>
+      <stop offset="0.55" stop-color="#ffd166" stop-opacity="0.45"/>
+      <stop offset="1" stop-color="#ffd166" stop-opacity="0"/>
+    </radialGradient>
+  </defs>
+
+  <rect width="800" height="520" fill="url(#sky)"/>
+
+  <!-- stars -->
+  <g fill="#f4f1de">
+    <circle cx="70" cy="60" r="3"/><circle cx="150" cy="120" r="2"/><circle cx="240" cy="50" r="2.5"/>
+    <circle cx="560" cy="70" r="3"/><circle cx="650" cy="130" r="2"/><circle cx="730" cy="55" r="2.5"/>
+    <circle cx="430" cy="45" r="2"/><circle cx="40" cy="190" r="2"/><circle cx="760" cy="200" r="2"/>
+  </g>
+
+  <!-- moon -->
+  <circle cx="688" cy="92" r="38" fill="#f4f1de"/>
+  <circle cx="672" cy="82" r="34" fill="#1d2a4a" opacity="0.18"/>
+
+  <!-- ground -->
+  <ellipse cx="400" cy="478" rx="420" ry="58" fill="#16203a"/>
+
+  <!-- glow from the box -->
+  <circle cx="520" cy="330" r="190" fill="url(#glow)"/>
+
+  <!-- open box -->
+  <g>
+    <polygon points="430,360 610,360 585,468 455,468" fill="#b07d4f"/>
+    <polygon points="430,360 610,360 585,468 455,468" fill="none" stroke="#8a5a33" stroke-width="4"/>
+    <polygon points="430,360 355,300 455,282 520,345" fill="#c98f5a" stroke="#8a5a33" stroke-width="4"/>
+    <polygon points="610,360 685,298 585,282 520,345" fill="#c98f5a" stroke="#8a5a33" stroke-width="4"/>
+    <polygon points="455,282 585,282 610,360 430,360" fill="#6e4525"/>
+    <text x="520" y="430" text-anchor="middle" font-family="Georgia, serif" font-size="44" font-weight="bold" fill="#5d3a1e">404</text>
+  </g>
+
+  <!-- question marks rising from the box -->
+  <g font-family="Georgia, serif" font-weight="bold" fill="#ffe9a8">
+    <text x="492" y="250" font-size="54">?</text>
+    <text x="548" y="205" font-size="40" opacity="0.85">?</text>
+    <text x="452" y="190" font-size="32" opacity="0.7">?</text>
+  </g>
+
+  <!-- cat peeking at the box -->
+  <g fill="#10182e">
+    <!-- tail -->
+    <path d="M205 452 q-78 6 -92 -52 q-6 -30 18 -44 q-4 44 30 62 q28 14 52 10 z"/>
+    <!-- body -->
+    <ellipse cx="268" cy="408" rx="82" ry="66"/>
+    <!-- head -->
+    <circle cx="338" cy="322" r="52"/>
+    <!-- ears -->
+    <polygon points="302,292 296,238 338,272"/>
+    <polygon points="362,276 392,232 396,290"/>
+    <!-- front leg reaching toward the box -->
+    <path d="M330 440 q62 10 96 -14 l14 22 q-44 34 -108 24 z"/>
+  </g>
+  <!-- inner ears -->
+  <g fill="#e5989b">
+    <polygon points="308,284 304,254 328,274"/>
+    <polygon points="368,274 386,248 390,282"/>
+  </g>
+  <!-- eyes fixed on the glow -->
+  <g>
+    <ellipse cx="352" cy="318" rx="9" ry="12" fill="#ffd166"/>
+    <ellipse cx="380" cy="318" rx="9" ry="12" fill="#ffd166"/>
+    <ellipse cx="355" cy="318" rx="3" ry="9" fill="#10182e"/>
+    <ellipse cx="383" cy="318" rx="3" ry="9" fill="#10182e"/>
+  </g>
+  <!-- nose and whiskers -->
+  <polygon points="364,336 374,336 369,343" fill="#e5989b"/>
+  <g stroke="#f4f1de" stroke-width="2.5" stroke-linecap="round" opacity="0.85">
+    <path d="M382 338 q34 -6 58 -18"/>
+    <path d="M382 346 q34 2 56 12"/>
+    <path d="M356 340 q-30 -8 -50 -22"/>
+  </g>
+
+  <!-- paw prints wandering off -->
+  <g fill="#f4f1de" opacity="0.55">
+    <g transform="translate(120 470) rotate(-18)"><ellipse rx="10" ry="8"/><circle cx="-13" cy="-9" r="4"/><circle cx="-4" cy="-13" r="4"/><circle cx="6" cy="-13" r="4"/><circle cx="14" cy="-8" r="4"/></g>
+    <g transform="translate(185 492) rotate(-8)"><ellipse rx="10" ry="8"/><circle cx="-13" cy="-9" r="4"/><circle cx="-4" cy="-13" r="4"/><circle cx="6" cy="-13" r="4"/><circle cx="14" cy="-8" r="4"/></g>
+    <g transform="translate(640 488) rotate(14)"><ellipse rx="10" ry="8"/><circle cx="-13" cy="-9" r="4"/><circle cx="-4" cy="-13" r="4"/><circle cx="6" cy="-13" r="4"/><circle cx="14" cy="-8" r="4"/></g>
+  </g>
+
+  <text x="400" y="84" text-anchor="middle" font-family="Georgia, serif" font-size="46" font-style="italic" fill="#f4f1de">Curiosity killed the cat</text>
+  <text x="400" y="122" text-anchor="middle" font-family="Georgia, serif" font-size="22" font-style="italic" fill="#cfd6ea">...but satisfaction brought it back</text>
+</svg>
