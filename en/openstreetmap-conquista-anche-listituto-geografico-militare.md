@@ -8,6 +8,7 @@ translation_of: "/openstreetmap-conquista-anche-listituto-geografico-militare/"
 ai_translated: true
 original_url: "https://de.straba.us/openstreetmap-conquista-anche-listituto-geografico-militare/"
 render_with_liquid: false
+image: "/assets/images/medium/c4ee16ae63989f29.png"
 ---
 
 <!-- wp:paragraph -->

@@ -1,0 +1,34 @@
+---
+layout: post
+lang: en
+title: "OKCON 2013, in Geneva everything you need to know about open knowledge"
+date: "2013-09-16 07:00:00"
+permalink: "/en/okcon-2013-a-ginevra-tutto-cio-che-serve-sapere-sullopen-knowledge/"
+translation_of: "/okcon-2013-a-ginevra-tutto-cio-che-serve-sapere-sullopen-knowledge/"
+ai_translated: true
+original_url: "https://de.straba.us/okcon-2013-a-ginevra-tutto-cio-che-serve-sapere-sullopen-knowledge/"
+render_with_liquid: false
+image: "https://de.straba.us/wp-content/uploads/2015/10/okcon-2013-a-ginevra-tutto-cio-c.jpg"
+---
+
+<figure class="featured-image"><img src="https://de.straba.us/wp-content/uploads/2015/10/okcon-2013-a-ginevra-tutto-cio-c.jpg" alt="OKCON 2013, in Geneva everything you need to know about open knowledge" /></figure>
+
+If you have tried to book a hotel in Geneva these days, you will surely have been struck by how hard it is to still find anything free. A good part of this &#8220;invasion&#8221; of this Swiss city is caused by OKCON - open knowledge conference, the conference on open knowledge.
+
+<p style="text-align: center"><a href="/assets/images/wordpress/2013/09/logo.png"><img class="size-full wp-image-22901 aligncenter" alt="logo" src="/assets/images/wordpress/2013/09/logo.png" width="220" height="62" /></a></p>
+
+Today over 800 people are expected who, until Wednesday 18, will have the chance to discuss topics such as <a href="http://okcon.org/open-data-government-and-governance/" target="_blank">open data, government and governance</a>, <a href="http://okcon.org/open-development-and-sustainability/" target="_blank">open development and sustainability</a>, <a href="http://okcon.org/open-science-and-research/" target="_blank">open science and research</a>, <a href="http://okcon.org/technology-tools-and-business/" target="_blank">technology tools and business</a>, <a href="http://okcon.org/evidence-and-stories/" target="_blank">success stories</a>, <a href="http://okcon.org/open-culture/" target="_blank">open culture</a>, <a href="http://okcon.org/more-open-topics/" target="_blank">and many other related topics</a> such as data journalism, transport data, maps.
+
+<p style="text-align: center"><a href="http://www.chefuturo.it/wp-content/uploads/2013/09/okcon_main.png"><img class="size-medium wp-image-22902 aligncenter" alt="okcon_main" src="/assets/images/wordpress/2013/09/okcon_main-300x140.png" width="300" height="140" /></a></p>
+
+A very rich <a href="http://okcon.org/schedule/" target="_blank">programme</a>, with topics that attract people from various areas (hackers, diplomats, entrepreneurs, activists) who rarely have the chance to meet and talk. An occasion in which developers, activists, humanitarian workers, diplomats will have the chance to shake hands with those who solve concrete problems with data analysis.
+
+In this context Geneva, home to many international organisations (<a href="http://it.wikipedia.org/wiki/Ufficio_delle_Nazioni_Unite_a_Ginevra" target="_blank">UN</a>, <a href="http://it.wikipedia.org/wiki/Fondo_delle_Nazioni_Unite_per_l%27Infanzia" target="_blank">UNICEF</a>, <a href="http://it.wikipedia.org/wiki/CERN" target="_blank">CERN</a>, <a href="http://it.wikipedia.org/wiki/Organizzazione_Mondiale_per_la_Propriet%C3%A0_Intellettuale" target="_blank">WIPO</a>&#8230;), is a perfect place for this conference that the <a href="http://okfn.org/">Open Knowledge Foundation</a> has been organising since 2007. Very many guests are expected, among the main ones: <a href="http://okcon.org/main-speakers/ellen-miller/" target="_blank">Ellen Miller</a> - <a href="http://sunlightfoundation.com/" target="_blank">Sunlight Foundation</a>, <a href="http://okcon.org/main-speakers/jay-naidoo/" target="_blank">Jay Naidoo</a> - <a href="http://www.gainhealth.org/" target="_blank">Global Alliance for Improved Nutrition</a>, <a href="http://okcon.org/main-speakers/chris-vein/" target="_blank">Chris Vein</a> - <a href="http://www.worldbank.org/" target="_blank">World Bank</a>, <a href="http://okcon.org/main-speakers/rakesh-rajani/" target="_blank">Raksh Rajani</a> - the <a href="http://www.twaweza.org/" target="_blank">Twaweza</a>, <a href="http://okcon.org/main-speakers/john-ellis/" target="_blank">John Ellis</a> - <a href="http://home.web.cern.ch/" target="_blank">CERN</a>/<a href="http://www.kcl.ac.uk/index.aspx" target="_blank">King’s College London</a>, <a href="http://okcon.org/main-speakers/jill-cousins/" target="_blank">Jill Cousins -</a> <a href="http://www.pro.europeana.eu/about/foundation" target="_blank">Europeana Foundation</a>, <a href="http://okcon.org/main-speakers/eric-gundersen/" target="_blank">Eric Gundersen</a> - <a href="http://mapbox.com/">MapBox</a>, <a href="http://okcon.org/main-speakers/chris-taggart/" target="_blank">Chris Taggart -</a> <a href="http://opencorporates.com/" target="_blank">OpenCorporates</a>, <a href="http://okcon.org/main-speakers/victoria-stodden/" target="_blank">Victoria Stodden</a> - <a href="http://idse.columbia.edu/victoria-stodden" target="_blank">Institute for Data Sciences and Engineering, Columbia University</a> and <a href="http://okcon.org/main-speakers/maya-indira-ganesh/" target="_blank">Maya Indira Ganesh</a> - <a href="https://tacticaltech.org/" target="_blank">Tactical Tech</a>.
+
+An unmissable event, also made up of countless workshops (so as to give the tools to move from words to deeds), backed by impressive organisational work coordinated by the energetic, brilliant and very Italian <a href="http://okfn.org/members/bmartini/" target="_blank">Beatrice Martini</a> (event coordinator for the Open Knowledge Foundation). Among the organisational aspects worth highlighting, the enormous effort by the organisation's partners (in particular <a href="http://opendata.ch/" target="_blank">Opendata CH</a>) in finding funds to offer scholarships, travel reimbursements and accommodation to the various participants. A targeted choice, in particular, to favour as much as possible that moment in which activists will be able to shake hands with various diplomats in the hope that the exchange of ideas may lead to making one of those projects able to change the world in the spirit of sharing knowledge.
+
+Those who cannot be in Geneva can still follow through online streaming and other social media. The hashtag to follow on twitter is <a href="https://twitter.com/search?q=%23okcon" target="_blank">#OKCON</a>. And while I now immerse myself in this event, I leave you pointing out the <a href="http://vimeo.com/73378832" target="_blank">preparation video</a> for the conference, where some of the friends of the Open Knowledge Foundation network left a message of theirs.
+
+<p style="text-align: right">Geneva, 16 September 2013</p>
+
+<p style="text-align: right"><a href="https://twitter.com/napo" target="_blank"><em>MAURIZIO NAPOLITANO</em></a></p>

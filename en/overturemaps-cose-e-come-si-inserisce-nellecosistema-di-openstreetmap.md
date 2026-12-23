@@ -8,6 +8,7 @@ translation_of: "/overturemaps-cose-e-come-si-inserisce-nellecosistema-di-openst
 ai_translated: true
 original_url: "https://de.straba.us/overturemaps-cose-e-come-si-inserisce-nellecosistema-di-openstreetmap/"
 render_with_liquid: false
+image: "/assets/images/medium/c5ae28321ddd2b05.png"
 ---
 
 <!-- wp:paragraph -->
