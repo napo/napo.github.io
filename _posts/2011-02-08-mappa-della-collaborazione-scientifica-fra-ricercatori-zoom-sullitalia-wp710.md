@@ -15,6 +15,7 @@ tags:
   - "Olivier H. Beauchesne"
   - "ricerca"
   - "Science-Metrix"
+image: "/assets/images/wordpress/2011/02/italy_collaboration_research_network-1024x758.png"
 ---
 
 <p style="text-align: left;"><a href="/assets/images/wordpress/2011/02/italy_collaboration_research_network.png"><img class="aligncenter size-large wp-image-711" title="italy_collaboration_research_network" src="/assets/images/wordpress/2011/02/italy_collaboration_research_network-1024x758.png" alt="" width="717" height="531" /></a></p>

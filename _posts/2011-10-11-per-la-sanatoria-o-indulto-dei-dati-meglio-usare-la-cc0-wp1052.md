@@ -11,6 +11,7 @@ tags:
   - "cc0"
   - "indulto"
   - "sanatoria"
+image: "http://www.ladige.it/oggetti/2011_10/blu.jpg"
 ---
 
 <img class="alignleft" title="abbasso i parcheggi blu" src="http://www.ladige.it/oggetti/2011_10/blu.jpg" alt="" width="137" height="179" />Su<a href="http://www.ladige.it"> L'Adige</a> - uno dei due quotidiani trentini - il giorno 11 ottobre 2011 è apparso l'articolo "<a href="http://www.ladige.it/news/2008_lay_notizia_01.php?id_cat=4&amp;id_news=123233">Parcheggi a pagamento, in azione i vandali</a>" corredato dall'immagine di uno dei cartelli che ha subito l'atto di vandalismo di trovarsi coperto il costo della tariffa oraria.

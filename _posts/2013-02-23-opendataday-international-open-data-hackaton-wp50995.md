@@ -12,6 +12,7 @@ tags:
   - "chefuturo"
   - "open data"
   - "opendataday"
+image: "/assets/images/wordpress/2013/02/international_opendata_hackton1.png"
 ---
 
 <p><img alt="OpenDataDay" src="/assets/images/wordpress/2013/02/international_opendata_hackton1.png" width="294" height="165">Oggi per qualcuno è il giorno per festeggiare un compleanno, o un anniversario o riflettere ancora su chi votare il giorno dopo ma per la comunit&agrave; internazionale del movimento open data si tratta di un giorno speciale, un giorno importante, uno di quelli in cui si passa dalle parole ai fatti, &egrave; il giorno dell&rsquo;Open Data Day &ndash; hackathon internazionale sui dati aperti.<br>

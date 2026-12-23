@@ -10,6 +10,7 @@ categories:
 tags:
   - "Eben Moglen"
   - "fosdem"
+image: "http://upload.wikimedia.org/wikipedia/commons/thumb/1/10/Eben_Moglen%2C_2010-08-05.jpg/220px-Eben_Moglen%2C_2010-08-05.jpg"
 ---
 
 <a href="http://en.wikipedia.org/wiki/Eben_Moglen"><img class="alignleft" src="http://upload.wikimedia.org/wikipedia/commons/thumb/1/10/Eben_Moglen%2C_2010-08-05.jpg/220px-Eben_Moglen%2C_2010-08-05.jpg" alt="Eben Moglen" /></a>

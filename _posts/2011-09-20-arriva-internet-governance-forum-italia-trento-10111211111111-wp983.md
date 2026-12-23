@@ -15,6 +15,7 @@ tags:
   - "opendata"
   - "social media"
   - "trento"
+image: "/assets/images/wordpress/2011/09/igftn.png"
 ---
 
 <img class="alignleft size-full wp-image-1001" title="IGF Italia" src="/assets/images/wordpress/2011/09/igftn.png" alt="" width="199" height="236" /> Pubblichiamo l'<a href="http://server-nexa.polito.it/pipermail/nexa/2011-September/003447.html">invito</a> di Giulio De Petra sulla mailing list di <a href="http://nexa.polito.it/">NEXA</a> riguardo <a href="www.igfitalia2011.it">IGF Italia</a>

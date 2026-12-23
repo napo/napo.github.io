@@ -14,6 +14,7 @@ tags:
   - "open government data"
   - "riuso"
   - "sostenibilità"
+image: "/assets/images/wordpress/2014/07/reggiokfest14.png"
 ---
 
 È dal 2012 che, agli eventi organizzati da OKFN, il simpatico duo <a href="https://twitter.com/ddie" target="_blank">Daniele Dietrich</a> a <a href="https://twitter.com/DirDigEng" target="_blank">Andrew Stott</a> organizzano una sessione dal titolo "Open Government Data Around the World" in cui, vari rappresentati, raccontano lo stato dell'arte dell'open government data della propria nazione.

@@ -10,6 +10,7 @@ categories:
 tags:
   - "manifesto"
   - "user data"
+image: "/assets/images/wordpress/2012/10/udm.png"
 ---
 
 questo post è la traduzione di <a href="http://userdatamanifesto.org/" target="_blank">User Data Manifesto</a>

@@ -9,6 +9,7 @@ categories:
   - "maps"
 tags:
   - "maps"
+image: "/assets/images/wordpress/2008/08/atene2004-300x160.jpg"
 ---
 
 Il sito web del New York Times ospita alla pagina

@@ -13,6 +13,7 @@ tags:
   - "rotalvolley"
   - "u14"
   - "volley"
+image: "https://de.straba.us/wp-content/uploads/2019/06/1559475981972-2351a3d9-921f-495c-8edf-810e57df31fe.jpg"
 ---
 
 <figure class="featured-image"><img src="https://de.straba.us/wp-content/uploads/2019/06/1559475981972-2351a3d9-921f-495c-8edf-810e57df31fe.jpg" alt="Lettera di fine stagione" /></figure>

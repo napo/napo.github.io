@@ -10,6 +10,7 @@ categories:
 tags:
   - "openstreetmap"
   - "osm"
+image: "/assets/images/wordpress/2013/06/osm_3d.png"
 ---
 
 <figure class="featured-image"><img src="/assets/images/wordpress/2013/06/osm_3d.png" alt="OpenStreetMap: state of the art technologies and challenges" /></figure>

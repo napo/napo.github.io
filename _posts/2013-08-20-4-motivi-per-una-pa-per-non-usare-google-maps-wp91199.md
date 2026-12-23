@@ -12,6 +12,7 @@ tags:
   - "google maps"
   - "pa"
   - "pitfall"
+image: "/assets/images/wordpress/2013/08/gmaps-300x271.png"
 ---
 
 <img class="size-medium wp-image-91200 alignright" alt="gmaps?" src="/assets/images/wordpress/2013/08/gmaps-300x271.png" width="300" height="271" />

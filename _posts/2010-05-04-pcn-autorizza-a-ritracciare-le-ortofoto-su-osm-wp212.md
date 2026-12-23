@@ -12,6 +12,7 @@ tags:
   - "autorizzazioni"
   - "maps"
   - "openstreetmap"
+image: "http://wiki.openstreetmap.org/w/images/f/fe/ITALY_Auth_portale_cartografico_nazionale.png"
 ---
 
 Dalla <a href="http://lists.openstreetmap.org/pipermail/talk-it/">mailing list  OpenStreetMap Talk-it</a> <a href="http://cortesi.com/">Simone Cortesi</a> <a href="http://lists.openstreetmap.org/pipermail/talk-it/2010-May/015526.html"> informa</a> che:

@@ -11,6 +11,7 @@ tags:
   - "corsi"
   - "gimp"
   - "software libero"
+image: "http://7.media.tumblr.com/pRQXoYADaknfklgteQy8R7Gco1_400.png"
 ---
 
 <img src="http://7.media.tumblr.com/pRQXoYADaknfklgteQy8R7Gco1_400.png" alt="" />

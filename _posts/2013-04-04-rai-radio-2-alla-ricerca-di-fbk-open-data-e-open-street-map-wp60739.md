@@ -16,6 +16,7 @@ tags:
   - "radio"
   - "rai"
   - "trentino open data"
+image: "/assets/images/wordpress/2013/04/logo.png"
 ---
 
 <figure class="featured-image"><img src="/assets/images/wordpress/2013/04/logo.png" alt="Rai Radio 2 - Alla ricerca di FBK &quot;Open Data e Open Street Map&quot;" /></figure>

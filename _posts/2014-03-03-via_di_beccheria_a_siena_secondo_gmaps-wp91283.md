@@ -16,6 +16,7 @@ tags:
   - "open data"
   - "openstreetmap"
   - "siena"
+image: "/assets/images/wordpress/2014/03/mapcompare.png"
 ---
 
 Ero in viaggio verso Siena, sul treno per Firenze stavo preparando una presentazione su <a href="http://www.provincia.siena.it/News/Terre-di-Siena-2020-venerdi-28-febbraio-il-secondo-appuntamento">SmartCity e Open Data per Terre di Siena 2020</a>. Accanto a me una signora simpatica e cordiale con cui, dopo un po', si è scoperto di avere diversi argomenti da discutere.

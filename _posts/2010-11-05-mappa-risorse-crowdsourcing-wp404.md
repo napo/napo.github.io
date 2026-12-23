@@ -11,6 +11,7 @@ categories:
 tags:
   - "crowdsourcing"
   - "sonet"
+image: "/assets/images/wordpress/2010/11/CrowdsourcingLandscape_v1-e1288949121111.jpg"
 ---
 
 <a href="/assets/images/wordpress/2010/11/CrowdsourcingLandscape_v1.jpg"><img src="/assets/images/wordpress/2010/11/CrowdsourcingLandscape_v1-e1288949121111.jpg" alt="" title="Crowdsourcing Landscape" class="aligncenter size-medium wp-image-407" /></a>

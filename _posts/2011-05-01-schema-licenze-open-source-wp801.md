@@ -10,6 +10,7 @@ categories:
 tags:
   - "licenze"
   - "schema"
+image: "/assets/images/wordpress/2011/05/licenze_os1-300x231.png"
 ---
 
 Paul Bagwell - <a href="https://github.com/pbagwl">https://github.com/pbagwl</a> - sviluppatore ucraino di software libero ucraino con interesse verso la scalabilità di siti web ad alto carico.

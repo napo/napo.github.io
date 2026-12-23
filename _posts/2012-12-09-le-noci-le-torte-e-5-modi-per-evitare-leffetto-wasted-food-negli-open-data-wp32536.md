@@ -12,6 +12,7 @@ tags:
   - "inclusione"
   - "open data"
   - "strategia"
+image: "/assets/images/wordpress/2012/12/barrieres_for_implementation_of_ogd-300x169.png"
 ---
 
 <p>Quando si parla di <strong>open data</strong>, è innanzitutto doveroso chiarire che si tratta di un <strong>paradigma e non</strong> di una <strong>tecnologia</strong> e che, tale modello, può essere applicato a qualsiasi soggetto,  non solo alla pubblica amministrazione. Il concetto è molto semplice: <strong>si parla di dati aperti quando a chiunque è permesso di usarli, riutilizzarli, e distribuirli.</strong></p>

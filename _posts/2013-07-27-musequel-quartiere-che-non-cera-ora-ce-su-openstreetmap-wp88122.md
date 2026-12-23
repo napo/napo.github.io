@@ -13,6 +13,7 @@ tags:
   - "muse"
   - "opendata"
   - "openstreetmap"
+image: "http://upload.wikimedia.org/wikipedia/commons/thumb/6/6a/Trento_Palazzo_delle_Albere.jpg/320px-Trento_Palazzo_delle_Albere.jpg"
 ---
 
 <p style="text-align: left;">Oggi a Trento si inaugura il <a href="http://www.muse.it/" target="_blank">MUSE</a> - il MUseo delle ScienzE. L'area in cui sorge è un luogo importante nella storia della città, Lì sorge il <a href="http://it.wikipedia.org/wiki/Palazzo_delle_Albere" target="_blank">palazzo delle Albere</a> <img class="alignright" alt="" src="http://upload.wikimedia.org/wikipedia/commons/thumb/6/6a/Trento_Palazzo_delle_Albere.jpg/320px-Trento_Palazzo_delle_Albere.jpg" width="173" height="115" />, un tempo ben collegato con la città, ora diviso dal cimitero monumentale (ma che, proprio grazie al MUSE, avrà un nuovo percorso di unione).

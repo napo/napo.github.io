@@ -8,6 +8,7 @@ render_with_liquid: false
 categories:
   - "maps"
   - "openstreetmap"
+image: "http://de.straba.us/wp-content/uploads/2009/08/embedOSM1.jpg"
 ---
 
 <h1>Una mappa da inserire nella propria pagina</h1>

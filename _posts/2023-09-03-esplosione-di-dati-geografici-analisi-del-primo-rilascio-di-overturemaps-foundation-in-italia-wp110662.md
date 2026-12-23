@@ -13,6 +13,7 @@ tags:
   - "opendata"
   - "openstretmap"
   - "overturemaps"
+image: "/assets/images/medium/9079063643eeea3b.png"
 ---
 
 <!-- wp:heading -->

@@ -12,6 +12,7 @@ tags:
   - "3d map"
   - "kinect"
   - "reald world 3d"
+image: "/assets/images/wordpress/2011/01/screen-shot-2011-01-20-at-10-19-09-pm1.png"
 ---
 
 <a title="Martin Szarski" href="http://blog.decoratorpattern.com/author/hypermush/">Martin Szarski</a>, come tante altre persone,ha ragionato su possibili utilizzi del Kinect in ambito extra-ludico.

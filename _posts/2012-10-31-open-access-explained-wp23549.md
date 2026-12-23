@@ -11,6 +11,7 @@ tags:
   - "open access"
   - "research"
   - "video"
+image: "/assets/images/wordpress/2012/10/0.jpg"
 ---
 
 <figure class="featured-image"><img src="/assets/images/wordpress/2012/10/0.jpg" alt="Open Access Explained!" /></figure>

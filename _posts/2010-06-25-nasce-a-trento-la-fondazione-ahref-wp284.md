@@ -11,6 +11,7 @@ categories:
 tags:
   - "ahref"
   - "trento"
+image: "http://www.fbk.eu/sites/www.fbk.eu/files/images/spotlight/2010/spotlight_10_2010.PNG"
 ---
 
 <img src="http://www.fbk.eu/sites/www.fbk.eu/files/images/spotlight/2010/spotlight_10_2010.PNG" alt="AHREF" />

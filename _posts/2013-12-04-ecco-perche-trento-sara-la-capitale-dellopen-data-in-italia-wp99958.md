@@ -7,6 +7,7 @@ original_url: "https://de.straba.us/ecco-perche-trento-sara-la-capitale-dellopen
 render_with_liquid: false
 categories:
   - "opendata"
+image: "/assets/images/wordpress/2013/12/about_hero-1024x371.png"
 ---
 
 <p style="text-align: justify">&#8220;<em>Raw data now</em> (dati grezzi ora, <em>ndr</em>)&#8221; questa è la frase con cui <a href="http://it.wikipedia.org/wiki/Tim_Berners-Lee">Tim Berners-Lee</a> (l&#8217;inventore del web), nel 2009, concludeva il suo talk al <a href="http://www.ted.com/talks/tim_berners_lee_on_the_next_web.html">TED del 2009</a>. Da quel periodo ad oggi, il movimento open data, in particolare in Inghilterra, ha fatto grandi passi avanti.</p>

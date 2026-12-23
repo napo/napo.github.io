@@ -13,6 +13,7 @@ tags:
   - "howto"
   - "kickoff"
   - "opendata"
+image: "/assets/images/wordpress/2011/09/fkickoffodata-300x115.png"
 ---
 
 <img class="size-medium wp-image-1024 alignnone" title="kick off" src="/assets/images/wordpress/2011/09/fkickoffodata-300x115.png" alt="" width="300" height="115" />

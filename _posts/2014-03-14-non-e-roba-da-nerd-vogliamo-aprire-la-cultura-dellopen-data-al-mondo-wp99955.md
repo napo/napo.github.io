@@ -7,6 +7,7 @@ original_url: "https://de.straba.us/non-e-roba-da-nerd-vogliamo-aprire-la-cultur
 render_with_liquid: false
 categories:
   - "opendata"
+image: "http://challenge.dati.trentino.it/var/ezdemo_site/storage/images/media/editor-tools/slideshow/crea-la-tua-applicazione/2910-8-ita-IT/Crea-la-tua-applicazione_carouselhalfimage.jpg"
 ---
 
 <p style="text-align: justify">L&#8217;<a href="http://opendatahandbook.org">OpenData Handbook </a>di Open Knowledge Foundation è uno strumento molto pratico per spiegare cosa sono gli open data e quali prassi da seguire per realizzare un progetto di apertura dei dati.<br />

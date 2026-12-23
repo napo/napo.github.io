@@ -10,6 +10,7 @@ categories:
   - "maps"
 tags:
   - "continents"
+image: "/assets/images/wordpress/2012/12/0.jpg"
 ---
 
 <figure class="featured-image"><img src="/assets/images/wordpress/2012/12/0.jpg" alt="What are Continents? " /></figure>

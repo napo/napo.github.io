@@ -15,6 +15,7 @@ tags:
   - "routing"
   - "travellingsalesmanproblem"
   - "vroom"
+image: "/assets/images/medium/000972b58635a4c6.png"
 ---
 
 <!-- wp:heading -->

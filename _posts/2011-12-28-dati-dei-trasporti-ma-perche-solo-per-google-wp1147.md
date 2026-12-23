@@ -25,6 +25,7 @@ tags:
   - "Trentino"
   - "trento"
   - "vicenza"
+image: "/assets/images/wordpress/2011/12/google_transit-300x220.png"
 ---
 
 <img class="alignleft size-medium wp-image-1148" title="google_transit" src="/assets/images/wordpress/2011/12/google_transit-300x220.png" alt="" width="300" height="220" />Da parecchio tempo Google offre il servizio Google Transit - <a href="http://transit.google.com">http://transit.google.com</a>

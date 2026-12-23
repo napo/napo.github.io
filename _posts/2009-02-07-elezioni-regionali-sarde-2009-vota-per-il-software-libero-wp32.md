@@ -11,6 +11,7 @@ tags:
   - "elezioni"
   - "software libero"
   - "voto"
+image: "http://www.carocandidato.org/static/banner/cc12.png"
 ---
 
 <a onclick="javascript:pageTracker._trackPageview('/outgoing/www.carocandidato.org/');" href="http://www.carocandidato.org/"><img title="Cc12" src="http://www.carocandidato.org/static/banner/cc12.png" alt="vota per il software libero! (banner)" /></a>

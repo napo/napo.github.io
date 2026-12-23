@@ -7,6 +7,7 @@ original_url: "https://de.straba.us/week-ahead-napo/"
 render_with_liquid: false
 categories:
   - "okfn"
+image: "https://fbcdn-sphotos-a.akamaihd.net/hphotos-ak-snc3/30456_128205693877511_127966593901421_179597_2490404_n.jpg"
 ---
 
 <strong>last week</strong><br />

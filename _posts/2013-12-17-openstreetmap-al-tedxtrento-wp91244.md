@@ -14,6 +14,7 @@ tags:
   - "openstreetmap"
   - "ted"
   - "tedxtrento"
+image: "/assets/images/wordpress/2013/12/11067857823_edeec88037_b.jpg"
 ---
 
 <figure class="featured-image"><img src="/assets/images/wordpress/2013/12/11067857823_edeec88037_b.jpg" alt="OpenStreetMap al TEDxTrento" /></figure>

@@ -13,6 +13,7 @@ tags:
   - "iphone"
   - "RHoK"
   - "ruby on rails"
+image: "http://farm6.static.flickr.com/5006/5231538220_9bb7cb9860_m.jpg"
 ---
 
 da:

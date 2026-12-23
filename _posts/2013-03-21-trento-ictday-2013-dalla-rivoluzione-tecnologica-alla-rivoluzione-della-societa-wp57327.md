@@ -14,6 +14,7 @@ tags:
   - "Social Innovation"
   - "Tim Bernes-Lee"
   - "trento"
+image: "/assets/images/wordpress/2013/03/logo-it.png"
 ---
 
 <img alt="" src="/assets/images/wordpress/2013/03/logo-it.png" width="189" height="80" />Sto scrivendo dalla sala 101 negli spazi di FBK a Povo (TN) dove, il prof Fausto Giunchiglia, presidente di TrentoRISE sta facendo il discorso inaugurale degli ICTDays – Orizzonti 2015.

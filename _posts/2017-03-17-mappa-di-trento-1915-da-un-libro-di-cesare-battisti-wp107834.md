@@ -14,6 +14,7 @@ tags:
   - "mappe"
   - "pubblico dominio"
   - "trento"
+image: "https://de.straba.us/wp-content/uploads/2017/03/trento1915_mask.png"
 ---
 
 <figure class="featured-image"><img src="https://de.straba.us/wp-content/uploads/2017/03/trento1915_mask.png" alt="mappa di Trento 1915 - da un libro di Cesare Battisti" /></figure>

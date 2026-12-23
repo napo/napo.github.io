@@ -15,6 +15,7 @@ tags:
   - "google datastudio"
   - "google spreadsheet"
   - "opendata"
+image: "https://de.straba.us/wp-content/uploads/2018/12/1owc3_bMSxnEG4d_t2-HXxg.gif"
 ---
 
 <figure class="featured-image"><img src="https://de.straba.us/wp-content/uploads/2018/12/1owc3_bMSxnEG4d_t2-HXxg.gif" alt="Da Google Spreadsheet ad una dashboard con Google Data Studio" /></figure>

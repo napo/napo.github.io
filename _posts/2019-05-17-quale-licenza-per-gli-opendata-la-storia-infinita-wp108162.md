@@ -13,6 +13,7 @@ tags:
   - "ccby"
   - "cdla"
   - "licenze"
+image: "https://de.straba.us/wp-content/uploads/2019/05/3JTew-tv.jpglarge.jpeg"
 ---
 
 <figure class="featured-image"><img src="https://de.straba.us/wp-content/uploads/2019/05/3JTew-tv.jpglarge.jpeg" alt="Quale licenza per gli opendata? (la storia infinita)" /></figure>

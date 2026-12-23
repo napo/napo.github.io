@@ -13,6 +13,7 @@ tags:
   - "maps"
   - "openstreetmap"
   - "osm"
+image: "/assets/images/wordpress/2011/04/car_sharing_osm_map.png"
 ---
 
 <a href="/assets/images/wordpress/2011/04/car_sharing_osm_map.png"><img class="alignleft size-full wp-image-788" title="car_sharing_osm_map" src="/assets/images/wordpress/2011/04/car_sharing_osm_map.png" alt="" width="460" height="555" /></a>

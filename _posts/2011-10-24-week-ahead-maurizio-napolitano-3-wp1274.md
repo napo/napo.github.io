@@ -7,6 +7,7 @@ original_url: "https://de.straba.us/week-ahead-maurizio-napolitano-3/"
 render_with_liquid: false
 categories:
   - "okfn"
+image: "http://notebook.okfn.org/wp-includes/images/smilies/icon_smile.gif"
 ---
 
 <p><strong>Last week</strong><br />

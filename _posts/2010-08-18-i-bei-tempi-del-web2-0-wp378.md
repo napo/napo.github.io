@@ -13,6 +13,7 @@ tags:
   - "skype"
   - "twitter"
   - "youtube"
+image: "http://9gag.com/photo/31329_540.jpg"
 ---
 
 <a href="http://9gag.com/gag/31329/"><img src="http://9gag.com/photo/31329_540.jpg" alt="Vintage Social Networks" /></a><br/>

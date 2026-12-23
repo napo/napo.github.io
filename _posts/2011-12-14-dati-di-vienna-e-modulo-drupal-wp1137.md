@@ -14,6 +14,7 @@ tags:
   - "rdfa"
   - "sparql"
   - "vienna"
+image: "/assets/images/wordpress/2011/12/logo_vienna.png"
 ---
 
 <img class="alignleft  wp-image-1138" title="logo_vienna" src="/assets/images/wordpress/2011/12/logo_vienna.png" alt="" width="96" height="82" />

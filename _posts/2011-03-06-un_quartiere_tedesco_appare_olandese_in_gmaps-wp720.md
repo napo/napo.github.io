@@ -15,6 +15,7 @@ tags:
   - "openstreetmap"
   - "osm"
   - "teleatlas"
+image: "/assets/images/wordpress/2011/03/stra-1024x542.gif"
 ---
 
 <a href="http://it.wikipedia.org/wiki/Herzogenrath" target="_blank">Herzogenrath</a> è una città di circa 50.000 abitanti del Nord Reno-Westfalia, in Germania che si trova sul confine con i Paesi Bassi.

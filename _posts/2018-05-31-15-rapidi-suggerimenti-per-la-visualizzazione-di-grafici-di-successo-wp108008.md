@@ -14,6 +14,7 @@ tags:
   - "dataviz"
   - "infogram"
   - "tips"
+image: "https://de.straba.us/wp-content/uploads/2018/05/1d4R9iaprS3kAwNKQgzgQbA.jpeg"
 ---
 
 <figure class="featured-image"><img src="https://de.straba.us/wp-content/uploads/2018/05/1d4R9iaprS3kAwNKQgzgQbA.jpeg" alt="15 rapidi suggerimenti per la visualizzazione di grafici di successo" /></figure>

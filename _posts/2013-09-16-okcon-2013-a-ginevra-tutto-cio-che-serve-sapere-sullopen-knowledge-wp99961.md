@@ -7,6 +7,7 @@ original_url: "https://de.straba.us/okcon-2013-a-ginevra-tutto-cio-che-serve-sap
 render_with_liquid: false
 categories:
   - "opendata"
+image: "https://de.straba.us/wp-content/uploads/2015/10/okcon-2013-a-ginevra-tutto-cio-c.jpg"
 ---
 
 <figure class="featured-image"><img src="https://de.straba.us/wp-content/uploads/2015/10/okcon-2013-a-ginevra-tutto-cio-c.jpg" alt="OKCON 2013, a Ginevra tutto ciò che serve sapere sull’open knowledge" /></figure>

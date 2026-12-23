@@ -11,6 +11,7 @@ tags:
   - "fbk"
   - "irst"
   - "myjob"
+image: "https://de.straba.us/wp-content/uploads/2019/05/fbk_imagefullwide.jpg"
 ---
 
 <figure class="featured-image"><img src="https://de.straba.us/wp-content/uploads/2019/05/fbk_imagefullwide.jpg" alt="venti anni in FBK" /></figure>

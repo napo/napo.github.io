@@ -10,6 +10,7 @@ categories:
 tags:
   - "mauro berruto"
   - "pallavolo"
+image: "/assets/images/wordpress/2011/01/Mauro-Berruto-Finland-coach-288x300.jpg"
 ---
 
 <em>"La pallavolo si distingue dagli altri sport per tre caratteristiche dovute al regolamento:</em>

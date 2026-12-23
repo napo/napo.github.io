@@ -9,6 +9,7 @@ categories:
   - "opendata"
 tags:
   - "enel"
+image: "/assets/images/wordpress/2011/08/enel_odata.png"
 ---
 
 <hr />

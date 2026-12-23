@@ -14,6 +14,7 @@ tags:
   - "pandas"
   - "python"
   - "reporting"
+image: "https://de.straba.us/wp-content/uploads/2019/11/Peek-2019-11-05-17-21.gif"
 ---
 
 <figure class="featured-image"><img src="https://de.straba.us/wp-content/uploads/2019/11/Peek-2019-11-05-17-21.gif" alt="analizzare un dataset con una sola riga di python" /></figure>

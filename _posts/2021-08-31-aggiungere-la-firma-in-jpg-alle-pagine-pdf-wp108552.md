@@ -10,6 +10,7 @@ categories:
 tags:
   - "bash"
   - "pdftk"
+image: "https://de.straba.us/wp-content/uploads/2021/08/Selection_185.png"
 ---
 
 <figure class="featured-image"><img src="https://de.straba.us/wp-content/uploads/2021/08/Selection_185.png" alt="Aggiungere un watermark alle pagine PDF" /></figure>

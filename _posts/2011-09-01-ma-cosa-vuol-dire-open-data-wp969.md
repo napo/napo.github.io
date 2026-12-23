@@ -11,6 +11,7 @@ tags:
   - "chaos"
   - "open data"
   - "trasparenza"
+image: "/assets/images/wordpress/2011/09/open_def1.png"
 ---
 
 Sollecitato dalla lettura 

@@ -8,6 +8,7 @@ render_with_liquid: false
 categories:
   - "openstreetmap"
   - "social media"
+image: "http://www.comune.castelfiorentino.fi.it/castelfiorentino/dati/urp/files/jpg/20100419113611_184_11035_15_79_0_crop.jpg"
 ---
 
 Simone Cortesi, sulla mailing list talk-it di openstreetmap, ci segnala l'articolo apparso sul Corriere della Sera "<a href="http://www.corriere.it/salute/disabilita/10_luglio_31/barriere-architettoniche-mappa-cittadini-faiella_1af3e40e-9b23-11df-ad9d-00144f02aabe.shtml">Barriere architettoniche in città - La mappa fatta dai cittadini</a>"

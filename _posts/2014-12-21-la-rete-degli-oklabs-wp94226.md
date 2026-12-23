@@ -16,6 +16,7 @@ tags:
   - "open source"
   - "opendata"
   - "software libero"
+image: "http://de.straba.us/wp-content/uploads/2014/12/code4de-e1419121023882.png"
 ---
 
 <a href="http://codefor.de/"><img class=" wp-image-94227 size-full alignright" src="http://de.straba.us/wp-content/uploads/2014/12/code4de-e1419121023882.png" alt="code4de" width="150" height="37" /></a>Anche la Germania, come altri Paesi, si è fatta affascinare dal progetto <a href="http://www.codeforamerica.org/" target="_blank">code for america</a>, creando <a href="http://codefor.de" target="_blank">code for de</a>.

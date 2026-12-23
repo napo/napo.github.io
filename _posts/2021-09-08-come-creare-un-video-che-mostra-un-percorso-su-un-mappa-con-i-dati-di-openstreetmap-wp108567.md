@@ -20,6 +20,7 @@ tags:
   - "osm"
   - "trento"
   - "video"
+image: "/assets/images/medium/a7279d28d6d3e521.png"
 ---
 
 <!-- wp:heading -->

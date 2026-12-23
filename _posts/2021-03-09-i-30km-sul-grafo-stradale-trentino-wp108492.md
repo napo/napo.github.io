@@ -13,6 +13,7 @@ categories:
 tags:
   - "30cappa"
   - "Trentino"
+image: "/assets/images/medium/c5cef6c48a20e773.png"
 ---
 
 <!-- wp:heading -->

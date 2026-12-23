@@ -13,6 +13,7 @@ tags:
   - "osm"
   - "tutorial"
   - "umap"
+image: "https://de.straba.us/wp-content/uploads/2015/05/mappa_foto2.png"
 ---
 
 <figure class="featured-image"><img src="https://de.straba.us/wp-content/uploads/2015/05/mappa_foto2.png" alt="TUTORIAL: creare una mappa online con fotografie in uMap aggiornabile con EtherCalc" /></figure>

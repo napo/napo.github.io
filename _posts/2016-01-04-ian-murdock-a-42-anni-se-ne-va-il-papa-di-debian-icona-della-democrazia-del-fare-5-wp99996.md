@@ -11,6 +11,7 @@ tags:
   - "debian"
   - "do-ocracy"
   - "ianmurdock"
+image: "http://de.straba.us/wp-content/uploads/2016/01/rip-debian-founder-ian-murdock1[4].jpg"
 ---
 
 Apro il mio armadio e recupero una vecchia maglietta. L&rsquo;ho comprata 10 anni fa sapendo che, quell&rsquo;acquisto, coincideva anche con una donazione ad un progetto di <strong>software libero</strong> molto importante. &Egrave; grigia, con un logo porpora chiaro che qualcuno interpreta come una &ldquo;chiave di basso&rdquo;, anche se il termine pi&ugrave; corretto &egrave; &ldquo;<em><strong>swirl</strong></em>&rdquo; (vortice). Si sviluppa come se fosse un &ldquo;fumo magico&rdquo; che parte dal puntino sopra la &ldquo;i&rdquo; della parola <strong>DEBIAN</strong> sotto riportata.<br>

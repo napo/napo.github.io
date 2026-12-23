@@ -11,6 +11,7 @@ tags:
   - "larry wall"
   - "perl"
   - "seminario"
+image: "http://upload.wikimedia.org/wikipedia/commons/thumb/b/b3/Larry_Wall_YAPC_2007.jpg/220px-Larry_Wall_YAPC_2007.jpg"
 ---
 
 <img class="alignright" src="http://upload.wikimedia.org/wikipedia/commons/thumb/b/b3/Larry_Wall_YAPC_2007.jpg/220px-Larry_Wall_YAPC_2007.jpg" alt="Larry Wall" width="220" height="309" />

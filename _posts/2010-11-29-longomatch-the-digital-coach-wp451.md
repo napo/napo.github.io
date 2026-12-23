@@ -14,6 +14,7 @@ tags:
   - "longomatch"
   - "software libero"
   - "sport"
+image: "/assets/images/wordpress/2010/11/longomatch_logo.jpg"
 ---
 
 <h2>Cosa è?</h2>

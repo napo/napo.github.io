@@ -12,6 +12,7 @@ tags:
   - "aaron swartz"
   - "chefuturo"
   - "rss"
+image: "/assets/images/wordpress/2013/01/1280px-Lawrence_Lessig_and_Aaron_Swartz1.jpg"
 ---
 
 <span style="font-size:xx-small">Articolo pubblicato su <a href="http://www.chefuturo.it/author/maurizio-napolitano/">CheFuturo!</a></span>

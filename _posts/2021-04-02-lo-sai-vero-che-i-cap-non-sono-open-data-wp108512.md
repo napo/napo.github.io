@@ -12,6 +12,7 @@ tags:
   - "dati aperti"
   - "opendata"
   - "poste itaiane"
+image: "/assets/images/medium/cd26a2217f5ff474.png"
 ---
 
 <!-- wp:paragraph -->

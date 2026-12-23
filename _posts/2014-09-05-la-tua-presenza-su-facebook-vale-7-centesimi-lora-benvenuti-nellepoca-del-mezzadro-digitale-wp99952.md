@@ -12,6 +12,7 @@ categories:
 tags:
   - "chefuturo"
   - "mezzadro digitale"
+image: "http://www.chefuturo.it/wp-content/uploads/2014/08/aprilzero_home.png"
 ---
 
 &#8220;Inventor by day, superhero by night&#8221; questa la frase con cui Anand Sharma, in arte AprilZero, si presenta nella sua pagina <a href="https://www.facebook.com/aprilzero/about?section=bio">facebook</a> (a cui si aggiunge poi la sua lista di eroi fatta da: Tony Stark, Don Draper&amp;Valentino Rossi). Un ragazzo nato a Los Angeles divenuto un <a href="https://www.linkedin.com/in/aprilzero">designer di successo</a> attualmente <a href="http://aprilzero.com/about/">residente a San Francisco dove crea aziende internet</a>. Tutte queste informazioni si trovano sul progetto <a href="http://aprilzero.com">aprilzero.com</a> a cui ha dedicato le sue energie da &#8220;supereroe&#8221; negli ultimi mesi. Di per sé si tratta del suo sito personale dove si trovano molte informazioni sul suo stato di salute, su cosa ha combinato durante la giornata, dove è stato ecc&#8230; ecc&#8230;<br />

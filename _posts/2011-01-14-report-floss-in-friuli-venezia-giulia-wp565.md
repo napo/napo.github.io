@@ -14,6 +14,7 @@ tags:
   - "floss"
   - "friuli venezia giulia"
   - "fvg"
+image: "/assets/images/wordpress/2011/01/thumb2_1292857951.jpg"
 ---
 
 In data 20 dicembre 2010, il CROSS - Centro Regionale per l'Open Source Software della regione autonoma Friuli Venezia Giulia (fondato nel 2008), ha pubblicato l' interessante volume

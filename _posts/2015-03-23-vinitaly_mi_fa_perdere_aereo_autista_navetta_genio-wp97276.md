@@ -15,6 +15,7 @@ tags:
   - "traffico"
   - "verona"
   - "vinitaly"
+image: "http://de.straba.us/wp-content/uploads/2015/03/634290_164419_resize_597_334.jpg"
 ---
 
 Trento-Napoli: il percorso migliore rimane il treno diretto da Trento a Roma e poi il cambio verso Napoli, quello più economico e più rapido invece il volo diretto da Verona.

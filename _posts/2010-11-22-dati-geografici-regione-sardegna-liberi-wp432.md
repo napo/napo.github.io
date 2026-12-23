@@ -13,6 +13,7 @@ tags:
   - "licenze"
   - "open data"
   - "sardegna"
+image: "/assets/images/wordpress/2010/11/sito_regione_sardegna_full-262x300.png"
 ---
 
 La Regione Autonoma Sardegna, offre, sul portale <a href="http://www.sardegnaterritorio.it/">http://www.sardegnaterritorio.it/</a> un gran numero di dati geografici, scaricabili all'indirizzo <a href="http://www.sardegnaterritorio.it/webgis/rasscaricocartografia/index">http://www.sardegnaterritorio.it/webgis/rasscaricocartografia/index</a>

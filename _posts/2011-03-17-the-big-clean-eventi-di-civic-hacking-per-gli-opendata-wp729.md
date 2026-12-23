@@ -12,6 +12,7 @@ tags:
   - "biglcean"
   - "scraping"
   - "the big clean"
+image: "http://bigclean.org/files/2011/03/thebigclean.png"
 ---
 
 Gli eventi Big Clean sono incontri di cittadini nelle città di tutto il mondo di accedere, pulire, organizzare e riutilizzare i dati che la pubblica amministrazione mette online.

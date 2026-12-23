@@ -16,6 +16,7 @@ tags:
   - "stl"
   - "Trentino"
   - "turismo"
+image: "https://de.straba.us/wp-content/uploads/2015/01/image3112.png"
 ---
 
 <figure class="featured-image"><img src="https://de.straba.us/wp-content/uploads/2015/01/image3112.png" alt="dati territoriali socio economici pronti per la stampa in 3D" /></figure>

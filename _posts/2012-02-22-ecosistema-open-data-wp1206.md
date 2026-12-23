@@ -11,6 +11,7 @@ tags:
   - "catalizzatore"
   - "ecosistema"
   - "open data"
+image: "/assets/images/wordpress/2012/02/odata_ecosystem2-300x203.jpg"
 ---
 
 Molte delle discussioni intorno al concetto open data fanno emergere quelli che sono i prodotti finali: articoli, infografiche, mashup, trasparenza verso i cittadini, servizi ...

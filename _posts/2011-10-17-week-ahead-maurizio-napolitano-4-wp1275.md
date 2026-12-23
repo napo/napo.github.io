@@ -7,6 +7,7 @@ original_url: "https://de.straba.us/week-ahead-maurizio-napolitano-4/"
 render_with_liquid: false
 categories:
   - "okfn"
+image: "http://task3.cc/wp-content/uploads/2011/10/datapkg-gui-first-attempt.png"
 ---
 
 <p><strong>Last week</strong></p>

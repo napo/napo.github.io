@@ -11,6 +11,7 @@ tags:
   - "licenze"
   - "opendata"
   - "regione abruzzo"
+image: "http://de.straba.us/wp-content/uploads/2015/08/licenze_regione_abruzzo.png"
 ---
 
 Se al supermercato chiedo il prosciutto cotto e mi incartano la mortadella (o viceversa), di sicuro non sono contento. Il commesso potrebbe avere anche la faccia tosta di dire "<em>Ma dai! Cosa cambia! Sono buoni entrambi con qualche piccola differenza</em>".

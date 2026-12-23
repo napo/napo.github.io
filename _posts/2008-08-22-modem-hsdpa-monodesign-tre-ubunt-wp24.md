@@ -11,6 +11,7 @@ tags:
   - "hsdpa"
   - "tre"
   - "ubuntu"
+image: "/assets/images/wordpress/2008/08/modem_momodesignmd.jpg"
 ---
 
 <a href='/assets/images/wordpress/2008/08/modem_momodesignmd.jpg'><img src="/assets/images/wordpress/2008/08/modem_momodesignmd.jpg" alt="" title="modem_momodesignmd" width="168" height="208" class="alignnone size-medium wp-image-25" /></a>

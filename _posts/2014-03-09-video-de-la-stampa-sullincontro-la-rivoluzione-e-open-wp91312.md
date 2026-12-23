@@ -14,6 +14,7 @@ tags:
   - "open access"
   - "open data"
   - "openstreetmap"
+image: "/assets/images/wordpress/2014/03/1530521_10151984311233869_1051509796_n.jpg"
 ---
 
 <figure class="featured-image"><img src="/assets/images/wordpress/2014/03/1530521_10151984311233869_1051509796_n.jpg" alt="video de La Stampa sull&#39;incontro &quot;La Rivoluzione (è) Open&quot;" /></figure>

@@ -17,6 +17,7 @@ tags:
   - "opendata"
   - "openstreetmap"
   - "osm"
+image: "/assets/images/medium/c4ee16ae63989f29.png"
 ---
 
 <!-- wp:paragraph -->

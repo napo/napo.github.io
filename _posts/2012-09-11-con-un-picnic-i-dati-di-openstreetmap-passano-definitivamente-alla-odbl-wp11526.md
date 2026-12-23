@@ -11,6 +11,7 @@ tags:
   - "odbl"
   - "openstreetmap"
   - "osm"
+image: "http://blog.osmfoundation.org/wp-content/uploads/2012/09/icanhazpicnic.jpg"
 ---
 
 Hello OpenStreetMap-pers,

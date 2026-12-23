@@ -14,6 +14,7 @@ tags:
   - "opendata"
   - "slotmachines"
   - "vlt"
+image: "/assets/images/medium/6e683c2b735a6212.jpg"
 ---
 
 <!-- wp:paragraph -->

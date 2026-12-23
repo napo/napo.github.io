@@ -13,6 +13,7 @@ tags:
   - "maps"
   - "osm"
   - "video"
+image: "/assets/images/wordpress/2012/07/318016866_640.jpg"
 ---
 
 <figure class="featured-image"><img src="/assets/images/wordpress/2012/07/318016866_640.jpg" alt="evoluzione di openstreetmap in Alto Adige/Südtirol" /></figure>

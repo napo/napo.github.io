@@ -14,6 +14,7 @@ tags:
   - "openstreetmap"
   - "protezione civile"
   - "terremoto"
+image: "http://de.straba.us/wp-content/uploads/2016/08/amatrice_building-300x221.png"
 ---
 
 Oltre 50 persone stanno dedicando il loro tempo ad aggiornare le mappe dei luoghi colpiti dal terremoto, in provincia di Rieti. Tutti i dati e le mappe forniti dalla comunità possono rappresentare un importante aiuto per i soccorritori.

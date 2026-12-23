@@ -11,6 +11,7 @@ tags:
   - "bias"
   - "big data"
   - "illusion"
+image: "/assets/images/wordpress/2013/05/algorithmic-illusions-hidden-biases-of-big-data.jpg"
 ---
 
 <figure class="featured-image"><img src="/assets/images/wordpress/2013/05/algorithmic-illusions-hidden-biases-of-big-data.jpg" alt="Algorithmic Illusions: Hidden Biases of Big Data" /></figure>

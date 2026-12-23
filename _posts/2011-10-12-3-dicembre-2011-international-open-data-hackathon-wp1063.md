@@ -12,6 +12,7 @@ tags:
   - "italia"
   - "okfn"
   - "opendata"
+image: "http://it.okfn.org/files/2011/10/international_opendata_hackton1.png"
 ---
 
 (testo liberamente tradotto e riassunto dal sito ufficiale dell'iniziativa)

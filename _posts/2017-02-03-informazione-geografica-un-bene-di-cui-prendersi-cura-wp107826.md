@@ -15,6 +15,7 @@ tags:
   - "openstreetmap"
   - "osm"
   - "tedxsiena"
+image: "https://de.straba.us/wp-content/uploads/2017/02/informazione-geografica-un-bene.jpg"
 ---
 
 <figure class="featured-image"><img src="https://de.straba.us/wp-content/uploads/2017/02/informazione-geografica-un-bene.jpg" alt="Informazione geografica: un bene di cui prendersi cura" /></figure>

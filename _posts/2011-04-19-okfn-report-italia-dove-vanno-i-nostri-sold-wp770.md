@@ -12,6 +12,7 @@ tags:
   - "okfn"
   - "open data"
   - "open spending"
+image: "/assets/images/wordpress/2011/04/open_spending_italy.png"
 ---
 
 Open  Spending - <a href="http://www.openspending.org/">http://www.openspending.org</a> - è un progetto di <a href="http://okfn.org/">Open Knowledge Foundation</a> che mappa le spese del denaro pubblico sulla base dei dati resi pubblici nato dall'esperienza di <a href="http://wheredoesmymoneygo.org/">Where Does My Money Go?</a>

@@ -14,6 +14,7 @@ tags:
   - "fvg"
   - "osm"
   - "toponomi friuliani"
+image: "/assets/images/wordpress/2011/11/fvg-300x249.jpg"
 ---
 
 <a href="http://www.mapefurlane.eu/"><img src="/assets/images/wordpress/2011/11/fvg-300x249.jpg" alt="" title="fvg" width="300" height="249" class="alignleft size-medium wp-image-1109" /></a>Grazie al lavoro di Andrea "<a href="http://www.openstreetmap.org/user/Klenje">Klenje</a>" Decorte ora è disponibile una mappa di OpenStreetMap della regione Friuli Venezia Giulia in friulano - <a href="http://www.mapefurlane.eu/">http://www.mapefurlane.eu/</a>

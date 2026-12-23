@@ -14,6 +14,7 @@ tags:
   - "odbl"
   - "opendata"
   - "osm"
+image: "/assets/images/wordpress/2011/02/3332644561_c9d5041d02.jpg"
 ---
 
 Il blog post <a href="http://creativecommons.org/weblog/entry/26283">http://creativecommons.org/weblog/entry/26283</a> "<a href="http://creativecommons.org/weblog/entry/26283">CC and data[bases]: huge in 2011, what you can do" (CC ae dati(base)</a>" (creative commons e dati/database: un enormità nel 2011, cosa si può fare")  comincia con questa immagine

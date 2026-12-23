@@ -16,6 +16,7 @@ tags:
   - "mappe"
   - "maps"
   - "osm"
+image: "/assets/images/wordpress/2011/10/tappa_giro_italia-300x193.png"
 ---
 
 <a href="/assets/images/wordpress/2011/10/tappa_giro_italia.png"><img class="size-medium wp-image-1082 alignleft" title="tappa_giro_italia" src="/assets/images/wordpress/2011/10/tappa_giro_italia-300x193.png" alt="http://images2.gazzettaobjects.it/static_images/ciclismo/giroditalia/2012/tappa_19_S03.jpg" width="300" height="193" /></a><em>"Le mappe ufficiali del Giro d'Italia usano OSM</em>" questo è il titolo dell'email scelta da <a href="http://wiki.openstreetmap.org/wiki/User:Alessioz">Alessio Zanol</a> per<a href="http://lists.openstreetmap.org/pipermail/talk-it/2011-October/024644.html"> informare la comunità italiana</a> che, sul sito della Gazzetta dello Sport, le mappe della famosissima competizione in bicicletta sono basate su OpenStreetMap.

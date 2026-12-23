@@ -15,6 +15,7 @@ tags:
   - "wikipedia"
   - "wikipediano"
   - "wikipedianoinresidenza"
+image: "https://de.straba.us/wp-content/uploads/2020/08/Sala-degli-affreschi_750.jpeg"
 ---
 
 <!-- wp:heading -->

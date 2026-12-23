@@ -11,6 +11,7 @@ tags:
   - "bash"
   - "booklet"
   - "software libero"
+image: "http://de.straba.us/wp-content/uploads/2009/06/booklet1.png"
 ---
 
 <p>

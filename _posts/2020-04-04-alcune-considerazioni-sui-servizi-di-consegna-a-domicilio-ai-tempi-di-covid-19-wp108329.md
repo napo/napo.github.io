@@ -16,6 +16,7 @@ tags:
   - "negozi"
   - "opendata"
   - "Social Innovation"
+image: "https://de.straba.us/wp-content/uploads/2020/04/index.jpeg"
 ---
 
 <figure class="featured-image"><img src="https://de.straba.us/wp-content/uploads/2020/04/index.jpeg" alt="alcune considerazioni sui servizi di consegna a domicilio ai tempi di covid-19" /></figure>

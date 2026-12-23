@@ -13,6 +13,7 @@ tags:
   - "maps"
   - "open data"
   - "python"
+image: "http://de.straba.us/wp-content/uploads/2015/01/fabbricato_umbria_wgs84-300x276.png"
 ---
 
 Per colpa di <a href="https://twitter.com/aborruso">Andrea Borruso</a> e <a href="https://twitter.com/simonecortesi">Simone Cortesi</a> mi sono messo a guardare le<a href="http://resources.arcgis.com/en/help/arcgis-rest-api/index.html"> ArcGIS Rest API.</a>

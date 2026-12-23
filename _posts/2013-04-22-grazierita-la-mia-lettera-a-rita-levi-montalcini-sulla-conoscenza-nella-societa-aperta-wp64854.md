@@ -17,6 +17,7 @@ tags:
   - "open science"
   - "rita levi montalcini"
   - "worldwiderome"
+image: "/assets/images/wordpress/2013/04/m2.png"
 ---
 
 <p><img alt="" src="/assets/images/wordpress/2013/04/m2.png" width="300" height="241"></p>

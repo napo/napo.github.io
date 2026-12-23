@@ -11,6 +11,7 @@ tags:
   - "cfp"
   - "cucina"
   - "superpoteri"
+image: "/assets/images/medium/24f5ce2efbcd21db.jpg"
 ---
 
 <!-- wp:paragraph {"dropCap":true} -->

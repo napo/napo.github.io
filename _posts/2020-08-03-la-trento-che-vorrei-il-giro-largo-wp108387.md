@@ -13,6 +13,7 @@ tags:
   - "book"
   - "Social Innovation"
   - "trento"
+image: "https://de.straba.us/wp-content/uploads/2020/08/trento_che_vorrei_front.png"
 ---
 
 <figure class="featured-image"><img src="https://de.straba.us/wp-content/uploads/2020/08/trento_che_vorrei_front.png" alt="la Trento che vorrei: il giro largo" /></figure>

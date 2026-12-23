@@ -14,6 +14,7 @@ tags:
   - "humanitarian openstreetmap team"
   - "kathmandu"
   - "nepal"
+image: "http://www.chefuturo.it/wp-content/uploads/2015/05/nepal.jpg"
 ---
 
 <p style="text-align: justify">Ieri un&#8217;altra terribile scossa in Nepal. Ricordo quando mia moglie Lihua mi ha mostrato alcune settimane fa il suo iPad, aperto su <a href="http://weibo.com/">Weibo</a> (un sito microblogging cinese ispirato da Twitter e Facebook). Sono venuto a sapere da lei cosa era accaduto a Kathmandu, dalle immagini drammatiche del suo iPad. Era preoccupata: quando c&#8217;era stato il terremoto di <a href="https://en.wikipedia.org/wiki/2008_Sichuan_earthquake">Sichuan</a> in Cina lei aveva da poco iniziato la sua avventura in Europa e l&#8217;unico modo per comunicare con gli amici di Chengdu era tramite <a href="http://im.qq.com/">QQ</a> (un software di istant messanging).</p>

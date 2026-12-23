@@ -11,6 +11,7 @@ tags:
   - "osm"
   - "osmit"
   - "padova"
+image: "/assets/images/wordpress/2011/10/logo_osmit500.png"
 ---
 
 <a href="http://conf.openstreetmap.it"><img class="size-full wp-image-1043" title="logo_osmit500" src="/assets/images/wordpress/2011/10/logo_osmit500.png" alt="" width="500" height="213" /></a>

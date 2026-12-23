@@ -7,6 +7,7 @@ original_url: "https://de.straba.us/opendata-day-2014-19-maratone-civiche-per-li
 render_with_liquid: false
 categories:
   - "opendata"
+image: "/assets/images/wordpress/2014/02/logo.png"
 ---
 
 <p style="text-align: justify">Uno degli aspetti più affascinanti dell&#8217;open data è quello legato alle comunità che lo abbracciano. Essendo i dati alla base della gerarchia della conoscenza, l&#8217;effetto che si ottiene è di avere un pubblico variegato composto da hacker e decisori politici, da imprenditori e cittadini attivi, da politici e giornalisti, designer e studenti ecc&#8230;<br />

@@ -13,6 +13,7 @@ tags:
   - "elisoccorso"
   - "open data"
   - "ortofoto"
+image: "/assets/images/wordpress/2011/11/crisis_camp_italy.jpg"
 ---
 
 <a href="http://crisiscampitaly.wordpress.com/"><img class="alignnone size-full wp-image-1122" title="crisis_camp_italy" src="/assets/images/wordpress/2011/11/crisis_camp_italy.jpg" alt="" width="500" height="101" /></a>

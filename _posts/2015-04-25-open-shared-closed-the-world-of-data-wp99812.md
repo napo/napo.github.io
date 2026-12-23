@@ -12,6 +12,7 @@ tags:
   - "odi"
   - "shared data"
   - "video opendata"
+image: "https://de.straba.us/wp-content/uploads/2015/04/open-shared-closed-the-world-of.jpg"
 ---
 
 <figure class="featured-image"><img src="https://de.straba.us/wp-content/uploads/2015/04/open-shared-closed-the-world-of.jpg" alt="Open / Shared / Closed: The world of data" /></figure>

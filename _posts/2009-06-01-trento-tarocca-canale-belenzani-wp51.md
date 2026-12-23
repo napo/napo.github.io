@@ -10,6 +10,7 @@ categories:
 tags:
   - "gimp"
   - "trento"
+image: "http://farm3.static.flickr.com/2466/3580066420_c1f18bdb4b.jpg"
 ---
 
 <div style="text-align: left; padding: 3px;">

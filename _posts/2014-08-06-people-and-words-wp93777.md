@@ -7,6 +7,7 @@ original_url: "https://de.straba.us/people-and-words/"
 render_with_liquid: false
 categories:
   - "me"
+image: "/assets/images/wordpress/2014/08/people.jpg"
 ---
 
 <img src="/assets/images/wordpress/2014/08/people.jpg" alt="people" width="400" height="266" class="aligncenter size-full wp-image-93778" />

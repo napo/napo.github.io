@@ -11,6 +11,7 @@ tags:
   - "helsinki"
   - "okfestival"
   - "video"
+image: "/assets/images/wordpress/2013/01/396048443_640.jpg"
 ---
 
 <figure class="featured-image"><img src="/assets/images/wordpress/2013/01/396048443_640.jpg" alt="OKfestival 2012 | Helsinki Finland" /></figure>

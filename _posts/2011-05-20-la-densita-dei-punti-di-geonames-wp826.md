@@ -9,6 +9,7 @@ categories:
   - "maps"
 tags:
   - "geonames"
+image: "/assets/images/wordpress/2011/05/Geonames4-1024x512.png"
 ---
 
 I ragazzi di floating sheep hanno preso tutti i dati di geonames e visualizzati su una mappa.

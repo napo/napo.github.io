@@ -22,6 +22,7 @@ tags:
   - "Trentino"
   - "trentino open data"
   - "trento"
+image: "/assets/images/wordpress/2012/02/comunicatopat_394-300x159.png"
 ---
 
 <blockquote>La delibera a firma del presidente Lorenzo Dellai è stata approvata stamani dalla giunta provinciale

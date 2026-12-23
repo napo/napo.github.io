@@ -7,6 +7,7 @@ original_url: "https://de.straba.us/vi-racconto-il-summit-mondiale-sugli-open-da
 render_with_liquid: false
 categories:
   - "opendata"
+image: "/assets/images/wordpress/2014/11/odi_summint.png"
 ---
 
 <p style="text-align: justify">Si è concluso da pochi giorni l&#8217;<a href="http://summit.theodi.org" target="_blank">ODI Summit</a> &#8211; evento annuale (arrivato alla sua seconda edizione) di resoconto delle attività dell&#8217;ODI, ovvero Open Data Institute &#8211; e ancora vivo dell&#8217;energia che ho ricevuto in quella giornata di Londra.</p>

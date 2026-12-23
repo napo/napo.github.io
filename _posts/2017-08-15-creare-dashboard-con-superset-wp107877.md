@@ -20,6 +20,7 @@ tags:
   - "python"
   - "superset"
   - "tutorial"
+image: "https://de.straba.us/wp-content/uploads/2017/08/Selezione_206.png"
 ---
 
 <figure class="featured-image"><img src="https://de.straba.us/wp-content/uploads/2017/08/Selezione_206.png" alt="Creare dashboard con Superset" /></figure>

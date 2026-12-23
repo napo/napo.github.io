@@ -14,6 +14,7 @@ tags:
   - "Olivier H. Beauchesne"
   - "ricerca"
   - "Science-Metrix"
+image: "/assets/images/wordpress/2011/02/collabo1-150x150.jpg"
 ---
 
 <a href="http://olihb.com/about/">Olivier H. Beauchesne</a> - ricercatore presso <a href="http://www.science-metrix.com/">Science-Metrix</a> dopo aver visto la <a href="http://de.straba.us/2010/12/14/visualizzazione-rete-di-relazioni-di-amicizie-in-facebook/">mappa delle relazioni di amicizie di facebook</a> creata da <a href="http://www.facebook.com/paulgb">Paul Butler</a> (stagista presso Facebook) , si è subito convinto che, con i dati in possesso per l'azienda per cui lavora avrebbe potutto creare un qualcosa di analogo.

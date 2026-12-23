@@ -10,6 +10,7 @@ categories:
 tags:
   - "studio ghibli"
   - "toonz"
+image: "http://de.straba.us/wp-content/uploads/2016/03/animazione_open_toonz_11-27.png"
 ---
 
 Oggi comincia a Tokyo <a href="https://www.anime-japan.jp/en/">Anime Japan</a>, la più importante convention dedicata agli <a href="https://it.wikipedia.org/wiki/Anime">Anime</a> (i cartoni animati giapponesi). Molte saranno le novità che gli appassionati del settore avranno modo di scoprire.

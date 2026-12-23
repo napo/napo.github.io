@@ -22,6 +22,7 @@ tags:
   - "riuso"
   - "stefano salvador"
   - "udine"
+image: "/assets/images/wordpress/2013/08/road_book_caar.jpg"
 ---
 
 <figure class="featured-image"><img src="/assets/images/wordpress/2013/08/road_book_caar.jpg" alt="Road book ciclistico della Provincia di Udine con mappe OpenStreetMap" /></figure>

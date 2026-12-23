@@ -17,6 +17,7 @@ tags:
   - "openstreetmap"
   - "osm"
   - "violazioni"
+image: "/assets/images/wordpress/2014/07/path3050-300x243.png"
 ---
 
 <figure class="wp-caption"><a href="/assets/images/wordpress/2014/07/path3050.png" target="_new"><img class="wp-image-93522 size-medium" src="/assets/images/wordpress/2014/07/path3050-300x243.png" alt="" width="300" height="243" /></a> il duomo di messina attraversato da una strada su sito agenzia entrate</figure>

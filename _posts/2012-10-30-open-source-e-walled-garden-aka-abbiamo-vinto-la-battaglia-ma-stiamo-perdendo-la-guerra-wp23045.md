@@ -12,6 +12,7 @@ tags:
   - "furieri"
   - "gfoss.it"
   - "linuxday"
+image: "/assets/images/wordpress/2012/10/sandrofurieri-237x300.jpg"
 ---
 
 <img class="alignleft  wp-image-23200" title="sandrofurieri" src="/assets/images/wordpress/2012/10/sandrofurieri-237x300.jpg" alt="" width="85" height="108" />Pubblico una email di Sandro Furieri, presidente dell'associazione <a href="http://gfoss.it">GFOSS.it</a>, sviluppatore di <a href="http://www.gaia-gis.it/gaia-sins/index.html">Spatialite</a> e <a href="http://www.opengeospatial.org/ogc/members">membro dell'Open Geo Spatial Consortium</a>.

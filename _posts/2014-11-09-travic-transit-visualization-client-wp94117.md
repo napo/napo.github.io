@@ -18,6 +18,7 @@ tags:
   - "tpl"
   - "trasporto pubblico"
   - "travic"
+image: "/assets/images/wordpress/2014/11/travic.png"
 ---
 
 <figure class="featured-image"><img src="/assets/images/wordpress/2014/11/travic.png" alt="TRAVIC - Transit Visualization Client" /></figure>

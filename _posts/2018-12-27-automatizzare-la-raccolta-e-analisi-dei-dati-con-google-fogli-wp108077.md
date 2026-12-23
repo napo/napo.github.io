@@ -16,6 +16,7 @@ tags:
   - "howto"
   - "open data"
   - "recipe"
+image: "https://de.straba.us/wp-content/uploads/2018/12/1W-6_Q60DJ8siqyvQnUCjfQ.png"
 ---
 
 <figure class="featured-image"><img src="https://de.straba.us/wp-content/uploads/2018/12/1W-6_Q60DJ8siqyvQnUCjfQ.png" alt="Automatizzare la raccolta e analisi dei dati con Google Fogli" /></figure>

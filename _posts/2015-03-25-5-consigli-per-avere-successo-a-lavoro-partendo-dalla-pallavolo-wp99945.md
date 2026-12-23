@@ -14,6 +14,7 @@ tags:
   - "people management"
   - "velasco"
   - "volley"
+image: "https://de.straba.us/wp-content/uploads/2015/04/volley-jr.femm_.esulta935.jpg"
 ---
 
 <figure class="featured-image"><img src="https://de.straba.us/wp-content/uploads/2015/04/volley-jr.femm_.esulta935.jpg" alt="5 consigli per avere successo a lavoro (partendo dalla pallavolo)" /></figure>

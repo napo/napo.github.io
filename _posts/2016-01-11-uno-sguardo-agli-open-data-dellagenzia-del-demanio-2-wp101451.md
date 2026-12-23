@@ -13,6 +13,7 @@ tags:
   - "mappe"
   - "opendata"
   - "opendemanio"
+image: "http://de.straba.us/wp-content/uploads/2016/01/opendtademanio.png?resize=398%2C296"
 ---
 
 Luglio 2015 – l’Agenzia del Demanio lancia il portale open data <a href="http://dati.agenziademanio.it/">dati.agenziademanio.it</a> e subito se ne discute sulla mailing list di <a href="https://groups.google.com/d/msg/spaghettiopendata/3urxhbaSwqk/bG5iTolCCwAJ">Spaghetti Open Data</a>.

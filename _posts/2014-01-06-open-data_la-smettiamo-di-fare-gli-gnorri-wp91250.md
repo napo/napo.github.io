@@ -14,6 +14,7 @@ tags:
   - "licenze"
   - "open data"
   - "violazione"
+image: "/assets/images/wordpress/2014/01/2442276193_340c132754_z.jpg"
 ---
 
 <figure class="wp-caption"><a href="http://www.flickr.com/photos/alinababafriend/2442276193/"><img class="size-full wp-image-91251" alt="immagine di alina rilasciata in cc-by-sa-nc" src="/assets/images/wordpress/2014/01/2442276193_340c132754_z.jpg" width="640" height="158" /></a> immagine di <a href="http://www.flickr.com/photos/alinababafriend/">alina</a> rilasciata in cc-by-sa-nc</figure>

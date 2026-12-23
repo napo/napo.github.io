@@ -12,6 +12,7 @@ tags:
   - "ICTDays"
   - "Tim Bernes-Lee"
   - "trento"
+image: "/assets/images/wordpress/2013/03/Tim-Berners-Lee.jpg"
 ---
 
 <figure class="featured-image"><img src="/assets/images/wordpress/2013/03/Tim-Berners-Lee.jpg" alt="Ehi! A Trento ci sono gli ICTDays (= 22/03 Tim Bernes-Lee a Trento)" /></figure>

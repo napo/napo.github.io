@@ -14,6 +14,7 @@ tags:
   - "solution"
   - "spoiler"
   - "worldle"
+image: "/assets/images/medium/6036505530b5d8e6.png"
 ---
 
 <!-- wp:paragraph -->

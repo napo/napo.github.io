@@ -13,6 +13,7 @@ tags:
   - "open data"
   - "open format"
   - "open source"
+image: "http://de.straba.us/wp-content/uploads/2015/03/robot-placeholder-300x166.png"
 ---
 
 <a href="https://documentfreedom.org/"><img class="aligncenter size-medium wp-image-97299" src="http://de.straba.us/wp-content/uploads/2015/03/robot-placeholder-300x166.png" alt="robot-placeholder" width="300" height="166" /></a>

@@ -10,6 +10,7 @@ categories:
 tags:
   - "dropbox"
   - "quiz"
+image: "/assets/images/wordpress/2011/01/slayer-291x300.png"
 ---
 
 <a href="https://www.dropbox.com/dropquest2011/finish_line"><img class="size-medium wp-image-613  alignleft" title="slayer" src="/assets/images/wordpress/2011/01/slayer-291x300.png" alt="" width="291" height="300" /></a>

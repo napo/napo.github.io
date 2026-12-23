@@ -10,6 +10,7 @@ categories:
   - "sonet"
 tags:
   - "wikipedia"
+image: "http://onlinemba.com.s3.amazonaws.com/wikipedia.jpg"
 ---
 
 <a href="http://www.onlinemba.com/blog/15-interesting-facts-about-wikipedia"><img src="http://onlinemba.com.s3.amazonaws.com/wikipedia.jpg" alt="Online MBA Rankings" width="500"  border="0" /></a><br />Via: <a href="http://www.onlinemba.com/">Online MBA Rankings</a>

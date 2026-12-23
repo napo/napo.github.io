@@ -13,6 +13,7 @@ tags:
   - "gis"
   - "opensource"
   - "spatialite"
+image: "/assets/images/medium/d33757977570c555.png"
 ---
 
 <!-- wp:heading -->

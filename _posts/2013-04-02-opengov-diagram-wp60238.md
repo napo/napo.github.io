@@ -10,6 +10,7 @@ categories:
 tags:
   - "diagram"
   - "open government"
+image: "/assets/images/wordpress/2013/04/opengovdiagram.jpg"
 ---
 
 <figure class="wp-caption"><a href="/assets/images/wordpress/2013/04/opengovdiagram.jpg"><img class=" wp-image-60239  " alt="http://www.flickr.com/photos/46274765@N07/8600245980/in/photostream" src="/assets/images/wordpress/2013/04/opengovdiagram.jpg" width="1434" height="1014" /></a> Open Government Diagram</figure>

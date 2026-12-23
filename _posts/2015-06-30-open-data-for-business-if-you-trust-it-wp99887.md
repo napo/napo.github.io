@@ -13,6 +13,7 @@ tags:
   - "finodex"
   - "idee"
   - "open data"
+image: "https://de.straba.us/wp-content/uploads/2015/06/finodex-open-data-for-business-if-you-trust-it-10-638.jpg"
 ---
 
 <figure class="featured-image"><img src="https://de.straba.us/wp-content/uploads/2015/06/finodex-open-data-for-business-if-you-trust-it-10-638.jpg" alt="Open Data for Business (if you trust it)" /></figure>

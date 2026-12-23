@@ -11,6 +11,7 @@ categories:
 tags:
   - "odbl"
   - "parigi"
+image: "/assets/images/wordpress/2010/12/800px-Panorama_Paris_December_2007.jpg"
 ---
 
 <img src="/assets/images/wordpress/2010/12/800px-Panorama_Paris_December_2007.jpg" alt="" title="Panorama Parigi - Dicembre 2007" width="500" class="alignnone size-full wp-image-543" />

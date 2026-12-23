@@ -13,6 +13,7 @@ tags:
   - "c9"
   - "promozione"
   - "volley"
+image: "https://de.straba.us/wp-content/uploads/2015/05/succedesoloachicicrede-e1431373359893.jpg"
 ---
 
 <figure class="featured-image"><img src="https://de.straba.us/wp-content/uploads/2015/05/succedesoloachicicrede-e1431373359893.jpg" alt="Succede solo a chi ci crede (aka promozione in B2)" /></figure>

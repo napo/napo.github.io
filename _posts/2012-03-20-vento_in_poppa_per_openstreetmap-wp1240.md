@@ -16,6 +16,7 @@ tags:
   - "new york times"
   - "switch2osm"
   - "world bank"
+image: "/assets/images/wordpress/2012/03/The_New_York_Times.png"
 ---
 
 <a href="/assets/images/wordpress/2012/03/The_New_York_Times.png"><img class="size-full wp-image-1241 alignright" title="The_New_York_Times" src="/assets/images/wordpress/2012/03/The_New_York_Times.png" alt="" width="190" height="32" /></a>Con l'articolo "<a href="http://www.nytimes.com/2012/03/20/technology/many-sites-chart-a-new-course-as-google-expands-fees.html">Facing Fees, Some Sites Are Bypassing Google Maps</a>" (<em>davanti ai costi, alcuni siti decidono di abbandonare Google Maps</em>), il New York Times racconta di come il mondo delle mappe online stia piano piano abbandonando il servizio di Google Maps.

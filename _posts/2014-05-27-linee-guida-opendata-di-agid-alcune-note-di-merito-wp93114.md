@@ -15,6 +15,7 @@ tags:
   - "odi"
   - "opendata"
   - "openstreetmap"
+image: "/assets/images/wordpress/2014/05/opendata.png"
 ---
 
 <a href="/assets/images/wordpress/2014/05/opendata.png"><img class="size-full wp-image-93115 alignright" alt="opendata" src="/assets/images/wordpress/2014/05/opendata.png" width="220" height="200" /></a>27 Maggio 2014:<a href="http://www.agid.gov.it"> Agenzia per l'Italia Digitale</a> ha pubblicato la nuova versione delle "<a href="http://www.agid.gov.it/notizie/linee-guida-valorizzazione-patrimonio-informativo-pubblico-edizione-2014">Linee guida valorizzazione patrimonio informativo pubblico - edizione 2014</a>".

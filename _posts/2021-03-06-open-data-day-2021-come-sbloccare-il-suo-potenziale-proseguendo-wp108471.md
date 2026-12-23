@@ -12,6 +12,7 @@ tags:
   - "opendataday"
   - "terza ondata"
   - "thegovlab"
+image: "https://de.straba.us/wp-content/uploads/2021/03/schema_terza_ondata-1.jpg"
 ---
 
 <figure class="featured-image"><img src="https://de.straba.us/wp-content/uploads/2021/03/schema_terza_ondata-1.jpg" alt="Open Data Day 2021: come proseguire sbloccando il suo potenziale?" /></figure>

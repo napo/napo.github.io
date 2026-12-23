@@ -22,6 +22,7 @@ tags:
   - "PUMS"
   - "SDG"
   - "un"
+image: "https://de.straba.us/wp-content/uploads/2022/12/Clusters.png"
 ---
 
 <figure class="featured-image"><img src="https://de.straba.us/wp-content/uploads/2022/12/Clusters.png" alt="Il motivo per cui siamo finalisti alla challenge OSS4SDG delle Nazioni Unite e Commissione Europea" /></figure>

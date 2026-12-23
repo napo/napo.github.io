@@ -15,6 +15,7 @@ tags:
   - "howto"
   - "lezione"
   - "tassonomia bloom"
+image: "/assets/images/medium/5a02f20f1c2a4a39.jpg"
 ---
 
 <p style="text-align: justify">A scuola non ero per niente un bravo studente. Il mio rendimento non era mai costante, anzi, tendeva a stare sotto la media, piuttosto che eccellere.<br />

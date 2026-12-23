@@ -12,6 +12,7 @@ tags:
   - "cc0"
   - "geodati"
   - "simplegeo"
+image: "/assets/images/wordpress/2011/04/simplegeo-300x298.png"
 ---
 
 SimpleGeo - azienda statunitense nota per progetti come PolyMaps - http://polymaps.org/ e per i suoi servizi di cloud computing per smartphone e applicazioni web - https://simplegeo.com/products/ - annuncia dal proprio blog - <a href="http://blog.simplegeo.com/2011/04/20/open-places-data/">http://blog.simplegeo.com/2011/04/20/open-places-data/</a> -  la scelta di utilizzare la licenza <a href="http://creativecommons.org/publicdomain/zero/1.0/">Creative Commons 0</a> “No Copyright”.

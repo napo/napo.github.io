@@ -12,6 +12,7 @@ tags:
   - "open data"
   - "openstreetmap"
   - "pompeii"
+image: "/assets/images/wordpress/2013/09/pompeii_3d.png"
 ---
 
 <figure class="featured-image"><img src="/assets/images/wordpress/2013/09/pompeii_3d.png" alt="OpenStreetMap e Pompeii - storia di un mapping party " /></figure>

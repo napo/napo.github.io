@@ -13,6 +13,7 @@ tags:
   - "appsforitaly"
   - "enel"
   - "opendata"
+image: "/assets/images/wordpress/2011/09/enel_odata_mini_cc.png"
 ---
 
 <img class="alignleft size-full wp-image-992" title="enel_odata_mini_cc" src="/assets/images/wordpress/2011/09/enel_odata_mini_cc.png" alt="" width="189" height="110" />Era il 28 agosto 2011 quando <a href="http://data.enel.com/">ENEL apriva il suo portale dei dati</a> utilizzando la parola <em>open data</em> questo non piacque a molti attivisti del movimento.

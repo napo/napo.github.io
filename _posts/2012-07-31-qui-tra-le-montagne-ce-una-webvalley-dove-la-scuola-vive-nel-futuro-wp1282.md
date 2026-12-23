@@ -15,6 +15,7 @@ tags:
   - "research"
   - "scuola"
   - "webvalley. che futuro"
+image: "/assets/images/wordpress/2012/07/logo_webvalley.png"
 ---
 
 <img class=" wp-image-1283 alignright" title="logo_webvalley" src="/assets/images/wordpress/2012/07/logo_webvalley.png" alt="" width="252" height="127" />Avevo 14 anni quando, scendendo a piedi dalla collina di Povo sopra Trento, passai davanti ad un edificio che in quel contesto sembrava qualcosa di fantascientifico. Il fatto che lo fosse per davvero era scritto proprio sulla porta di ingresso: “IRST – Istituto Ricerca Scientifica e Tecnologica”. Così quel giorno mi dissi: “Ma io … io voglio lavorare qui un giorno”.

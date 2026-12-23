@@ -14,6 +14,7 @@ tags:
   - "facebook"
   - "R"
   - "social graph"
+image: "/assets/images/wordpress/2010/12/fb-relationships-full-1024x509.jpg"
 ---
 
 <a href="/assets/images/wordpress/2010/12/fb-relationships-full.jpg"><img src="/assets/images/wordpress/2010/12/fb-relationships-full-1024x509.jpg" alt="" title="fb-relationships-full" width="500" class="aligncenter size-large wp-image-534" /></a>

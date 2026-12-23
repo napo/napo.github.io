@@ -16,6 +16,7 @@ tags:
   - "openstreetmap. stadio euganeo"
   - "padova"
   - "vasco rossi"
+image: "http://de.straba.us/wp-content/uploads/2015/07/errore_gmaps.png"
 ---
 
 14 Luglio 2015, il Mattino di Padova titola "<a href="http://mattinopadova.gelocal.it/padova/cronaca/2015/07/14/news/errore-di-google-maps-i-fan-di-vasco-arrivano-a-este-1.11774973?ref=fbfmp">Errore di Google Maps, i fan di Vasco arrivano a Este</a>"<a href="http://mattinopadova.gelocal.it/padova/cronaca/2015/07/14/news/errore-di-google-maps-i-fan-di-vasco-arrivano-a-este-1.11774973?ref=fbfmp"><img class="alignleft wp-image-99904" src="http://de.straba.us/wp-content/uploads/2015/07/errore_gmaps.png" alt="errore_gmaps" width="331" height="409" /></a>.

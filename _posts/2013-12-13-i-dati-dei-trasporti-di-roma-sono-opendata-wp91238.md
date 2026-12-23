@@ -16,6 +16,7 @@ tags:
   - "mobilità"
   - "opendata"
   - "roma"
+image: "/assets/images/wordpress/2013/12/rete_autobus_roma1-300x118.png"
 ---
 
 <a href="/assets/images/wordpress/2013/12/rete_autobus_roma1.png"><img class="aligncenter size-medium wp-image-91240" alt="rete_autobus_roma" src="/assets/images/wordpress/2013/12/rete_autobus_roma1-300x118.png" width="300" height="118" /></a>

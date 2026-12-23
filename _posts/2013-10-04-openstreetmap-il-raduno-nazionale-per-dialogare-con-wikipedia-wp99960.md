@@ -7,6 +7,7 @@ original_url: "https://de.straba.us/openstreetmap-il-raduno-nazionale-per-dialog
 render_with_liquid: false
 categories:
   - "opendata"
+image: "/assets/images/wordpress/2013/10/colosseo_wikipedia-300x182.png"
 ---
 
 La caratteristica principale di Internet è quella di essere in grado di veicolare conoscenza in maniera veloce e in diverse forme. Fra i più famosi progetti in tal senso si distingue <a href="http://it.wikipedia.org" target="_blank">Wikipedia</a>, non solo per i suoi contenuti ma, in particolare, per i processi di condivisione, partecipazione e collaborazione che lo contraddistingue con la sua comunità.<br />

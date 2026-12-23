@@ -12,6 +12,7 @@ tags:
   - "github"
   - "social networking"
   - "sonet"
+image: "http://franck.lumberjaph.net/images/general.png"
 ---
 
 relations graphs of the GitHub communities by programming language and geographical area

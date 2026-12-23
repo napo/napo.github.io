@@ -17,6 +17,7 @@ tags:
   - "openstreetmap"
   - "umap"
   - "wordle"
+image: "/assets/images/medium/f09e35ca2087ba0b.png"
 ---
 
 <!-- wp:paragraph -->

@@ -11,6 +11,7 @@ tags:
   - "guide. manuali"
   - "hot"
   - "osm"
+image: "/assets/images/wordpress/2011/10/learnosm_ita.png"
 ---
 
 <img class="size-full wp-image-1048 alignright" title="learnosm_ita" src="/assets/images/wordpress/2011/10/learnosm_ita.png" alt="" width="463" height="173" />

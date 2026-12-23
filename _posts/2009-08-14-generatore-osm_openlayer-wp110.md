@@ -12,6 +12,7 @@ categories:
 tags:
   - "openlayers"
   - "webmapping"
+image: "http://de.straba.us/wp-content/uploads/2009/08/OSM_SlippyMap_Generator.jpg"
 ---
 
 <br/>

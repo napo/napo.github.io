@@ -18,6 +18,7 @@ tags:
   - "Informatici senza Frontiere"
   - "protezione civile"
   - "RHoK"
+image: "/assets/images/wordpress/2011/06/rhok-trento-300x41.png"
 ---
 
 <a href="http://www.rhok.org/event/trento"><img class="aligncenter size-medium wp-image-844" title="rhok trento" src="/assets/images/wordpress/2011/06/rhok-trento-300x41.png" alt="" width="300" height="41" /></a>

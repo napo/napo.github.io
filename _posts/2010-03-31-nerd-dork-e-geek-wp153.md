@@ -11,6 +11,7 @@ categories:
 tags:
   - "humor"
   - "life style"
+image: "http://i192.photobucket.com/albums/z167/Great_WhiteSnark/Nerd_Dork_Geek_Venn_Diagram.jpg"
 ---
 
 <img alt="" src="http://i192.photobucket.com/albums/z167/Great_WhiteSnark/Nerd_Dork_Geek_Venn_Diagram.jpg" title="Nerd Dork Geek" class="alignnone" width="410" height="384" />

@@ -18,6 +18,7 @@ tags:
   - "ict4g"
   - "RHoK"
   - "risk management"
+image: "/assets/images/wordpress/2011/04/rhok_logo-300x30.png"
 ---
 
 <a href="/assets/images/wordpress/2011/04/rhok_logo.png"><img class="alignleft size-medium wp-image-794" title="rhok_logo" src="/assets/images/wordpress/2011/04/rhok_logo-300x30.png" alt="" width="400" height="40" /></a>

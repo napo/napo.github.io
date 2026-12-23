@@ -11,6 +11,7 @@ categories:
 tags:
   - "open data"
   - "open data global index"
+image: "https://de.straba.us/wp-content/uploads/2015/04/OpenDataIceberg-40035.png"
 ---
 
 <figure class="featured-image"><img src="https://de.straba.us/wp-content/uploads/2015/04/OpenDataIceberg-40035.png" alt="Gli open data nel mondo sono come un iceberg (e l’Italia è ancora sott’acqua)" /></figure>

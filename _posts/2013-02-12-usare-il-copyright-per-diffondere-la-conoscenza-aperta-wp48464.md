@@ -15,6 +15,7 @@ tags:
   - "open source"
   - "software libero"
   - "video"
+image: "/assets/images/wordpress/2013/02/0.jpg"
 ---
 
 <figure class="featured-image"><img src="/assets/images/wordpress/2013/02/0.jpg" alt="Usare il copyright per diffondere la conoscenza aperta" /></figure>

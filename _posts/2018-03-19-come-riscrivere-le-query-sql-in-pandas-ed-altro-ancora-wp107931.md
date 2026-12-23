@@ -14,6 +14,7 @@ tags:
   - "pandas"
   - "python"
   - "sql"
+image: "http://de.straba.us/wp-content/uploads/2018/03/1gKYCyrcudAeE5e5KAbRhBQ.jpeg"
 ---
 
 <blockquote>traduzione dell'articolo "<a href="https://codeburst.io/how-to-rewrite-your-sql-queries-in-pandas-and-more-149d341fc53e">How to rewrite your SQL queries in Pandas, and more</a>" di <a href="https://codeburst.io/@itruong">Irina Truong</a></blockquote>

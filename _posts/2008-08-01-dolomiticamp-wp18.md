@@ -13,6 +13,7 @@ tags:
   - "dolomiticamp"
   - "maps"
   - "rifugio segantini"
+image: "http://www.gnuband.org/images/dolomiticamp.png"
 ---
 
 <img src="http://www.gnuband.org/images/dolomiticamp.png" alt="DolomitiCamp" width="474" height="170" />

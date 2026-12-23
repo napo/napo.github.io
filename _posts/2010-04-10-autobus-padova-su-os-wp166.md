@@ -16,6 +16,7 @@ tags:
   - "padova"
   - "percorsi autobus"
   - "sonet"
+image: "/assets/images/wordpress/2010/04/bus_padova.jpg"
 ---
 
 Tiziano D'Angelo, osmapper attivissimo sulla zona di Padova, da qualche mese ha investito le sue energie per raccogliere le informazioni geolocate del trasporto urbano di Padova.

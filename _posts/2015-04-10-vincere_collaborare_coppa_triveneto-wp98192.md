@@ -13,6 +13,7 @@ tags:
   - "coppa triveneto"
   - "napocoach"
   - "volley"
+image: "http://de.straba.us/wp-content/uploads/2015/04/BXP1356771-300x188.jpg"
 ---
 
 <a href="https://it.wikipedia.org/wiki/Testimone_%28sport%29"><img class="alignright wp-image-98193 size-medium" src="http://de.straba.us/wp-content/uploads/2015/04/BXP1356771-300x188.jpg" alt="testimone" width="300" height="188" /></a>Il record del mondo sui 400 metri è di <a href="https://it.wikipedia.org/wiki/400_metri_piani#Maschili_3">43"18 (Michael Johnson, mondiali Siviglia 1999)</a>, mentre quello della staffetta <a href="https://it.wikipedia.org/wiki/Staffetta_4%C3%97100_metri#Maschili_2">4x100 è di 36"84 (Giamaica, Olimpiadi Londra 2012)</a>. Nel primo caso un atleta ha corso per 400 metri, nel secondo, invece, 4 atleti hanno fatto viaggiare un oggetto, il testimone, sulla stessa distanza.

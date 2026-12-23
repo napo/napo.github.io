@@ -14,6 +14,7 @@ tags:
   - "italy"
   - "ministro"
   - "opendata"
+image: "/assets/images/wordpress/2011/10/logo_dati_gov_it-300x144.png"
 ---
 
 <a href="/assets/images/wordpress/2011/10/logo_dati_gov_it.png"><img src="/assets/images/wordpress/2011/10/logo_dati_gov_it-300x144.png" alt="" title="logo_dati_gov_it" width="300" height="144" class="alignleft size-medium wp-image-1097" /></a><em>"Oggi è una data importante" </em>- questa una delle frasi che il ministro alla funzione pubblica e innovazione del governo italiano utilizzate durante la conferenza stampa di ieri (18 ottobre 2011).

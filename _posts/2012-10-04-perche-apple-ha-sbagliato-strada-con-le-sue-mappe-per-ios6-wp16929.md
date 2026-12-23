@@ -17,6 +17,7 @@ tags:
   - "iphone"
   - "openstreetmap"
   - "osm"
+image: "/assets/images/wordpress/2012/10/map.jpg"
 ---
 
 <p><a href="http://www.palomarweb.com/web/prodotti/crumpled-city"><img class=" wp-image-9562 alignleft" src="/assets/images/wordpress/2012/10/map.jpg" alt="crumbled city" width="360" height="240" /></a>In uno dei miei <a href="http://www.twitter.com/napo/status/248781345885663233">tweet</a> di qualche tempo fa scrivevo: ”Deluso delle mappe di @TomTom in #iOS6? Scaricati una app #OpenStreetMap per il tuo iPhone o iPad: <a title="Apple iOS Wiki openstreet map" href="http://wiki.openstreetmap.org/wiki/IOS" target="_blank">http://wiki.openstreetmap.org/wiki/IOS</a>“.</p>

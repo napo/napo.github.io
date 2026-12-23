@@ -16,6 +16,7 @@ tags:
   - "opensource"
   - "wuhan"
   - "wuhan2020"
+image: "/assets/images/medium/e277ab1cd0f8acd0.png"
 ---
 
 <!-- wp:heading -->

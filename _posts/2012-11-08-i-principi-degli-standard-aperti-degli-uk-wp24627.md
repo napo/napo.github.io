@@ -14,6 +14,7 @@ tags:
   - "open data"
   - "open government"
   - "standard"
+image: "/assets/images/wordpress/2012/11/openstandardprinciples.jpg"
 ---
 
 Il governo inglese ha rilasciato un documento sulla definizione dei principi degli standard aperti

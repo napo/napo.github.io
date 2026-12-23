@@ -12,6 +12,7 @@ tags:
   - "open knowledge"
   - "open science"
   - "rita levi montalcini"
+image: "/assets/images/wordpress/2013/04/openscience.png"
 ---
 
 <figure class="featured-image"><img src="/assets/images/wordpress/2013/04/openscience.png" alt="Open Science – la conoscenza nella società aperta (video+slide)" /></figure>

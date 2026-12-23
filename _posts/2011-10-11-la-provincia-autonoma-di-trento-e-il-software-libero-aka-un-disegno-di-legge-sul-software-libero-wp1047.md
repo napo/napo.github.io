@@ -16,6 +16,7 @@ tags:
   - "software libero"
   - "Trentino"
   - "trento"
+image: "http://www.linuxtrent.it/sites/default/files/garland_logo.png"
 ---
 
 <a href="http://www.linuxtrent.it"><img class="alignleft" title="LinuxTrent Logo" src="http://www.linuxtrent.it/sites/default/files/garland_logo.png" alt="" width="240" height="63" /></a>In Trentino, più precisamente a Trento, esiste da oltre 10 anni il <a href="http://www.linuxtrent.it">LinuxTrent</a> - un gruppo di attivisti di software libero che si è sempre dato un gran da fare ottenendo spesso molti risultati e creando il clima giusto sul proprio territorio per sensibilizzare al problema.

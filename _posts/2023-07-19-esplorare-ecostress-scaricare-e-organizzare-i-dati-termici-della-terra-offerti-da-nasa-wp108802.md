@@ -18,6 +18,7 @@ tags:
   - "nasa"
   - "qgis"
   - "temperature"
+image: "https://de.straba.us/wp-content/uploads/2023/07/ECOSTRESS_L2_LSTE_28491_008_20230716T002924_0601_02.1.jpg"
 ---
 
 <figure class="featured-image"><img src="https://de.straba.us/wp-content/uploads/2023/07/ECOSTRESS_L2_LSTE_28491_008_20230716T002924_0601_02.1.jpg" alt="Esplorare ECOSTRESS: scaricare e organizzare i dati termici della Terra offerti da NASA" /></figure>

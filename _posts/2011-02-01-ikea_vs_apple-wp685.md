@@ -12,6 +12,7 @@ tags:
   - "ikea"
   - "ingvar kamprad"
   - "steve jobs"
+image: "http://farm6.static.flickr.com/5211/5407650438_29ed579218_o.jpg"
 ---
 
 <img src="http://farm6.static.flickr.com/5211/5407650438_29ed579218_o.jpg" alt="IKEA vs APPLE" />

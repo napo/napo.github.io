@@ -13,6 +13,7 @@ tags:
   - "emilia romagna"
   - "opendata"
   - "rer"
+image: "/assets/images/wordpress/2011/10/portale_dati_rer2.png"
 ---
 
 <a href="http://dati.emilia-romagna.it"><img class="alignnone size-full wp-image-1076" title="portale dati RER" src="/assets/images/wordpress/2011/10/portale_dati_rer2.png" alt="" width="769" height="182" /></a>

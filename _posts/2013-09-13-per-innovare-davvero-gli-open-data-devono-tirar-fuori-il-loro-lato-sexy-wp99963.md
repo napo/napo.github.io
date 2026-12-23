@@ -14,6 +14,7 @@ tags:
   - "company"
   - "opendata"
   - "sexy"
+image: "/assets/images/wordpress/2013/09/classifica-Open-Data.jpg"
 ---
 
 Tra le aspettative dell&#8217;open data c&#8217;è quella di favorire l&#8217;innovazione e, pertanto, facilitare aziende e professionisti, ma perché questo accada &#8211; prendendo in prestito una frase di <a href="http://www.webeconoscenza.net" target="_blank">Gigi Cogo</a> &#8211; occorre che i dati siano sexy. Un aggettivo molto forte che mette in evidenza la necessità avere tanti dati altamente riusabili, aggiornati e ben documentati.

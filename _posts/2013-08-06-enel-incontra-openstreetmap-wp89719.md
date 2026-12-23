@@ -16,6 +16,7 @@ tags:
   - "openstreetmap"
   - "serendipity"
   - "stazioni di ricarica elettrica"
+image: "/assets/images/wordpress/2013/08/enel.png"
 ---
 
 <img class="alignleft size-full wp-image-90576" alt="enel" src="/assets/images/wordpress/2013/08/enel.png" width="100" height="100" />Era fine marzo 2013 e a Trento si tenevano gli ICTDays.

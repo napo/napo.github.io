@@ -9,6 +9,7 @@ categories:
   - "social media"
 tags:
   - "linkedin"
+image: "/assets/images/wordpress/2011/01/inmap1.gif"
 ---
 
 <a href="/assets/images/wordpress/2011/01/inmap1.gif"><img class="alignleft size-full wp-image-675" title="inmap" src="/assets/images/wordpress/2011/01/inmap1.gif" alt="" width="819" height="438" /></a>

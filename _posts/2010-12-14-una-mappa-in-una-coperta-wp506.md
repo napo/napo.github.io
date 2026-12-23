@@ -13,6 +13,7 @@ tags:
   - "blanket"
   - "gift"
   - "openstreetmap"
+image: "http://pistilsf.files.wordpress.com/2010/08/img_65022.jpg?w=300&h=225"
 ---
 
 <img src="http://pistilsf.files.wordpress.com/2010/08/img_65022.jpg?w=300&h=225" alt="Pistil SF" align="right"/>

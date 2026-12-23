@@ -7,6 +7,7 @@ original_url: "https://de.straba.us/week-ahead-maurizio-napolitano-8/"
 render_with_liquid: false
 categories:
   - "okfn"
+image: "http://notebook.okfn.org/files/2011/08/traslation_odm-300x56.png"
 ---
 
 <p>I haven&#8217;t completed the intents of last week only because I concentrated myself with the translation, in Italian, of opendatamanual.

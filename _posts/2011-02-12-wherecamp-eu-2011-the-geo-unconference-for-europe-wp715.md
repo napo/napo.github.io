@@ -15,6 +15,7 @@ tags:
   - "neogeografia"
   - "wherecamp"
   - "wherecamp 2011"
+image: "http://farm4.static.flickr.com/3514/3980133565_7b1b70dcf6.jpg"
 ---
 
 <figure class="wp-caption"><img title="Berlin" src="http://farm4.static.flickr.com/3514/3980133565_7b1b70dcf6.jpg" alt="" width="263" height="350" /></figure>

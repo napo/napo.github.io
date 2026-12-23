@@ -14,6 +14,7 @@ categories:
 tags:
   - "job opportunity"
   - "sonet"
+image: "/assets/images/wordpress/2010/12/logo.gif"
 ---
 
 <img src="/assets/images/wordpress/2010/12/logo.gif" alt="" title="logo" width="192" height="79" class="alignleft size-full wp-image-552" /><p align="justify">La Fondazione Bruno Kessler, seleziona un/a candidato/a per una posizione di sviluppatore nell’ unità  SoNet - <a href="http://sonet.fbk.eu">http://sonet.fbk.eu</a> -  del Centro Information Tecnology - <a href="http://cit.fbk.eu">http://cit.fbk.eu</a>.<br/>

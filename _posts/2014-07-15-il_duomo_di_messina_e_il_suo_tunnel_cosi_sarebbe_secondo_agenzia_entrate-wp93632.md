@@ -12,6 +12,7 @@ tags:
   - "#agenziauscite"
   - "opendata"
   - "openstreetmap"
+image: "/assets/images/wordpress/2014/07/10551030_527678270693469_6396094869838578130_n.jpg"
 ---
 
 <a href="http://agenziauscite.openstreetmap.it/compare.html#18/38.19226/15.55532" target="_new"><img src="/assets/images/wordpress/2014/07/10551030_527678270693469_6396094869838578130_n.jpg" alt="10551030_527678270693469_6396094869838578130_n" width="960" height="433" class="aligncenter size-full wp-image-93633" /></a>

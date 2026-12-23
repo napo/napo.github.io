@@ -11,6 +11,7 @@ tags:
   - "asterisk"
   - "trento"
   - "voip"
+image: "http://de.straba.us/wp-content/uploads/2009/05/trento_voip.jpg"
 ---
 
 Fonte:<a href="http://www.osor.eu/news/it-city-of-trento-moving-to-open-source-ip-telephony"> http://www.osor.eu/news/it-city-of-trento-moving-to-open-source-ip-telephony</a>

@@ -12,6 +12,7 @@ tags:
   - "html5"
   - "osm"
   - "webgl"
+image: "/assets/images/wordpress/2011/01/012.jpg"
 ---
 
 <figure class="featured-image"><img src="/assets/images/wordpress/2011/01/012.jpg" alt="WebGL Earth - openstreetmap in 3D sul proprio browser" /></figure>

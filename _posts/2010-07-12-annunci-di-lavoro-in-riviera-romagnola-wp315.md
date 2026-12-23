@@ -11,6 +11,7 @@ categories:
 tags:
   - "lavoro annunci"
   - "sfruttamento"
+image: "http://farm5.static.flickr.com/4115/4782630953_fe0df56109.jpg"
 ---
 
 <img src="http://farm5.static.flickr.com/4115/4782630953_fe0df56109.jpg" alt="annunci di lavoro romagnoli" /><br/>

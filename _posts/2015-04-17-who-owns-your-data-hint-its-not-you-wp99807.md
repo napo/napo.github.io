@@ -15,6 +15,7 @@ tags:
   - "personal data"
   - "phdcomincs"
   - "privacy"
+image: "https://de.straba.us/wp-content/uploads/2015/04/who-owns-your-data-hint-its-not.jpg"
 ---
 
 <figure class="featured-image"><img src="https://de.straba.us/wp-content/uploads/2015/04/who-owns-your-data-hint-its-not.jpg" alt="Who owns your data? (Hint: It&#39;s not you)" /></figure>

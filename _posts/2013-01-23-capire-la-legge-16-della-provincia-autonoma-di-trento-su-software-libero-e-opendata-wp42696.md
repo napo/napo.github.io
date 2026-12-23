@@ -15,6 +15,7 @@ tags:
   - "open source"
   - "Provincia Autonoma di Trento"
   - "SINET"
+image: "/assets/images/wordpress/2013/01/legge16.png"
 ---
 
 <img class=" wp-image-43705 alignright" alt="legge16" src="/assets/images/wordpress/2013/01/legge16.png" width="175" height="188" />L'ufficio stampa del Consiglio della Provincia Autonoma di Trento offre una serie di opuscoli molto interessanti per spiegare le leggi emanate.

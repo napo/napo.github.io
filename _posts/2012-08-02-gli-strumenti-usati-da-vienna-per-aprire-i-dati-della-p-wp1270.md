@@ -13,6 +13,7 @@ tags:
   - "opendata"
   - "stategia"
   - "vienna"
+image: "/assets/images/wordpress/2012/08/barrieres_for_implementation_of_ogd.png"
 ---
 
 Il 17 luglio 2012, il blog Smart Innovation di ForumPA, riportava l'articolo <em><a href="http://smartinnovation.forumpa.it/story/69393/la-citta-di-vienna-e-l-open-government-schiaccianoci">La Città di Vienna e l’Open Government "Schiaccianoci"</a></em>, in cui Brigitte Lutz - responsabile dell'ufficio di E-Government della città di Vienna, spiega parte della strategia usata nell'aprire i dati, spaccando il guscio della noce che blocca l'implementazione dell'Open Government Data

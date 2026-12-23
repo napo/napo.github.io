@@ -7,6 +7,7 @@ original_url: "https://de.straba.us/tifiamo-tutti-insieme-per-il-rilascio-degli-
 render_with_liquid: false
 categories:
   - "opendata"
+image: "http://www.chefuturo.it/wp-content/uploads/2014/10/Video_Check.jpg"
 ---
 
 <p style="text-align: justify">Quest&#8217;anno è stato un anno importante per la pallavolo: si sono svolti i mondiali.</p>

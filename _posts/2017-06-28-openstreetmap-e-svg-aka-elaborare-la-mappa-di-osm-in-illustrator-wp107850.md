@@ -15,6 +15,7 @@ tags:
   - "maperitive"
   - "openstreetmap"
   - "svg"
+image: "http://de.straba.us/wp-content/uploads/2017/06/Selezione_032.png"
 ---
 
 <h1>Il problema</h1>

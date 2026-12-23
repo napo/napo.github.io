@@ -9,6 +9,7 @@ categories:
   - "software libero"
 tags:
   - "blender"
+image: "http://durian.blender.org/wp-content/uploads/2009/10/sintel-wallpaper-dragon.jpg"
 ---
 
 <img with="400" src="http://durian.blender.org/wp-content/uploads/2009/10/sintel-wallpaper-dragon.jpg"/>

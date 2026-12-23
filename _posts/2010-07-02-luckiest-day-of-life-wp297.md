@@ -10,6 +10,7 @@ categories:
   - "humor"
 tags:
   - "humor"
+image: "http://oddstuffmagazine.com/wp-content/uploads/2010/07/luckiest-day-of-life.gif"
 ---
 
 <img alt="luckiest-day-of-life.gif" src="http://oddstuffmagazine.com/wp-content/uploads/2010/07/luckiest-day-of-life.gif" title="luckiest-day-of-life.gif" class="alignnone" width="344" height="328" />

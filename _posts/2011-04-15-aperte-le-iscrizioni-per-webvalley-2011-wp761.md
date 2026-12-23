@@ -12,6 +12,7 @@ tags:
   - "kinect"
   - "summer school"
   - "webvalley"
+image: "/assets/images/wordpress/2011/04/logowvfbk-300.png"
 ---
 
 <a href="http://webvalley.fbk.eu"><img class="alignright size-full wp-image-762" title="logowvfbk-300" src="/assets/images/wordpress/2011/04/logowvfbk-300.png" alt="" width="300" height="153" /></a>

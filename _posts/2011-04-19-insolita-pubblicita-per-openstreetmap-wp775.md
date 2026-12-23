@@ -14,6 +14,7 @@ tags:
   - "pubblicità"
   - "strade interrotte"
   - "werbung"
+image: "/assets/images/wordpress/2011/04/163306832-300x224.jpg"
 ---
 
 Dalla Germania all'Italia stanno comparendo questi cartelli su strade interrotte ...

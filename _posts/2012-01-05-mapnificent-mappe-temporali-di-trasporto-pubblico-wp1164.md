@@ -17,6 +17,7 @@ tags:
   - "trasporto"
   - "trasporto pubblico"
   - "travel maps"
+image: "http://www.mysociety.org/2006/travel-time-maps/multimodal-london-big-1177px.png"
 ---
 
 <a href="http://www.mysociety.org/2006/travel-time-maps/multimodal-london-big-589px.png"><img class="alignleft" src="http://www.mysociety.org/2006/travel-time-maps/multimodal-london-big-1177px.png" alt="Time Travel Maps London" width="255" height="263" /></a>Quale è l'area nel tempo di X minuti coperta dai trasporti pubblici ci una città?

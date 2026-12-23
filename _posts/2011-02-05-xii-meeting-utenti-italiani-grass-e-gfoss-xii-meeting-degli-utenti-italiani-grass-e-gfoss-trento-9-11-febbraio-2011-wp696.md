@@ -9,6 +9,7 @@ categories:
   - "gis"
 tags:
   - "grass meeting"
+image: "/assets/images/wordpress/2011/02/img_hp_it1.jpg"
 ---
 
 <a href="/assets/images/wordpress/2011/02/img_hp_it1.jpg"><img class="size-full wp-image-698 alignnone" title="XII Meeting GRASS" src="/assets/images/wordpress/2011/02/img_hp_it1.jpg" alt="" width="467" height="147" /></a>

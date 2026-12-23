@@ -15,6 +15,7 @@ tags:
   - "predaia"
   - "territorio"
   - "vervò"
+image: "http://de.straba.us/wp-content/uploads/2015/02/comune_di_vervò.png"
 ---
 
 <a href="http://it.wikipedia.org/wiki/Verv%C3%B2"><img class="alignright size-full wp-image-97262" src="http://de.straba.us/wp-content/uploads/2015/02/comune_di_vervò.png" alt="comune_di_vervò" width="300" height="305" />Vervò</a>, paese della <a href="http://it.wikipedia.org/wiki/Val_di_Non">Val di Non</a> abitato da 700 persone.

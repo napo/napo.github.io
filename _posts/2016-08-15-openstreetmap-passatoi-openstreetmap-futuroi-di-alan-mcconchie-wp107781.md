@@ -15,6 +15,7 @@ tags:
   - "osm"
   - "vgi"
   - "volunteered geographic information"
+image: "https://de.straba.us/wp-content/uploads/2016/08/10qO56oqfR7inh6ts49tc-g.jpeg"
 ---
 
 <figure class="featured-image"><img src="https://de.straba.us/wp-content/uploads/2016/08/10qO56oqfR7inh6ts49tc-g.jpeg" alt="OpenStreetMap passato(i), OpenStreetMap futuro(i) di Alan McConchie" /></figure>

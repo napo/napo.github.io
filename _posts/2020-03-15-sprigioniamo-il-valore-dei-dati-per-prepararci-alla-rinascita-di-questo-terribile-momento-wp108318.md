@@ -11,6 +11,7 @@ tags:
   - "appello"
   - "coronavirus"
   - "opendata"
+image: "https://de.straba.us/wp-content/uploads/2020/03/Opendata.png"
 ---
 
 <!-- wp:image {"id":108324,"sizeSlug":"large"} -->

@@ -18,6 +18,7 @@ tags:
   - "mappe"
   - "trento"
   - "verde"
+image: "/assets/images/medium/0bcd074e45178456.jpg"
 ---
 
 <!-- wp:heading {"level":3} -->

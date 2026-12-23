@@ -12,6 +12,7 @@ tags:
   - "govlab"
   - "opendata"
   - "opendataday"
+image: "https://de.straba.us/wp-content/uploads/2015/04/logo-iodd15@2x-300x17335.png"
 ---
 
 <figure class="featured-image"><img src="https://de.straba.us/wp-content/uploads/2015/04/logo-iodd15@2x-300x17335.png" alt="La formula per calcolare come aprire i dati ed alcuni consigli per l’Open Data Day" /></figure>

@@ -15,6 +15,7 @@ tags:
   - "osmit"
   - "osmit2011"
   - "padova"
+image: "/assets/images/wordpress/2011/08/osmit-279x300.png"
 ---
 
 <a href="http://conf.openstreetmap.it"><img class="size-medium wp-image-873 alignright" title="osmit" src="/assets/images/wordpress/2011/08/osmit-279x300.png" alt="" width="279" height="300" /></a>La comunità italiana di OpenStreetMap e il Centro di Ricerca Interdipartimentale di Cartografia, Fotogrammetria, Telerilevamento e

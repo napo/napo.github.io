@@ -17,6 +17,7 @@ tags:
   - "licenze"
   - "opendata"
   - "wof"
+image: "https://de.straba.us/wp-content/uploads/2018/08/cdla_logo-1.png"
 ---
 
 <figure class="featured-image"><img src="https://de.straba.us/wp-content/uploads/2018/08/cdla_logo-1.png" alt="Community Data License Agreement – Permissive: una licenza opendata ben studiata" /></figure>

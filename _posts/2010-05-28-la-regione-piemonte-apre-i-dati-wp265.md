@@ -11,6 +11,7 @@ categories:
 tags:
   - "opendata"
   - "piemonte"
+image: "http://www.dati.piemonte.it/cms/templates/tableless/images/box_riuso.jpg"
 ---
 
 Con il motto "I dati pubblici sono di tutti" la regione Piemonte apre il portale http://www.dati.piemonte.it

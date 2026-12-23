@@ -18,6 +18,7 @@ tags:
   - "mappe"
   - "openstreetmap"
   - "radio24"
+image: "/assets/images/wordpress/2013/05/pagliarini_2024.png"
 ---
 
 <figure class="wp-caption"><a href="http://www.radio24.ilsole24ore.com/programma/2024/index.php"><img class=" wp-image-71569  " alt="pagliarini_2024" src="/assets/images/wordpress/2013/05/pagliarini_2024.png" width="516" height="162" /></a> 2024 - Enrico Pagliarini</figure>

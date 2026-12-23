@@ -12,6 +12,7 @@ tags:
   - "linuxday"
   - "openlayers"
   - "openstreetmap"
+image: "/assets/images/wordpress/2008/08/ld08.jpg"
 ---
 
 <a href="/assets/images/wordpress/2008/08/ld08.jpg"><img class="size-full wp-image-20" title="LinuxDay2008" src="/assets/images/wordpress/2008/08/ld08.jpg" alt="" width="400" height="372" /></a>

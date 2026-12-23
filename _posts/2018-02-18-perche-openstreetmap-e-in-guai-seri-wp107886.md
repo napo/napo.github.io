@@ -12,6 +12,7 @@ tags:
   - "critiche"
   - "futuro"
   - "openstreetmap"
+image: "https://de.straba.us/wp-content/uploads/2018/02/Openstreetmap_logo.svg_.png"
 ---
 
 <figure class="featured-image"><img src="https://de.straba.us/wp-content/uploads/2018/02/Openstreetmap_logo.svg_.png" alt="Perché OpenStreetMap è in guai seri" /></figure>

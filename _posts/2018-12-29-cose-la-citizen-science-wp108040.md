@@ -16,6 +16,7 @@ tags:
   - "scienza tecnologia e società"
   - "sts"
   - "unitn"
+image: "http://de.straba.us/wp-content/uploads/2018/12/selection_559.png"
 ---
 
 <!-- wp:paragraph {"fontSize":"small"} -->

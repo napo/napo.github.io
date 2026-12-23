@@ -14,6 +14,7 @@ tags:
   - "opensource"
   - "roma"
   - "trasporti"
+image: "/assets/images/wordpress/2014/01/pavia_mapnificent-300x245.png"
 ---
 
 <p style="text-align: justify">Ogni volta che mi sposto nelle grandi città cerco sempre di pianificarmi la trasferta attraverso i mezzi pubblici e, spesso, molto spesso ne esco soddisfatto.<br />

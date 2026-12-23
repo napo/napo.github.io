@@ -15,6 +15,7 @@ tags:
   - "opendata"
   - "vienna"
   - "wien"
+image: "/assets/images/wordpress/2011/05/viennaopendata.jpg"
 ---
 
 <img class="size-full wp-image-817 alignnone" title="viennaopendata" src="/assets/images/wordpress/2011/05/viennaopendata.jpg" alt="" width="476" height="141" />

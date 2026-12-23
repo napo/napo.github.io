@@ -7,6 +7,7 @@ original_url: "https://de.straba.us/cosi-il-data-journalism-smaschera-il-referen
 render_with_liquid: false
 categories:
   - "opendata"
+image: "/assets/images/wordpress/2014/03/574px-Provinces_of_Veneto_map.png"
 ---
 
 <p style="text-align: justify">In questi giorni si è parlato molto del r<strong>eferendum <a href="http://www.repubblica.it/politica/2014/03/24/news/l_indipendenza_del_veneto_non_uno_scherzo_bocciato_lo_stato_centrale_no_alla_politica_locale-81734444/">veneto</a></strong> per l’<a href="http://corrieredelveneto.corriere.it/veneto/notizie/politica/2014/21-marzo-2014/referendum-19-milioni-votanti-questa-sera-tutti-piazza-treviso-2224246432447.shtml">indipendenza</a> e dei suoi numeri strabilianti: 2,5 milioni di votanti e quasi 2 milioni di sì. Repubblica ha anche commissionato il <a href="http://www.demos.it/a00970.php">sondaggio</a> Demos che conferma che l’interesse per la questione esiste.<br />

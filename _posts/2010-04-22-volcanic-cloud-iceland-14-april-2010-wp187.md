@@ -11,6 +11,7 @@ tags:
   - "iceland"
   - "maps"
   - "vulcano"
+image: "/assets/images/wordpress/2010/04/flMMU.gif"
 ---
 
 <a href="/assets/images/wordpress/2010/04/flMMU.gif"><img src="/assets/images/wordpress/2010/04/flMMU.gif" alt="Volcanic Cloud - Iceland 14 April 2010" title="Volcanic Cloud - Iceland 14 April 2010" width="650"  class="size-full wp-image-186" /></a>

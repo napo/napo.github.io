@@ -9,6 +9,7 @@ categories:
   - "social networking"
 tags:
   - "social networking"
+image: "http://cdn.mashable.com/wp-content/uploads/2010/04/locationhistory.jpg"
 ---
 
 <img src="http://cdn.mashable.com/wp-content/uploads/2010/04/locationhistory.jpg" alt="Location History" />

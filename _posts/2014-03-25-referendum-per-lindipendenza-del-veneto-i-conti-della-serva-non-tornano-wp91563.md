@@ -15,6 +15,7 @@ tags:
   - "referendum"
   - "statistiche"
   - "veneto"
+image: "/assets/images/wordpress/2014/03/datiplebiscito.png"
 ---
 
 <figure class="featured-image"><img src="/assets/images/wordpress/2014/03/datiplebiscito.png" alt="Referendum per l&#39;indipendenza del Veneto: i conti della serva non tornano" /></figure>

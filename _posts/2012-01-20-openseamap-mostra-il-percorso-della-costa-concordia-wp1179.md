@@ -15,6 +15,7 @@ tags:
   - "opendata"
   - "openseamap"
   - "osm"
+image: "/assets/images/wordpress/2012/01/costa_concordia_relitto-300x300.jpg"
 ---
 
 <a href="http://www.koppenhoefer.com/">Martin Koppenhoefer</a>, il nostro "germanico romano" della comunità italiana di OpenStreetMap ci chiede di diffondere questo comunicato stampa da parte di  Markus Bärlocher - ideatore del progetto OpenSeaMap.

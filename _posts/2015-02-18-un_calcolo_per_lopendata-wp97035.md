@@ -14,6 +14,7 @@ tags:
   - "govlab"
   - "opendata"
   - "ricavi"
+image: "https://de.straba.us/wp-content/uploads/2015/02/calcolo.png"
 ---
 
 <figure class="featured-image"><img src="https://de.straba.us/wp-content/uploads/2015/02/calcolo.png" alt="Un &quot;calcolo&quot; per l&#39;open data" /></figure>

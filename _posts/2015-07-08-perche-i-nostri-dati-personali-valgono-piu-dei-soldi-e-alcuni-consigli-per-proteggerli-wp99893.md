@@ -12,6 +12,7 @@ tags:
   - "chefuturo"
   - "crittografia"
   - "ubiquitous commons"
+image: "http://de.straba.us/wp-content/uploads/2015/07/neo_stops_bullets_2_by_jeffersonairship-d900pwo.jpg"
 ---
 
 <em>&laquo;&Egrave; la tua ultima occasione, se rinunci non ne avrai altre. Pillola azzurra, fine della storia: domani ti sveglierai in camera tua, e crederai a quello che vorrai. Pillola rossa, resti nel paese delle meraviglie, e vedrai quant&rsquo;&egrave; profonda la tana del bianconiglio. Ti sto offrendo solo la verit&agrave;, ricordalo. Niente di pi&ugrave;&raquo;.</em></p>

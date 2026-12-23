@@ -14,6 +14,7 @@ tags:
   - "sonet"
   - "video editing"
   - "video editing online"
+image: "/assets/images/wordpress/2010/04/kaltura_logo.png"
 ---
 
 <a href="/assets/images/wordpress/2010/04/kaltura_logo.png"><img class="alignnone size-full wp-image-163" title="kaltura_logo" src="/assets/images/wordpress/2010/04/kaltura_logo.png" alt="" width="200" height="116" /></a>

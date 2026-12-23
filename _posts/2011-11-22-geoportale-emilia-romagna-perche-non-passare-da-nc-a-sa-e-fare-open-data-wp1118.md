@@ -15,6 +15,7 @@ tags:
   - "no commerciale"
   - "rer"
   - "share a like"
+image: "/assets/images/wordpress/2011/11/er-geoportale-300x94.png"
 ---
 
 <a href="/assets/images/wordpress/2011/11/er-geoportale.png"><img class="alignleft size-medium wp-image-1130" title="er-geoportale" src="/assets/images/wordpress/2011/11/er-geoportale-300x94.png" alt="" width="300" height="94" /></a>Ieri, fra le tante presentazione dei barcamp dell'evento "Digital Agenda going local" di Bologna, c'è stato anche l'intervento della Regione Emilia Romagna riguardo il loro <a href="http://geoportale.regione.emilia-romagna.it/">geoportale</a>.

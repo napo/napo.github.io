@@ -17,6 +17,7 @@ tags:
   - "openstreetmap"
   - "osm"
   - "steve coast"
+image: "http://upload.wikimedia.org/wikipedia/commons/thumb/3/3a/Steve_Coast_-_OSM_im_Rheinland_%280604%29.jpg/200px-Steve_Coast_-_OSM_im_Rheinland_%280604%29.jpg"
 ---
 
 Una di quelle notizie che proprio non ti aspetti:

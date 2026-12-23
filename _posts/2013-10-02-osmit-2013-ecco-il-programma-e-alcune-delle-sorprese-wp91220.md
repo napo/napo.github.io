@@ -11,6 +11,7 @@ categories:
 tags:
   - "osmit"
   - "Rovereto"
+image: "/assets/images/wordpress/2013/10/osm_italy.png"
 ---
 
 <figure class="featured-image"><img src="/assets/images/wordpress/2013/10/osm_italy.png" alt="OSMIT 2013 - ecco il programma e alcune delle sorprese" /></figure>

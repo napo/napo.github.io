@@ -10,6 +10,7 @@ categories:
   - "openstreetmap"
 tags:
   - "openstreetmap"
+image: "http://de.straba.us/wp-content/uploads/2009/06/mini_tutorial_osm.png"
 ---
 
 <a href="http://de.straba.us/wp-content/uploads/2009/06/minitutorial_booklet.pdf">booklet del minitutorial di OpenStreetMap</a>

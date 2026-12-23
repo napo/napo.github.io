@@ -11,6 +11,7 @@ tags:
   - "bruno de finetti"
   - "open data"
   - "open government data"
+image: "https://de.straba.us/wp-content/uploads/2015/09/01_DEFINE-k8HD-1200x900@Quotidiano_Inside_Italy-Web.jpg"
 ---
 
 <figure class="featured-image"><img src="https://de.straba.us/wp-content/uploads/2015/09/01_DEFINE-k8HD-1200x900@Quotidiano_Inside_Italy-Web.jpg" alt="open government data: quali dataset aprire? La risposta in De Finetti 50 anni fa!" /></figure>

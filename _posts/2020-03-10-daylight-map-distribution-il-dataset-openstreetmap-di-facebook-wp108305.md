@@ -14,6 +14,7 @@ tags:
   - "maps"
   - "opendata"
   - "openstreetmap"
+image: "/assets/images/medium/4b025f35d774e819.gif"
 ---
 
 <!-- wp:paragraph -->

@@ -13,6 +13,7 @@ tags:
   - "sportello"
   - "Trentino"
   - "trento"
+image: "/assets/images/wordpress/2012/03/comuni_trentino_openoffice-300x137.png"
 ---
 
 <a href="http://www.comunitrentini.it/index.php/plain/consulenza/open_office_e_informatizzazione_dei_comuni"><img class="size-medium wp-image-1232 alignright" title="Open Office e Informatizzazione dei Comuni" src="/assets/images/wordpress/2012/03/comuni_trentino_openoffice-300x137.png" alt="" width="300" height="137" /></a>

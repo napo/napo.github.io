@@ -13,6 +13,7 @@ tags:
   - "open hardware"
   - "spettrometro"
   - "webvalley"
+image: "http://de.straba.us/wp-content/uploads/2016/07/webvalley_3.jpg"
 ---
 
 <p lang="it-IT">Supermercato, angolo frutta e verdura: i volti della maggior parte delle persone davanti ai banchi &egrave; piena di punti interrogativi. Una delle domande pi&ugrave; frequenti &ldquo;Ma questo frutto &egrave; maturo? &Egrave; dolce? &Egrave; buono?&rdquo;. Le &ldquo;tecniche&rdquo; pi&ugrave; utilizzate sono quelle dell&rsquo;osservazione (colore, profumo, consistenza &hellip;) e del confronto con la persona di turno di cui ci si pu&ograve; fidare in quel momento.&nbsp;Certo, la soluzione migliore &egrave; quella di assaggiare, ma questo &egrave; una opportunit&agrave; che viene concessa solo in presenza del fruttivendolo.&nbsp;Il problema per&ograve; non &egrave; solo del cliente,<strong> ma anche del produttore</strong> che, oltre a curare come le piante crescono, proteggerle da malattie e parassiti, intervenire in relazione alla situazione meteorologica, deve anche occuparsi della <strong>raccolta</strong>, del miglior momento in cui farla, e di classificarle in relazione ai diversi mercati per cui i frutti sono destinati.</p>
