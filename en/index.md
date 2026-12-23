@@ -28,7 +28,7 @@ description: "A space where napo writes about maps, data, sport, free software, 
       <p class="eyebrow">From my archive</p>
       <h2 id="articles-title">Articles</h2>
     </div>
-    <span class="article-count" data-article-count data-total="{{ site.posts.size }}">{{ site.posts.size }} articles</span>
+    {% assign translations = site.pages | where: "lang", "en" | where_exp: "p", "p.translation_of" %}<span class="article-count">{{ translations.size }} articles in English</span>
   </div>
   <label class="archive-search-label" for="article-search">Search articles</label>
   <input
@@ -47,8 +47,8 @@ description: "A space where napo writes about maps, data, sport, free software, 
     aria-describedby="article-search-status">
   <p id="article-search-status" class="search-status" aria-live="polite"></p>
   <ul class="post-list" data-post-list>
-  {% assign articles = site.posts | sort: "date" | reverse %}
-  {% for article in articles limit: 15 %}
+  {% assign articles = site.pages | where: "lang", "en" | where_exp: "p", "p.translation_of" | sort: "date" | reverse %}
+  {% for article in articles limit: 50 %}
     <li>
       <time datetime="{{ article.date | date_to_xmlschema }}">{{ article.date | date: "%d/%m/%Y" }}</time>
       <a href="{{ article.url | relative_url }}">{{ article.title | escape }}</a>

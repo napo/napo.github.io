@@ -3,14 +3,30 @@ layout: default
 ---
 
 <article class="post">
+  {% if page.lang == 'en' %}
+  <p class="eyebrow"><a href="{{ '/en/' | relative_url }}#articles">← All articles</a></p>
+  {% else %}
   <p class="eyebrow"><a href="{{ '/' | relative_url }}#articoli">← Tutti gli articoli</a></p>
+  {% endif %}
   <h1>{{ page.title }}</h1>
   <div class="post-meta">
     <time datetime="{{ page.date | date_to_xmlschema }}">{{ page.date | date: "%d/%m/%Y" }}</time>
     {% if page.original_url contains "medium.com" %}
-      · <a href="{{ page.original_url }}">Versione originale su Medium</a>
+      · <a href="{{ page.original_url }}">{% if page.lang == 'en' %}Original version on Medium{% else %}Versione originale su Medium{% endif %}</a>
     {% endif %}
+    {% if page.lang == 'en' and page.translation_of %}
+      · <a href="{{ page.translation_of | relative_url }}">Versione italiana</a>
+    {% endif %}
+    {% unless page.lang == 'en' %}
+      {% assign translation = site.pages | where: "translation_of", page.url | first %}
+      {% if translation %}
+      · <a href="{{ translation.url | relative_url }}">Read in English</a>
+      {% endif %}
+    {% endunless %}
   </div>
+  {% if page.ai_translated %}
+  <p class="ai-translation-note"><em>Post tradotto con AI - AI-translated post</em></p>
+  {% endif %}
   <div class="post-content">
     {{ content }}
   </div>
